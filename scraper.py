@@ -90,7 +90,10 @@ def get_team_search_terms(team_name: str):
     for canonical, aliases in TEAM_KEYWORDS.items():
         if norm == canonical or norm in aliases:
             return aliases
-    words = [w for w in norm.split() if w not in {"fc", "cf", "ac", "sc", "afc", "rc", "cd", "ud", "sv", "vfb", "fsv", "if", "bk", "ff"}]
+    words = [
+        w for w in norm.split()
+        if w not in {"fc", "cf", "ac", "sc", "afc", "rc", "cd", "ud", "sv", "vfb", "fsv", "if", "bk", "ff"}
+    ]
     terms = [norm]
     if words:
         short = " ".join(words)
@@ -119,6 +122,17 @@ def extract_pick_from_block(block_text: str, home_terms, away_terms):
             return "Τελικό Αποτέλεσμα", "2"
     if "draw" in low or " x " in f" {low} ":
         return "Τελικό Αποτέλεσμα", "X"
+
+    # Ανάγνωση από προβλεπόμενο σκορ (π.χ. 2-1, 2:0, 1-1) που έχουν Vitibet & BetClan
+    score_m = re.search(r"\b([0-5])\s*[-:]\s*([0-5])\b", low)
+    if score_m:
+        h_goals, a_goals = int(score_m.group(1)), int(score_m.group(2))
+        if h_goals > a_goals:
+            return "Τελικό Αποτέλεσμα", "1"
+        elif a_goals > h_goals:
+            return "Τελικό Αποτέλεσμα", "2"
+        else:
+            return "Τελικό Αποτέλεσμα", "X"
 
     m = re.search(r"\b(1|2|x)\b\s*$", low.strip())
     if m:
@@ -256,9 +270,15 @@ def match_sites_against_games(games):
             "https://www.vitibet.com/index.php?clanek=quicktips&sekce=fotbal&lang=en",
             "table tr"
         ),
-        "BetClan": fetch_blocks(
-            "https://www.betclan.com/todays-football-predictions/",
-            "tr, .match-row, .prediction-item, div[class*='match']"
+        "BetClan": (
+            fetch_blocks(
+                "https://www.betclan.com/todays-football-predictions/",
+                "tr, .match-row, .prediction-item, div[class*='match']"
+            )
+            + fetch_blocks(
+                "https://www.betclan.com/tomorrows-football-predictions/",
+                "tr, .match-row, .prediction-item, div[class*='match']"
+            )
         ),
     }
 
