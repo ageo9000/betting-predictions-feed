@@ -5,35 +5,34 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import quote_plus
 import requests
 from bs4 import BeautifulSoup
-
-HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/124.0.0.0 Safari/537.36"
-    ),
-    "Accept-Language": "en-US,en;q=0.9",
-}
+from curl_cffi import requests as cffi_requests
 
 TOP_5_LEAGUES = {
     # --- Top 5 Ευρωπαϊκά Πρωταθλήματα ---
     "premier league": "Premier League",
     "england premier league": "Premier League",
+    "eng pr": "Premier League",
+    "eng 1": "Premier League",
     "la liga": "La Liga",
     "spain primera": "La Liga",
     "spain la liga": "La Liga",
+    "spa 1": "La Liga",
     "serie a": "Serie A",
     "italy serie a": "Serie A",
+    "ita 1": "Serie A",
     "bundesliga": "Bundesliga",
     "germany bundesliga": "Bundesliga",
+    "ger 1": "Bundesliga",
     "ligue 1": "Ligue 1",
     "france ligue 1": "Ligue 1",
+    "fra 1": "Ligue 1",
     # --- Ελληνικό Πρωτάθλημα ---
     "super league greece": "Super League Ελλάδα",
     "greece super league": "Super League Ελλάδα",
     "greek super league": "Super League Ελλάδα",
     "super league 1": "Super League Ελλάδα",
     "greece super league 1": "Super League Ελλάδα",
+    "gre 1": "Super League Ελλάδα",
     # --- Ευρωπαϊκές Διοργανώσεις ---
     "champions league": "Champions League",
     "uefa champions league": "Champions League",
@@ -125,7 +124,8 @@ def normalize_pick(raw_pick: str):
 
 def fetch_soup(url: str):
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=20)
+        resp = cffi_requests.get(url, impersonate="chrome124", timeout=25)
+        print(f"[DEBUG] {url} -> Status: {resp.status_code}, Chars: {len(resp.text)}")
         resp.raise_for_status()
         return BeautifulSoup(resp.text, "lxml")
     except Exception as e:
@@ -295,15 +295,28 @@ def scrape_betclan(today_str: str):
     return results
 
 
-# --- Αποδόσεις Bookmakers (Προαιρετικό δωρεάν The Odds API) ---
-def fetch_bookmaker_odds(leagues_needed):
+# --- The Odds API: Αποδόσεις + Επερχόμενα Ματς Εβδομάδας ---
+def fetch_odds_and_upcoming(leagues_needed, need_fallback: bool):
     api_key = os.environ.get("ODDS_API_KEY", "").strip()
     odds_index = {}
-    if not api_key:
-        print("[INFO] No ODDS_API_KEY set. Using direct bookmaker links without live odds.")
-        return odds_index
+    fallback_picks = []
 
-    for league in leagues_needed:
+    if not api_key:
+        print("[INFO] No ODDS_API_KEY set. Skipping live odds & weekly fallback.")
+        return odds_index, fallback_picks
+
+    # Αν τα sites έδωσαν λίγα ή 0 ματς, ψάχνουμε τις βασικές λίγκες για τα ματς των επόμενων 7 ημερών
+    target_leagues = set(leagues_needed)
+    if need_fallback:
+        target_leagues.update([
+            "Premier League", "La Liga", "Serie A",
+            "Bundesliga", "Ligue 1", "Super League Ελλάδα"
+        ])
+
+    now_utc = datetime.now(timezone.utc)
+    cutoff_utc = now_utc + timedelta(days=7)
+
+    for league in target_leagues:
         sport_key = ODDS_API_SPORTS.get(league)
         if not sport_key:
             continue
@@ -313,12 +326,26 @@ def fetch_bookmaker_odds(leagues_needed):
         )
         try:
             r = requests.get(url, timeout=15)
+            print(f"[DEBUG] Odds API {league} -> Status: {r.status_code}")
             if r.status_code != 200:
                 continue
             for game in r.json():
-                key = f"{normalize_team(game['home_team'])}__{normalize_team(game['away_team'])}"
-                kickoff = game.get("commence_time", "")[11:16] or "20:00"
+                commence_str = game.get("commence_time", "")
+                if not commence_str:
+                    continue
+                commence_dt = datetime.fromisoformat(commence_str.replace("Z", "+00:00"))
+                if commence_dt > cutoff_utc:
+                    continue
+
+                match_date = commence_dt.strftime("%Y-%m-%d")
+                kickoff = commence_dt.strftime("%H:%M")
+                home_team = game["home_team"]
+                away_team = game["away_team"]
+                key = f"{normalize_team(home_team)}__{normalize_team(away_team)}"
+
                 bk_map = {}
+                all_prices = {"1": [], "X": [], "2": [], "Over 2.5": [], "Under 2.5": []}
+
                 for bk in game.get("bookmakers", []):
                     bk_key = bk["key"].lower()
                     target = None
@@ -328,34 +355,80 @@ def fetch_bookmaker_odds(leagues_needed):
                         target = "novibet"
                     elif "bet365" in bk_key:
                         target = "bet365"
-                    if not target:
-                        continue
-                    bk_map[target] = {}
+
+                    if target:
+                        bk_map[target] = {}
+
                     for m in bk.get("markets", []):
                         for out in m.get("outcomes", []):
                             name = out["name"].lower()
                             price = out["price"]
+                            pick_code = None
                             if m["key"] == "h2h":
-                                if name == game["home_team"].lower():
-                                    bk_map[target]["1"] = price
-                                elif name == game["away_team"].lower():
-                                    bk_map[target]["2"] = price
+                                if name == home_team.lower():
+                                    pick_code = "1"
+                                elif name == away_team.lower():
+                                    pick_code = "2"
                                 elif "draw" in name:
-                                    bk_map[target]["X"] = price
+                                    pick_code = "X"
                             elif m["key"] == "totals" and out.get("point") == 2.5:
                                 if "over" in name:
-                                    bk_map[target]["Over 2.5"] = price
+                                    pick_code = "Over 2.5"
                                 elif "under" in name:
-                                    bk_map[target]["Under 2.5"] = price
-                odds_index[key] = {"kickoff_time": kickoff, "bookmakers": bk_map}
+                                    pick_code = "Under 2.5"
+
+                            if pick_code:
+                                all_prices[pick_code].append(price)
+                                if target:
+                                    bk_map[target][pick_code] = price
+
+                odds_index[key] = {
+                    "match_date": match_date,
+                    "kickoff_time": kickoff,
+                    "bookmakers": bk_map,
+                }
+
+                # Δημιουργία αυτόματης πρόβλεψης εβδομάδας αν χρειάζεται fallback
+                if need_fallback:
+                    avg_1 = sum(all_prices["1"]) / len(all_prices["1"]) if all_prices["1"] else 9.9
+                    avg_2 = sum(all_prices["2"]) / len(all_prices["2"]) if all_prices["2"] else 9.9
+                    avg_o25 = sum(all_prices["Over 2.5"]) / len(all_prices["Over 2.5"]) if all_prices["Over 2.5"] else 9.9
+
+                    if avg_1 <= 1.85:
+                        m_name, p_code = "Τελικό Αποτέλεσμα", "1"
+                    elif avg_2 <= 1.85:
+                        m_name, p_code = "Τελικό Αποτέλεσμα", "2"
+                    elif avg_o25 <= 1.85:
+                        m_name, p_code = "Over/Under 2.5", "Over 2.5"
+                    else:
+                        m_name, p_code = ("Τελικό Αποτέλεσμα", "1") if avg_1 <= avg_2 else ("Τελικό Αποτέλεσμα", "2")
+
+                    fallback_picks.append({
+                        "match_date": match_date,
+                        "kickoff_time": kickoff,
+                        "league": league,
+                        "home_team": home_team,
+                        "away_team": away_team,
+                        "market": m_name,
+                        "pick": p_code,
+                        "source": "Odds Model",
+                    })
         except Exception as e:
             print(f"[WARN] Odds API error for {league}: {e}")
-    return odds_index
+
+    print(f"[INFO] Odds API Weekly Fallback: {len(fallback_picks)} upcoming picks")
+    return odds_index, fallback_picks
 
 
 def merge_and_build_json(raw_items):
+    need_fallback = len(raw_items) < 5
+    leagues_present = {item["league"] for item in raw_items}
+    odds_index, fallback_picks = fetch_odds_and_upcoming(leagues_present, need_fallback)
+
+    all_items = raw_items + fallback_picks
     grouped = {}
-    for item in raw_items:
+
+    for item in all_items:
         norm_home = normalize_team(item["home_team"])
         norm_away = normalize_team(item["away_team"])
         key = f"{item['match_date']}|{norm_home}|{norm_away}|{item['pick']}"
@@ -375,9 +448,6 @@ def merge_and_build_json(raw_items):
         else:
             if item["source"] not in grouped[key]["sources"]:
                 grouped[key]["sources"].append(item["source"])
-
-    leagues_present = {v["league"] for v in grouped.values()}
-    odds_index = fetch_bookmaker_odds(leagues_present)
 
     final_predictions = []
     for entry in grouped.values():
