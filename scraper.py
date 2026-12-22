@@ -1,3 +1,5 @@
+import csv
+import io
 import json
 import os
 import re
@@ -29,6 +31,23 @@ ODDS_API_SPORTS = {
     "Allsvenskan": "soccer_sweden_allsvenskan",
 }
 
+# Κωδικοί football-data.co.uk (τύπος 'main' = mmz4281/{season}/{code}.csv, 'new' = new/{code}.csv)
+FOOTBALL_DATA_LEAGUES = {
+    "Premier League": ("main", "E0"),
+    "La Liga": ("main", "SP1"),
+    "Serie A": ("main", "I1"),
+    "Bundesliga": ("main", "D1"),
+    "Ligue 1": ("main", "F1"),
+    "Super League Ελλάδα": ("main", "G1"),
+    "Belgian Pro League": ("main", "B1"),
+    "Eredivisie": ("main", "N1"),
+    "Primeira Liga": ("main", "P1"),
+    "Scottish Premiership": ("main", "SC0"),
+    "Eliteserien": ("new", "NOR"),
+    "Superliga Δανίας": ("new", "DNK"),
+    "Allsvenskan": ("new", "SWE"),
+}
+
 TEAM_KEYWORDS = {
     # --- Top 5 ---
     "manchester united": ["man utd", "man united", "manchester utd", "manchester united"],
@@ -42,7 +61,8 @@ TEAM_KEYWORDS = {
     "paris saint germain": ["psg", "paris sg", "paris saint-germain", "paris saint germain"],
     "inter milan": ["inter", "inter milan", "internazionale"],
     "ac milan": ["ac milan", "milan"],
-    "atletico madrid": ["atletico", "atletico madrid", "atl. madrid"],
+    "atletico madrid": ["atletico", "atletico madrid", "atl. madrid", "ath madrid"],
+    "athletic bilbao": ["ath bilbao", "athletic bilbao", "athletic club"],
     "bayern munich": ["bayern", "bayern munich"],
     "borussia dortmund": ["dortmund", "borussia dortmund"],
     # --- Ελλάδα ---
@@ -68,7 +88,7 @@ TEAM_KEYWORDS = {
     "glasgow rangers": ["rangers"],
     "celtic glasgow": ["celtic"],
     "bodo glimt": ["bodo glimt", "bodo/glimt", "glimt"],
-    "fc copenhagen": ["copenhagen", "kobenhavn"],
+    "fc copenhagen": ["copenhagen", "kobenhavn", "fc copenhagen"],
     "fc midtjylland": ["midtjylland"],
     # --- Σουηδία ---
     "malmo ff": ["malmo", "malmo ff", "malmö"],
@@ -105,6 +125,141 @@ def get_team_search_terms(team_name: str):
     return terms
 
 
+def team_matches(csv_team: str, search_terms) -> bool:
+    norm_csv = normalize_text(csv_team)
+    return any(t == norm_csv or t in norm_csv or norm_csv in t for t in search_terms if len(t) >= 3)
+
+
+def parse_csv_date(raw_date: str):
+    for fmt in ("%d/%m/%Y", "%d/%m/%y", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(raw_date.strip(), fmt)
+        except ValueError:
+            continue
+    return None
+
+
+def get_recent_seasons():
+    now = datetime.now(timezone.utc)
+    start_year = now.year if now.month >= 7 else now.year - 1
+    seasons = []
+    for y in range(start_year, start_year - 4, -1):
+        seasons.append(f"{str(y)[-2:]}{str(y + 1)[-2:]}")
+    return seasons
+
+
+def load_league_history(leagues_needed):
+    history_by_league = {}
+    seasons = get_recent_seasons()
+
+    for league in leagues_needed:
+        cfg = FOOTBALL_DATA_LEAGUES.get(league)
+        if not cfg:
+            continue
+        kind, code = cfg
+        matches = []
+
+        if kind == "main":
+            urls = [f"https://www.football-data.co.uk/mmz4281/{s}/{code}.csv" for s in seasons]
+        else:
+            urls = [f"https://www.football-data.co.uk/new/{code}.csv"]
+
+        for url in urls:
+            try:
+                r = requests.get(url, timeout=15)
+                if r.status_code != 200 or not r.text.strip():
+                    continue
+                text = r.content.decode("utf-8-sig", errors="ignore")
+                reader = csv.DictReader(io.StringIO(text))
+                for row in reader:
+                    raw_date = row.get("Date") or ""
+                    home = (row.get("HomeTeam") or row.get("Home") or "").strip()
+                    away = (row.get("AwayTeam") or row.get("Away") or "").strip()
+                    hg_raw = (row.get("FTHG") or row.get("HG") or "").strip()
+                    ag_raw = (row.get("FTAG") or row.get("AG") or "").strip()
+                    if not (raw_date and home and away and hg_raw.isdigit() and ag_raw.isdigit()):
+                        continue
+                    dt = parse_csv_date(raw_date)
+                    if not dt:
+                        continue
+                    matches.append({
+                        "dt": dt,
+                        "date": dt.strftime("%Y-%m-%d"),
+                        "home": home,
+                        "away": away,
+                        "hg": int(hg_raw),
+                        "ag": int(ag_raw),
+                    })
+            except Exception as e:
+                print(f"[WARN] H2H CSV error for {url}: {e}")
+
+        matches.sort(key=lambda m: m["dt"], reverse=True)
+        history_by_league[league] = matches
+        print(f"[INFO] H2H history loaded for {league}: {len(matches)} matches")
+
+    return history_by_league
+
+
+def compute_h2h(league: str, home_team: str, away_team: str, history_by_league):
+    league_matches = history_by_league.get(league, [])
+    if not league_matches:
+        return None
+
+    home_terms = get_team_search_terms(home_team)
+    away_terms = get_team_search_terms(away_team)
+    h2h_list = []
+
+    for m in league_matches:
+        h_is_home = team_matches(m["home"], home_terms) and team_matches(m["away"], away_terms)
+        h_is_away = team_matches(m["home"], away_terms) and team_matches(m["away"], home_terms)
+        if not (h_is_home or h_is_away):
+            continue
+        h2h_list.append((m, h_is_home))
+        if len(h2h_list) >= 5:
+            break
+
+    if not h2h_list:
+        return None
+
+    home_wins = 0
+    draws = 0
+    away_wins = 0
+    over25_count = 0
+    gg_count = 0
+    last_matches = []
+
+    for m, h_is_home in h2h_list:
+        hg, ag = m["hg"], m["ag"]
+        if hg + ag >= 3:
+            over25_count += 1
+        if hg > 0 and ag > 0:
+            gg_count += 1
+
+        if hg == ag:
+            draws += 1
+        elif (h_is_home and hg > ag) or (not h_is_home and ag > hg):
+            home_wins += 1
+        else:
+            away_wins += 1
+
+        last_matches.append({
+            "date": m["date"],
+            "home": m["home"],
+            "away": m["away"],
+            "score": f"{hg}-{ag}",
+        })
+
+    return {
+        "total": len(h2h_list),
+        "home_wins": home_wins,
+        "draws": draws,
+        "away_wins": away_wins,
+        "over25_count": over25_count,
+        "gg_count": gg_count,
+        "last_matches": last_matches,
+    }
+
+
 def extract_pick_from_block(block_text: str, home_terms, away_terms):
     low = block_text.lower()
     if "over 2.5" in low or "o2.5" in low or "over 2,5" in low:
@@ -123,7 +278,6 @@ def extract_pick_from_block(block_text: str, home_terms, away_terms):
     if "draw" in low or " x " in f" {low} ":
         return "Τελικό Αποτέλεσμα", "X"
 
-    # Ανάγνωση από προβλεπόμενο σκορ (π.χ. 2-1, 2:0, 1-1) που έχουν Vitibet & BetClan
     score_m = re.search(r"\b([0-5])\s*[-:]\s*([0-5])\b", low)
     if score_m:
         h_goals, a_goals = int(score_m.group(1)), int(score_m.group(2))
@@ -260,7 +414,7 @@ def fetch_upcoming_games_from_odds_api():
     return games
 
 
-def match_sites_against_games(games):
+def match_sites_against_games(games, history_by_league):
     site_blocks = {
         "FreeSuperTips": fetch_blocks(
             "https://www.freesupertips.com/free-football-betting-tips/",
@@ -283,6 +437,7 @@ def match_sites_against_games(games):
     }
 
     site_hits = {name: 0 for name in site_blocks}
+    h2h_hits = 0
     final_predictions = []
 
     for g in games:
@@ -315,6 +470,10 @@ def match_sites_against_games(games):
         else:
             confidence = "Value"
 
+        h2h_data = compute_h2h(g["league"], g["home_team"], g["away_team"], history_by_league)
+        if h2h_data:
+            h2h_hits += 1
+
         bk_odds = g["bookmakers_odds"]
         q_team = quote_plus(g["home_team"])
         norm_home = normalize_text(g["home_team"]).replace(" ", "-")
@@ -335,6 +494,7 @@ def match_sites_against_games(games):
                 f"Επιλογή από {sources_count} πηγή/ές ({', '.join(sources)}) "
                 f"για την αγορά {market}."
             ),
+            "h2h": h2h_data,
             "bookmakers": {
                 "stoiximan": {
                     "odds": bk_odds.get("stoiximan", {}).get(pick),
@@ -353,6 +513,7 @@ def match_sites_against_games(games):
 
     for s_name, count in site_hits.items():
         print(f"[INFO] {s_name} matched games: {count}")
+    print(f"[INFO] H2H computed for {h2h_hits}/{len(final_predictions)} games")
 
     final_predictions.sort(key=lambda x: (-len(x["sources"]), x["match_date"], x["kickoff_time"]))
     return final_predictions
@@ -360,7 +521,9 @@ def match_sites_against_games(games):
 
 def main():
     games = fetch_upcoming_games_from_odds_api()
-    predictions = match_sites_against_games(games)
+    leagues_needed = {g["league"] for g in games}
+    history_by_league = load_league_history(leagues_needed)
+    predictions = match_sites_against_games(games, history_by_league)
 
     payload = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
