@@ -1,8 +1,66 @@
 {
-  "updated_at": "2026-12-22T10:27:49.629135+00:00",
+  "updated_at": "2026-12-22T11:44:36.878037+00:00",
   "predictions": [
     {
-      "id": "2026-12-23-olympiacos-aek-1",
+      "id": "2026-12-22-braga-acad-mico-de-viseu-1",
+      "match_date": "2026-12-22",
+      "kickoff_time": "18:45",
+      "league": "Primeira Liga",
+      "home_team": "Braga",
+      "away_team": "Académico de Viseu",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Braga"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Braga"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-22-sporting-lisbon-estoril-1",
+      "match_date": "2026-12-22",
+      "kickoff_time": "20:45",
+      "league": "Primeira Liga",
+      "home_team": "Sporting Lisbon",
+      "away_team": "Estoril",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Sporting+Lisbon"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Sporting+Lisbon"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-23-olympiakos-piraeus-aek-athens-1",
       "match_date": "2026-12-23",
       "kickoff_time": "18:00",
       "league": "Super League Ελλάδα",
@@ -60,7 +118,36 @@
       }
     },
     {
-      "id": "2026-12-26-tottenham-bournemouth-over-25",
+      "id": "2026-12-26-club-brugge-charleroi-1",
+      "match_date": "2026-12-26",
+      "kickoff_time": "12:30",
+      "league": "Belgian Pro League",
+      "home_team": "Club Brugge",
+      "away_team": "Charleroi",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Club+Brugge"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Club+Brugge"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-tottenham-hotspur-bournemouth-over-25",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Premier League",
@@ -176,6 +263,180 @@
       }
     },
     {
+      "id": "2026-12-26-kv-kortrijk-cercle-brugge-ksv-over-25",
+      "match_date": "2026-12-26",
+      "kickoff_time": "15:00",
+      "league": "Belgian Pro League",
+      "home_team": "KV Kortrijk",
+      "away_team": "Cercle Brugge KSV",
+      "market": "Over/Under 2.5",
+      "pick": "Over 2.5",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=KV+Kortrijk"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=KV+Kortrijk"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-st-johnstone-aberdeen-over-25",
+      "match_date": "2026-12-26",
+      "kickoff_time": "15:00",
+      "league": "Scottish Premiership",
+      "home_team": "St Johnstone",
+      "away_team": "Aberdeen",
+      "market": "Over/Under 2.5",
+      "pick": "Over 2.5",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=St+Johnstone"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=St+Johnstone"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-celtic-motherwell-1",
+      "match_date": "2026-12-26",
+      "kickoff_time": "15:00",
+      "league": "Scottish Premiership",
+      "home_team": "Celtic",
+      "away_team": "Motherwell",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Celtic"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Celtic"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-dundee-fc-st-mirren-over-25",
+      "match_date": "2026-12-26",
+      "kickoff_time": "15:00",
+      "league": "Scottish Premiership",
+      "home_team": "Dundee FC",
+      "away_team": "St Mirren",
+      "market": "Over/Under 2.5",
+      "pick": "Over 2.5",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Dundee+FC"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Dundee+FC"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-falkirk-f-c-dundee-united-over-25",
+      "match_date": "2026-12-26",
+      "kickoff_time": "15:00",
+      "league": "Scottish Premiership",
+      "home_team": "Falkirk F.C.",
+      "away_team": "Dundee United",
+      "market": "Over/Under 2.5",
+      "pick": "Over 2.5",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Falkirk+F.C."
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Falkirk+F.C."
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-leuven-westerlo-over-25",
+      "match_date": "2026-12-26",
+      "kickoff_time": "17:15",
+      "league": "Belgian Pro League",
+      "home_team": "Leuven",
+      "away_team": "Westerlo",
+      "market": "Over/Under 2.5",
+      "pick": "Over 2.5",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Leuven"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Leuven"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
       "id": "2026-12-26-hull-city-liverpool-2",
       "match_date": "2026-12-26",
       "kickoff_time": "17:30",
@@ -197,6 +458,93 @@
         "novibet": {
           "odds": null,
           "url": "https://www.novibet.gr/stoixima?search=Hull+City"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-kilmarnock-rangers-2",
+      "match_date": "2026-12-26",
+      "kickoff_time": "17:45",
+      "league": "Scottish Premiership",
+      "home_team": "Kilmarnock",
+      "away_team": "Rangers",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "2",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Kilmarnock"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Kilmarnock"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-raal-la-louvi-re-sk-beveren-over-25",
+      "match_date": "2026-12-26",
+      "kickoff_time": "19:45",
+      "league": "Belgian Pro League",
+      "home_team": "RAAL La Louvière",
+      "away_team": "SK Beveren",
+      "market": "Over/Under 2.5",
+      "pick": "Over 2.5",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=RAAL+La+Louvi%C3%A8re"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=RAAL+La+Louvi%C3%A8re"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-standard-liege-union-saint-gilloise-2",
+      "match_date": "2026-12-26",
+      "kickoff_time": "19:45",
+      "league": "Belgian Pro League",
+      "home_team": "Standard Liege",
+      "away_team": "Union Saint-Gilloise",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "2",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Standard+Liege"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Standard+Liege"
         },
         "bet365": {
           "odds": null,
@@ -234,6 +582,64 @@
       }
     },
     {
+      "id": "2026-12-27-hearts-hibernian-1",
+      "match_date": "2026-12-27",
+      "kickoff_time": "12:00",
+      "league": "Scottish Premiership",
+      "home_team": "Hearts",
+      "away_team": "Hibernian",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Hearts"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Hearts"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-27-anderlecht-sint-truiden-1",
+      "match_date": "2026-12-27",
+      "kickoff_time": "12:30",
+      "league": "Belgian Pro League",
+      "home_team": "Anderlecht",
+      "away_team": "Sint Truiden",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Anderlecht"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Anderlecht"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
       "id": "2026-12-27-coventry-city-chelsea-2",
       "match_date": "2026-12-27",
       "kickoff_time": "14:00",
@@ -255,6 +661,64 @@
         "novibet": {
           "odds": null,
           "url": "https://www.novibet.gr/stoixima?search=Coventry+City"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-27-genk-lommel-sk-1",
+      "match_date": "2026-12-27",
+      "kickoff_time": "15:00",
+      "league": "Belgian Pro League",
+      "home_team": "Genk",
+      "away_team": "Lommel SK",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Genk"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Genk"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-27-santa-clara-cf-estrela-1",
+      "match_date": "2026-12-27",
+      "kickoff_time": "15:30",
+      "league": "Primeira Liga",
+      "home_team": "Santa Clara",
+      "away_team": "CF Estrela",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Santa+Clara"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Santa+Clara"
         },
         "bet365": {
           "odds": null,
@@ -292,6 +756,64 @@
       }
     },
     {
+      "id": "2026-12-27-gent-royal-antwerp-1",
+      "match_date": "2026-12-27",
+      "kickoff_time": "17:30",
+      "league": "Belgian Pro League",
+      "home_team": "Gent",
+      "away_team": "Royal Antwerp",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Gent"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Gent"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-27-kv-mechelen-sv-zulte-waregem-over-25",
+      "match_date": "2026-12-27",
+      "kickoff_time": "18:15",
+      "league": "Belgian Pro League",
+      "home_team": "KV Mechelen",
+      "away_team": "SV Zulte-Waregem",
+      "market": "Over/Under 2.5",
+      "pick": "Over 2.5",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=KV+Mechelen"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=KV+Mechelen"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
       "id": "2026-12-27-crystal-palace-arsenal-2",
       "match_date": "2026-12-27",
       "kickoff_time": "19:00",
@@ -313,6 +835,93 @@
         "novibet": {
           "odds": null,
           "url": "https://www.novibet.gr/stoixima?search=Crystal+Palace"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-28-cs-maritimo-braga-2",
+      "match_date": "2026-12-28",
+      "kickoff_time": "18:00",
+      "league": "Primeira Liga",
+      "home_team": "CS Maritimo",
+      "away_team": "Braga",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "2",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=CS+Maritimo"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=CS+Maritimo"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-28-gil-vicente-arouca-1",
+      "match_date": "2026-12-28",
+      "kickoff_time": "18:45",
+      "league": "Primeira Liga",
+      "home_team": "Gil Vicente",
+      "away_team": "Arouca",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Gil+Vicente"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Gil+Vicente"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-28-fc-porto-nacional-1",
+      "match_date": "2026-12-28",
+      "kickoff_time": "20:45",
+      "league": "Primeira Liga",
+      "home_team": "FC Porto",
+      "away_team": "Nacional",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=FC+Porto"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=FC+Porto"
         },
         "bet365": {
           "odds": null,
