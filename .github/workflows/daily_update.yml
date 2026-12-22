@@ -30,9 +30,13 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python scraper.py
 
-      - name: Commit and push updated predictions.json
+     - name: Commit and push updated predictions.json
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add predictions.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update daily predictions $(date +'%Y-%m-%d')" && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "Update daily predictions $(date +'%Y-%m-%d')"
+            git pull --rebase origin main
+            git push
+          fi
