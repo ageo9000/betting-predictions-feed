@@ -2,7 +2,6 @@ name: Daily Betting Predictions Update
 
 on:
   schedule:
-    # Τρέχει κάθε μέρα στις 06:00 UTC (08:00 χειμερινή / 09:00 θερινή ώρα Ελλάδος)
     - cron: '0 6 * * *'
   workflow_dispatch:
 
@@ -30,7 +29,7 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python scraper.py
 
-     - name: Commit and push updated predictions.json
+      - name: Commit and push updated predictions.json
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
