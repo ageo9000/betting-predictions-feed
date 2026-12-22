@@ -1,4 +1,324 @@
 {
-  "updated_at": "2026-12-22T09:40:58.361062+00:00",
-  "predictions": []
+  "updated_at": "2026-12-22T10:27:49.629135+00:00",
+  "predictions": [
+    {
+      "id": "2026-12-23-olympiacos-aek-1",
+      "match_date": "2026-12-23",
+      "kickoff_time": "18:00",
+      "league": "Super League Ελλάδα",
+      "home_team": "Olympiakos Piraeus",
+      "away_team": "AEK Athens",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Olympiakos+Piraeus"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Olympiakos+Piraeus"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-aston-villa-leeds-united-1",
+      "match_date": "2026-12-26",
+      "kickoff_time": "12:30",
+      "league": "Premier League",
+      "home_team": "Aston Villa",
+      "away_team": "Leeds United",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Aston+Villa"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Aston+Villa"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-tottenham-bournemouth-over-25",
+      "match_date": "2026-12-26",
+      "kickoff_time": "15:00",
+      "league": "Premier League",
+      "home_team": "Tottenham Hotspur",
+      "away_team": "Bournemouth",
+      "market": "Over/Under 2.5",
+      "pick": "Over 2.5",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Tottenham+Hotspur"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Tottenham+Hotspur"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-ipswich-town-brentford-2",
+      "match_date": "2026-12-26",
+      "kickoff_time": "15:00",
+      "league": "Premier League",
+      "home_team": "Ipswich Town",
+      "away_team": "Brentford",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "2",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Ipswich+Town"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Ipswich+Town"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-fulham-brighton-and-hove-albion-over-25",
+      "match_date": "2026-12-26",
+      "kickoff_time": "15:00",
+      "league": "Premier League",
+      "home_team": "Fulham",
+      "away_team": "Brighton and Hove Albion",
+      "market": "Over/Under 2.5",
+      "pick": "Over 2.5",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Fulham"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Fulham"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-everton-sunderland-1",
+      "match_date": "2026-12-26",
+      "kickoff_time": "15:00",
+      "league": "Premier League",
+      "home_team": "Everton",
+      "away_team": "Sunderland",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Everton"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Everton"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-hull-city-liverpool-2",
+      "match_date": "2026-12-26",
+      "kickoff_time": "17:30",
+      "league": "Premier League",
+      "home_team": "Hull City",
+      "away_team": "Liverpool",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "2",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Hull+City"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Hull+City"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-26-newcastle-united-manchester-city-2",
+      "match_date": "2026-12-26",
+      "kickoff_time": "20:00",
+      "league": "Premier League",
+      "home_team": "Newcastle United",
+      "away_team": "Manchester City",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "2",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Newcastle+United"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Newcastle+United"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-27-coventry-city-chelsea-2",
+      "match_date": "2026-12-27",
+      "kickoff_time": "14:00",
+      "league": "Premier League",
+      "home_team": "Coventry City",
+      "away_team": "Chelsea",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "2",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Coventry+City"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Coventry+City"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-27-manchester-united-nottingham-forest-over-25",
+      "match_date": "2026-12-27",
+      "kickoff_time": "16:30",
+      "league": "Premier League",
+      "home_team": "Manchester United",
+      "away_team": "Nottingham Forest",
+      "market": "Over/Under 2.5",
+      "pick": "Over 2.5",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Manchester+United"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Manchester+United"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    },
+    {
+      "id": "2026-12-27-crystal-palace-arsenal-2",
+      "match_date": "2026-12-27",
+      "kickoff_time": "19:00",
+      "league": "Premier League",
+      "home_team": "Crystal Palace",
+      "away_team": "Arsenal",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "2",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "bookmakers": {
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Crystal+Palace"
+        },
+        "novibet": {
+          "odds": null,
+          "url": "https://www.novibet.gr/stoixima?search=Crystal+Palace"
+        },
+        "bet365": {
+          "odds": null,
+          "url": "https://www.bet365.gr/"
+        }
+      }
+    }
+  ]
 }
