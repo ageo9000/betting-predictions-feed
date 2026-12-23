@@ -1,5 +1,1002 @@
 {
-  "updated_at": "2026-12-23T06:38:07.139596+00:00",
+  "updated_at": "2026-12-23T06:39:14.837903+00:00",
+  "odds_updated_at": "2026-12-23T06:39:14.837903+00:00",
+  "standings": {
+    "Premier League": [
+      {
+        "team": "Arsenal",
+        "played": 16,
+        "won": 11,
+        "drawn": 4,
+        "lost": 1,
+        "gf": 28,
+        "ga": 14,
+        "pts": 37,
+        "gd": 14,
+        "rank": 1
+      },
+      {
+        "team": "Man City",
+        "played": 16,
+        "won": 9,
+        "drawn": 4,
+        "lost": 3,
+        "gf": 32,
+        "ga": 21,
+        "pts": 31,
+        "gd": 11,
+        "rank": 2
+      },
+      {
+        "team": "Brighton",
+        "played": 16,
+        "won": 9,
+        "drawn": 3,
+        "lost": 4,
+        "gf": 32,
+        "ga": 11,
+        "pts": 30,
+        "gd": 21,
+        "rank": 3
+      },
+      {
+        "team": "Liverpool",
+        "played": 16,
+        "won": 8,
+        "drawn": 5,
+        "lost": 3,
+        "gf": 23,
+        "ga": 16,
+        "pts": 29,
+        "gd": 7,
+        "rank": 4
+      },
+      {
+        "team": "Leeds",
+        "played": 16,
+        "won": 7,
+        "drawn": 6,
+        "lost": 3,
+        "gf": 22,
+        "ga": 12,
+        "pts": 27,
+        "gd": 10,
+        "rank": 5
+      },
+      {
+        "team": "Brentford",
+        "played": 16,
+        "won": 6,
+        "drawn": 7,
+        "lost": 3,
+        "gf": 29,
+        "ga": 17,
+        "pts": 25,
+        "gd": 12,
+        "rank": 6
+      },
+      {
+        "team": "Aston Villa",
+        "played": 16,
+        "won": 6,
+        "drawn": 7,
+        "lost": 3,
+        "gf": 29,
+        "ga": 23,
+        "pts": 25,
+        "gd": 6,
+        "rank": 7
+      },
+      {
+        "team": "Newcastle",
+        "played": 16,
+        "won": 7,
+        "drawn": 4,
+        "lost": 5,
+        "gf": 25,
+        "ga": 21,
+        "pts": 25,
+        "gd": 4,
+        "rank": 8
+      },
+      {
+        "team": "Hull",
+        "played": 16,
+        "won": 6,
+        "drawn": 6,
+        "lost": 4,
+        "gf": 22,
+        "ga": 16,
+        "pts": 24,
+        "gd": 6,
+        "rank": 9
+      },
+      {
+        "team": "Chelsea",
+        "played": 16,
+        "won": 7,
+        "drawn": 2,
+        "lost": 7,
+        "gf": 30,
+        "ga": 29,
+        "pts": 23,
+        "gd": 1,
+        "rank": 10
+      },
+      {
+        "team": "Bournemouth",
+        "played": 16,
+        "won": 6,
+        "drawn": 5,
+        "lost": 5,
+        "gf": 22,
+        "ga": 22,
+        "pts": 23,
+        "gd": 0,
+        "rank": 11
+      },
+      {
+        "team": "Tottenham",
+        "played": 16,
+        "won": 5,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 17,
+        "ga": 17,
+        "pts": 20,
+        "gd": 0,
+        "rank": 12
+      },
+      {
+        "team": "Nott'm Forest",
+        "played": 16,
+        "won": 4,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 17,
+        "ga": 21,
+        "pts": 18,
+        "gd": -4,
+        "rank": 13
+      },
+      {
+        "team": "Everton",
+        "played": 16,
+        "won": 4,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 18,
+        "ga": 23,
+        "pts": 18,
+        "gd": -5,
+        "rank": 14
+      },
+      {
+        "team": "Coventry",
+        "played": 16,
+        "won": 5,
+        "drawn": 1,
+        "lost": 10,
+        "gf": 17,
+        "ga": 34,
+        "pts": 16,
+        "gd": -17,
+        "rank": 15
+      },
+      {
+        "team": "Sunderland",
+        "played": 16,
+        "won": 3,
+        "drawn": 5,
+        "lost": 8,
+        "gf": 14,
+        "ga": 25,
+        "pts": 14,
+        "gd": -11,
+        "rank": 16
+      },
+      {
+        "team": "Fulham",
+        "played": 16,
+        "won": 2,
+        "drawn": 7,
+        "lost": 7,
+        "gf": 15,
+        "ga": 23,
+        "pts": 13,
+        "gd": -8,
+        "rank": 17
+      },
+      {
+        "team": "Crystal Palace",
+        "played": 16,
+        "won": 3,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 22,
+        "ga": 38,
+        "pts": 12,
+        "gd": -16,
+        "rank": 18
+      },
+      {
+        "team": "Ipswich",
+        "played": 16,
+        "won": 3,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 18,
+        "ga": 35,
+        "pts": 12,
+        "gd": -17,
+        "rank": 19
+      },
+      {
+        "team": "Man United",
+        "played": 16,
+        "won": 2,
+        "drawn": 5,
+        "lost": 9,
+        "gf": 21,
+        "ga": 35,
+        "pts": 11,
+        "gd": -14,
+        "rank": 20
+      }
+    ],
+    "Scottish Premiership": [
+      {
+        "team": "Rangers",
+        "played": 18,
+        "won": 14,
+        "drawn": 3,
+        "lost": 1,
+        "gf": 37,
+        "ga": 15,
+        "pts": 45,
+        "gd": 22,
+        "rank": 1
+      },
+      {
+        "team": "Celtic",
+        "played": 18,
+        "won": 14,
+        "drawn": 1,
+        "lost": 3,
+        "gf": 44,
+        "ga": 16,
+        "pts": 43,
+        "gd": 28,
+        "rank": 2
+      },
+      {
+        "team": "Hearts",
+        "played": 18,
+        "won": 11,
+        "drawn": 2,
+        "lost": 5,
+        "gf": 50,
+        "ga": 28,
+        "pts": 35,
+        "gd": 22,
+        "rank": 3
+      },
+      {
+        "team": "Falkirk",
+        "played": 19,
+        "won": 7,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 26,
+        "ga": 21,
+        "pts": 27,
+        "gd": 5,
+        "rank": 4
+      },
+      {
+        "team": "Dundee United",
+        "played": 18,
+        "won": 7,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 26,
+        "ga": 30,
+        "pts": 26,
+        "gd": -4,
+        "rank": 5
+      },
+      {
+        "team": "St Johnstone",
+        "played": 18,
+        "won": 5,
+        "drawn": 6,
+        "lost": 7,
+        "gf": 29,
+        "ga": 35,
+        "pts": 21,
+        "gd": -6,
+        "rank": 6
+      },
+      {
+        "team": "St Mirren",
+        "played": 19,
+        "won": 6,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 22,
+        "ga": 38,
+        "pts": 21,
+        "gd": -16,
+        "rank": 7
+      },
+      {
+        "team": "Motherwell",
+        "played": 19,
+        "won": 5,
+        "drawn": 5,
+        "lost": 9,
+        "gf": 22,
+        "ga": 28,
+        "pts": 20,
+        "gd": -6,
+        "rank": 8
+      },
+      {
+        "team": "Dundee",
+        "played": 19,
+        "won": 6,
+        "drawn": 2,
+        "lost": 11,
+        "gf": 22,
+        "ga": 35,
+        "pts": 20,
+        "gd": -13,
+        "rank": 9
+      },
+      {
+        "team": "Hibernian",
+        "played": 18,
+        "won": 5,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 22,
+        "ga": 30,
+        "pts": 18,
+        "gd": -8,
+        "rank": 10
+      },
+      {
+        "team": "Aberdeen",
+        "played": 19,
+        "won": 5,
+        "drawn": 3,
+        "lost": 11,
+        "gf": 22,
+        "ga": 32,
+        "pts": 18,
+        "gd": -10,
+        "rank": 11
+      },
+      {
+        "team": "Kilmarnock",
+        "played": 19,
+        "won": 5,
+        "drawn": 3,
+        "lost": 11,
+        "gf": 24,
+        "ga": 38,
+        "pts": 18,
+        "gd": -14,
+        "rank": 12
+      }
+    ],
+    "Belgian Pro League": [
+      {
+        "team": "St. Gilloise",
+        "played": 15,
+        "won": 12,
+        "drawn": 3,
+        "lost": 0,
+        "gf": 40,
+        "ga": 10,
+        "pts": 39,
+        "gd": 30,
+        "rank": 1
+      },
+      {
+        "team": "Club Brugge",
+        "played": 15,
+        "won": 11,
+        "drawn": 2,
+        "lost": 2,
+        "gf": 37,
+        "ga": 16,
+        "pts": 35,
+        "gd": 21,
+        "rank": 2
+      },
+      {
+        "team": "Anderlecht",
+        "played": 15,
+        "won": 10,
+        "drawn": 2,
+        "lost": 3,
+        "gf": 21,
+        "ga": 12,
+        "pts": 32,
+        "gd": 9,
+        "rank": 3
+      },
+      {
+        "team": "Gent",
+        "played": 15,
+        "won": 9,
+        "drawn": 2,
+        "lost": 4,
+        "gf": 25,
+        "ga": 15,
+        "pts": 29,
+        "gd": 10,
+        "rank": 4
+      },
+      {
+        "team": "Charleroi",
+        "played": 15,
+        "won": 9,
+        "drawn": 2,
+        "lost": 4,
+        "gf": 30,
+        "ga": 21,
+        "pts": 29,
+        "gd": 9,
+        "rank": 5
+      },
+      {
+        "team": "Genk",
+        "played": 15,
+        "won": 6,
+        "drawn": 4,
+        "lost": 5,
+        "gf": 27,
+        "ga": 22,
+        "pts": 22,
+        "gd": 5,
+        "rank": 6
+      },
+      {
+        "team": "Standard",
+        "played": 15,
+        "won": 6,
+        "drawn": 3,
+        "lost": 6,
+        "gf": 25,
+        "ga": 24,
+        "pts": 21,
+        "gd": 1,
+        "rank": 7
+      },
+      {
+        "team": "Waregem",
+        "played": 15,
+        "won": 5,
+        "drawn": 4,
+        "lost": 6,
+        "gf": 23,
+        "ga": 27,
+        "pts": 19,
+        "gd": -4,
+        "rank": 8
+      },
+      {
+        "team": "Lommel SK",
+        "played": 15,
+        "won": 4,
+        "drawn": 6,
+        "lost": 5,
+        "gf": 20,
+        "ga": 20,
+        "pts": 18,
+        "gd": 0,
+        "rank": 9
+      },
+      {
+        "team": "Beveren",
+        "played": 15,
+        "won": 5,
+        "drawn": 3,
+        "lost": 7,
+        "gf": 18,
+        "ga": 24,
+        "pts": 18,
+        "gd": -6,
+        "rank": 10
+      },
+      {
+        "team": "St Truiden",
+        "played": 15,
+        "won": 4,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 34,
+        "ga": 30,
+        "pts": 17,
+        "gd": 4,
+        "rank": 11
+      },
+      {
+        "team": "Westerlo",
+        "played": 15,
+        "won": 5,
+        "drawn": 2,
+        "lost": 8,
+        "gf": 30,
+        "ga": 37,
+        "pts": 17,
+        "gd": -7,
+        "rank": 12
+      },
+      {
+        "team": "Oud-Heverlee Leuven",
+        "played": 15,
+        "won": 4,
+        "drawn": 4,
+        "lost": 7,
+        "gf": 16,
+        "ga": 21,
+        "pts": 16,
+        "gd": -5,
+        "rank": 13
+      },
+      {
+        "team": "Antwerp",
+        "played": 15,
+        "won": 4,
+        "drawn": 4,
+        "lost": 7,
+        "gf": 23,
+        "ga": 29,
+        "pts": 16,
+        "gd": -6,
+        "rank": 14
+      },
+      {
+        "team": "Cercle Brugge",
+        "played": 15,
+        "won": 4,
+        "drawn": 4,
+        "lost": 7,
+        "gf": 21,
+        "ga": 29,
+        "pts": 16,
+        "gd": -8,
+        "rank": 15
+      },
+      {
+        "team": "Mechelen",
+        "played": 15,
+        "won": 3,
+        "drawn": 4,
+        "lost": 8,
+        "gf": 16,
+        "ga": 33,
+        "pts": 13,
+        "gd": -17,
+        "rank": 16
+      },
+      {
+        "team": "RAAL La Louviere",
+        "played": 15,
+        "won": 3,
+        "drawn": 3,
+        "lost": 9,
+        "gf": 20,
+        "ga": 32,
+        "pts": 12,
+        "gd": -12,
+        "rank": 17
+      },
+      {
+        "team": "Kortrijk",
+        "played": 15,
+        "won": 1,
+        "drawn": 3,
+        "lost": 11,
+        "gf": 8,
+        "ga": 32,
+        "pts": 6,
+        "gd": -24,
+        "rank": 18
+      }
+    ],
+    "Super League Ελλάδα": [
+      {
+        "team": "Panathinaikos",
+        "played": 15,
+        "won": 14,
+        "drawn": 0,
+        "lost": 1,
+        "gf": 35,
+        "ga": 7,
+        "pts": 42,
+        "gd": 28,
+        "rank": 1
+      },
+      {
+        "team": "Olympiakos",
+        "played": 14,
+        "won": 11,
+        "drawn": 2,
+        "lost": 1,
+        "gf": 30,
+        "ga": 8,
+        "pts": 35,
+        "gd": 22,
+        "rank": 2
+      },
+      {
+        "team": "AEK",
+        "played": 14,
+        "won": 10,
+        "drawn": 3,
+        "lost": 1,
+        "gf": 34,
+        "ga": 8,
+        "pts": 33,
+        "gd": 26,
+        "rank": 3
+      },
+      {
+        "team": "PAOK",
+        "played": 15,
+        "won": 9,
+        "drawn": 1,
+        "lost": 5,
+        "gf": 30,
+        "ga": 19,
+        "pts": 28,
+        "gd": 11,
+        "rank": 4
+      },
+      {
+        "team": "OFI Crete",
+        "played": 15,
+        "won": 8,
+        "drawn": 3,
+        "lost": 4,
+        "gf": 20,
+        "ga": 16,
+        "pts": 27,
+        "gd": 4,
+        "rank": 5
+      },
+      {
+        "team": "Aris",
+        "played": 15,
+        "won": 8,
+        "drawn": 2,
+        "lost": 5,
+        "gf": 19,
+        "ga": 22,
+        "pts": 26,
+        "gd": -3,
+        "rank": 6
+      },
+      {
+        "team": "Kifisia",
+        "played": 15,
+        "won": 6,
+        "drawn": 4,
+        "lost": 5,
+        "gf": 25,
+        "ga": 25,
+        "pts": 22,
+        "gd": 0,
+        "rank": 7
+      },
+      {
+        "team": "Kalamata",
+        "played": 15,
+        "won": 5,
+        "drawn": 4,
+        "lost": 6,
+        "gf": 22,
+        "ga": 25,
+        "pts": 19,
+        "gd": -3,
+        "rank": 8
+      },
+      {
+        "team": "Panetolikos",
+        "played": 15,
+        "won": 5,
+        "drawn": 0,
+        "lost": 10,
+        "gf": 12,
+        "ga": 30,
+        "pts": 15,
+        "gd": -18,
+        "rank": 9
+      },
+      {
+        "team": "Iraklis",
+        "played": 15,
+        "won": 3,
+        "drawn": 4,
+        "lost": 8,
+        "gf": 18,
+        "ga": 27,
+        "pts": 13,
+        "gd": -9,
+        "rank": 10
+      },
+      {
+        "team": "Levadeiakos",
+        "played": 15,
+        "won": 1,
+        "drawn": 6,
+        "lost": 8,
+        "gf": 9,
+        "ga": 21,
+        "pts": 9,
+        "gd": -12,
+        "rank": 11
+      },
+      {
+        "team": "Asteras Tripolis",
+        "played": 15,
+        "won": 1,
+        "drawn": 6,
+        "lost": 8,
+        "gf": 12,
+        "ga": 26,
+        "pts": 9,
+        "gd": -14,
+        "rank": 12
+      },
+      {
+        "team": "Atromitos",
+        "played": 15,
+        "won": 1,
+        "drawn": 4,
+        "lost": 10,
+        "gf": 13,
+        "ga": 26,
+        "pts": 7,
+        "gd": -13,
+        "rank": 13
+      },
+      {
+        "team": "Volos NFC",
+        "played": 15,
+        "won": 0,
+        "drawn": 5,
+        "lost": 10,
+        "gf": 9,
+        "ga": 28,
+        "pts": 5,
+        "gd": -19,
+        "rank": 14
+      }
+    ],
+    "Primeira Liga": [
+      {
+        "team": "Porto",
+        "played": 15,
+        "won": 14,
+        "drawn": 1,
+        "lost": 0,
+        "gf": 38,
+        "ga": 12,
+        "pts": 43,
+        "gd": 26,
+        "rank": 1
+      },
+      {
+        "team": "Benfica",
+        "played": 15,
+        "won": 13,
+        "drawn": 1,
+        "lost": 1,
+        "gf": 46,
+        "ga": 14,
+        "pts": 40,
+        "gd": 32,
+        "rank": 2
+      },
+      {
+        "team": "Sp Lisbon",
+        "played": 14,
+        "won": 9,
+        "drawn": 3,
+        "lost": 2,
+        "gf": 31,
+        "ga": 15,
+        "pts": 30,
+        "gd": 16,
+        "rank": 3
+      },
+      {
+        "team": "Santa Clara",
+        "played": 15,
+        "won": 7,
+        "drawn": 5,
+        "lost": 3,
+        "gf": 21,
+        "ga": 13,
+        "pts": 26,
+        "gd": 8,
+        "rank": 4
+      },
+      {
+        "team": "Gil Vicente",
+        "played": 15,
+        "won": 7,
+        "drawn": 3,
+        "lost": 5,
+        "gf": 15,
+        "ga": 14,
+        "pts": 24,
+        "gd": 1,
+        "rank": 5
+      },
+      {
+        "team": "Arouca",
+        "played": 15,
+        "won": 6,
+        "drawn": 5,
+        "lost": 4,
+        "gf": 17,
+        "ga": 13,
+        "pts": 23,
+        "gd": 4,
+        "rank": 6
+      },
+      {
+        "team": "Sp Braga",
+        "played": 14,
+        "won": 6,
+        "drawn": 3,
+        "lost": 5,
+        "gf": 19,
+        "ga": 17,
+        "pts": 21,
+        "gd": 2,
+        "rank": 7
+      },
+      {
+        "team": "Academico Viseu",
+        "played": 14,
+        "won": 6,
+        "drawn": 3,
+        "lost": 5,
+        "gf": 18,
+        "ga": 19,
+        "pts": 21,
+        "gd": -1,
+        "rank": 8
+      },
+      {
+        "team": "Alverca",
+        "played": 15,
+        "won": 5,
+        "drawn": 3,
+        "lost": 7,
+        "gf": 21,
+        "ga": 21,
+        "pts": 18,
+        "gd": 0,
+        "rank": 9
+      },
+      {
+        "team": "Famalicao",
+        "played": 15,
+        "won": 4,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 23,
+        "ga": 25,
+        "pts": 17,
+        "gd": -2,
+        "rank": 10
+      },
+      {
+        "team": "Nacional",
+        "played": 15,
+        "won": 5,
+        "drawn": 2,
+        "lost": 8,
+        "gf": 15,
+        "ga": 25,
+        "pts": 17,
+        "gd": -10,
+        "rank": 11
+      },
+      {
+        "team": "Moreirense",
+        "played": 15,
+        "won": 4,
+        "drawn": 4,
+        "lost": 7,
+        "gf": 18,
+        "ga": 27,
+        "pts": 16,
+        "gd": -9,
+        "rank": 12
+      },
+      {
+        "team": "Guimaraes",
+        "played": 15,
+        "won": 3,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 15,
+        "ga": 15,
+        "pts": 15,
+        "gd": 0,
+        "rank": 13
+      },
+      {
+        "team": "Estrela",
+        "played": 15,
+        "won": 3,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 22,
+        "ga": 27,
+        "pts": 15,
+        "gd": -5,
+        "rank": 14
+      },
+      {
+        "team": "Rio Ave",
+        "played": 15,
+        "won": 3,
+        "drawn": 3,
+        "lost": 9,
+        "gf": 15,
+        "ga": 32,
+        "pts": 12,
+        "gd": -17,
+        "rank": 15
+      },
+      {
+        "team": "Casa Pia",
+        "played": 15,
+        "won": 2,
+        "drawn": 5,
+        "lost": 8,
+        "gf": 10,
+        "ga": 25,
+        "pts": 11,
+        "gd": -15,
+        "rank": 16
+      },
+      {
+        "team": "Maritimo",
+        "played": 14,
+        "won": 2,
+        "drawn": 3,
+        "lost": 9,
+        "gf": 14,
+        "ga": 29,
+        "pts": 9,
+        "gd": -15,
+        "rank": 17
+      },
+      {
+        "team": "Estoril",
+        "played": 13,
+        "won": 1,
+        "drawn": 3,
+        "lost": 9,
+        "gf": 8,
+        "ga": 23,
+        "pts": 6,
+        "gd": -15,
+        "rank": 18
+      }
+    ]
+  },
   "predictions": [
     {
       "id": "2026-12-23-olympiakos-piraeus-aek-athens-1",
@@ -8,6 +1005,8 @@
       "league": "Super League Ελλάδα",
       "home_team": "Olympiakos Piraeus",
       "away_team": "AEK Athens",
+      "home_rank": 2,
+      "away_rank": 3,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -55,18 +1054,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "D"
+          ],
+          "avg_gf": 3.0,
+          "avg_ga": 0.8,
+          "over25_pct": 60,
+          "gg_pct": 60,
+          "avg_corners": 6.9,
+          "avg_cards": 1.7
+        },
+        "away": {
+          "last5": [
+            "D",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "avg_gf": 2.2,
+          "avg_ga": 0.4,
+          "over25_pct": 60,
+          "gg_pct": 20,
+          "avg_corners": 7.2,
+          "avg_cards": 2.1
+        }
+      },
+      "stats": {
+        "avg_total_corners": 14.1,
+        "avg_total_cards": 3.8,
+        "home_avg_corners": 6.9,
+        "away_avg_corners": 7.2,
+        "home_avg_cards": 1.7,
+        "away_avg_cards": 2.1
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 3.8,
+          "1": 1.95,
+          "X": 3.55,
+          "Over 2.5": 1.95,
+          "Under 2.5": 1.88
+        },
+        "market_avg": {
+          "1": 1.85,
+          "X": 3.49,
+          "2": 3.95,
+          "Over 2.5": 1.89,
+          "Under 2.5": 1.84
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.95,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.85,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.8,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Olympiakos+Piraeus"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Olympiakos+Piraeus"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -77,6 +1136,8 @@
       "league": "Premier League",
       "home_team": "Aston Villa",
       "away_team": "Leeds United",
+      "home_rank": 7,
+      "away_rank": 5,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -124,18 +1185,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "W",
+            "W",
+            "D",
+            "W",
+            "D"
+          ],
+          "avg_gf": 3.0,
+          "avg_ga": 1.2,
+          "over25_pct": 80,
+          "gg_pct": 60,
+          "avg_corners": 5.8,
+          "avg_cards": 2.6
+        },
+        "away": {
+          "last5": [
+            "L",
+            "W",
+            "L",
+            "D",
+            "W"
+          ],
+          "avg_gf": 1.6,
+          "avg_ga": 1.2,
+          "over25_pct": 80,
+          "gg_pct": 60,
+          "avg_corners": 5.3,
+          "avg_cards": 1.9
+        }
+      },
+      "stats": {
+        "avg_total_corners": 11.1,
+        "avg_total_cards": 4.5,
+        "home_avg_corners": 5.8,
+        "away_avg_corners": 5.3,
+        "home_avg_cards": 2.6,
+        "away_avg_cards": 1.9
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 2.17,
+          "2": 3.34,
+          "X": 3.43,
+          "Over 2.5": 1.89,
+          "Under 2.5": 1.94
+        },
+        "market_avg": {
+          "1": 2.19,
+          "X": 3.41,
+          "2": 3.24,
+          "Over 2.5": 1.9,
+          "Under 2.5": 1.9
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 2.17,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 2.19,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 2.0,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Aston+Villa"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Aston+Villa"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -146,6 +1267,8 @@
       "league": "Belgian Pro League",
       "home_team": "Club Brugge",
       "away_team": "Charleroi",
+      "home_rank": 2,
+      "away_rank": 5,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -193,18 +1316,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "D",
+            "D",
+            "W",
+            "L",
+            "L"
+          ],
+          "avg_gf": 1.6,
+          "avg_ga": 2.4,
+          "over25_pct": 100,
+          "gg_pct": 80,
+          "avg_corners": 5.7,
+          "avg_cards": 1.5
+        },
+        "away": {
+          "last5": [
+            "L",
+            "L",
+            "D",
+            "D",
+            "W"
+          ],
+          "avg_gf": 1.8,
+          "avg_ga": 1.8,
+          "over25_pct": 80,
+          "gg_pct": 60,
+          "avg_corners": 4.1,
+          "avg_cards": 2.6
+        }
+      },
+      "stats": {
+        "avg_total_corners": 9.8,
+        "avg_total_cards": 4.1,
+        "home_avg_corners": 5.7,
+        "away_avg_corners": 4.1,
+        "home_avg_cards": 1.5,
+        "away_avg_cards": 2.6
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 6.7,
+          "1": 1.38,
+          "X": 5.2,
+          "Over 2.5": 1.36,
+          "Under 2.5": 3.04
+        },
+        "market_avg": {
+          "1": 1.35,
+          "X": 5.11,
+          "2": 6.36,
+          "Over 2.5": 1.36,
+          "Under 2.5": 3.04
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.38,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.35,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.33,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Club+Brugge"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Club+Brugge"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -215,6 +1398,8 @@
       "league": "Premier League",
       "home_team": "Tottenham Hotspur",
       "away_team": "Bournemouth",
+      "home_rank": 12,
+      "away_rank": 11,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -262,18 +1447,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "L",
+            "D",
+            "D",
+            "W"
+          ],
+          "avg_gf": 1.0,
+          "avg_ga": 1.2,
+          "over25_pct": 20,
+          "gg_pct": 60,
+          "avg_corners": 7.1,
+          "avg_cards": 2.2
+        },
+        "away": {
+          "last5": [
+            "D",
+            "L",
+            "L",
+            "D",
+            "W"
+          ],
+          "avg_gf": 0.8,
+          "avg_ga": 1.6,
+          "over25_pct": 40,
+          "gg_pct": 60,
+          "avg_corners": 6.2,
+          "avg_cards": 1.9
+        }
+      },
+      "stats": {
+        "avg_total_corners": 13.3,
+        "avg_total_cards": 4.1,
+        "home_avg_corners": 7.1,
+        "away_avg_corners": 6.2,
+        "home_avg_cards": 2.2,
+        "away_avg_cards": 1.9
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 3.2,
+          "1": 2.19,
+          "X": 3.53,
+          "Over 2.5": 1.74,
+          "Under 2.5": 2.11
+        },
+        "market_avg": {
+          "1": 2.19,
+          "X": 3.53,
+          "2": 3.15,
+          "Over 2.5": 1.76,
+          "Under 2.5": 2.07
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.74,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.76,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Tottenham+Hotspur"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Tottenham+Hotspur"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -284,6 +1529,8 @@
       "league": "Premier League",
       "home_team": "Ipswich Town",
       "away_team": "Brentford",
+      "home_rank": 19,
+      "away_rank": 6,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
       "sources": [
@@ -313,18 +1560,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "D"
+          ],
+          "avg_gf": 0.6,
+          "avg_ga": 2.6,
+          "over25_pct": 80,
+          "gg_pct": 40,
+          "avg_corners": 3.3,
+          "avg_cards": 2.2
+        },
+        "away": {
+          "last5": [
+            "L",
+            "W",
+            "D",
+            "D",
+            "W"
+          ],
+          "avg_gf": 1.8,
+          "avg_ga": 1.2,
+          "over25_pct": 40,
+          "gg_pct": 60,
+          "avg_corners": 4.1,
+          "avg_cards": 1.2
+        }
+      },
+      "stats": {
+        "avg_total_corners": 7.4,
+        "avg_total_cards": 3.4,
+        "home_avg_corners": 3.3,
+        "away_avg_corners": 4.1,
+        "home_avg_cards": 2.2,
+        "away_avg_cards": 1.2
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 1.68,
+          "1": 4.69,
+          "X": 4.12,
+          "Over 2.5": 1.61,
+          "Under 2.5": 2.36
+        },
+        "market_avg": {
+          "1": 4.58,
+          "X": 4.09,
+          "2": 1.69,
+          "Over 2.5": 1.61,
+          "Under 2.5": 2.3
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.68,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.69,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.6,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Ipswich+Town"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Ipswich+Town"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -335,6 +1642,8 @@
       "league": "Premier League",
       "home_team": "Fulham",
       "away_team": "Brighton and Hove Albion",
+      "home_rank": 17,
+      "away_rank": 3,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -382,18 +1691,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "L",
+            "D",
+            "D",
+            "L"
+          ],
+          "avg_gf": 0.8,
+          "avg_ga": 2.0,
+          "over25_pct": 60,
+          "gg_pct": 60,
+          "avg_corners": 5.0,
+          "avg_cards": 2.2
+        },
+        "away": {
+          "last5": [
+            "W",
+            "W",
+            "D",
+            "D",
+            "L"
+          ],
+          "avg_gf": 1.2,
+          "avg_ga": 0.4,
+          "over25_pct": 40,
+          "gg_pct": 20,
+          "avg_corners": 5.0,
+          "avg_cards": 2.5
+        }
+      },
+      "stats": {
+        "avg_total_corners": 10.0,
+        "avg_total_cards": 4.7,
+        "home_avg_corners": 5.0,
+        "away_avg_corners": 5.0,
+        "home_avg_cards": 2.2,
+        "away_avg_cards": 2.5
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 1.9,
+          "1": 3.98,
+          "X": 3.66,
+          "Over 2.5": 1.79,
+          "Under 2.5": 2.04
+        },
+        "market_avg": {
+          "1": 3.93,
+          "X": 3.65,
+          "2": 1.9,
+          "Over 2.5": 1.78,
+          "Under 2.5": 2.03
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.79,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.78,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Fulham"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Fulham"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -404,6 +1773,8 @@
       "league": "Premier League",
       "home_team": "Everton",
       "away_team": "Sunderland",
+      "home_rank": 14,
+      "away_rank": 16,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -433,18 +1804,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "L",
+            "D",
+            "L",
+            "D"
+          ],
+          "avg_gf": 1.2,
+          "avg_ga": 1.8,
+          "over25_pct": 80,
+          "gg_pct": 100,
+          "avg_corners": 4.9,
+          "avg_cards": 2.2
+        },
+        "away": {
+          "last5": [
+            "D",
+            "D",
+            "W",
+            "L",
+            "L"
+          ],
+          "avg_gf": 1.2,
+          "avg_ga": 1.6,
+          "over25_pct": 60,
+          "gg_pct": 60,
+          "avg_corners": 2.8,
+          "avg_cards": 2.2
+        }
+      },
+      "stats": {
+        "avg_total_corners": 7.7,
+        "avg_total_cards": 4.4,
+        "home_avg_corners": 4.9,
+        "away_avg_corners": 2.8,
+        "home_avg_cards": 2.2,
+        "away_avg_cards": 2.2
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 1.83,
+          "2": 4.61,
+          "X": 3.48,
+          "Over 2.5": 2.13,
+          "Under 2.5": 1.73
+        },
+        "market_avg": {
+          "1": 1.83,
+          "X": 3.47,
+          "2": 4.54,
+          "Over 2.5": 2.1,
+          "Under 2.5": 1.73
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.83,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.83,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.75,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Everton"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Everton"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -455,6 +1886,8 @@
       "league": "Belgian Pro League",
       "home_team": "KV Kortrijk",
       "away_team": "Cercle Brugge KSV",
+      "home_rank": 18,
+      "away_rank": 15,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -502,18 +1935,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "D",
+            "D",
+            "L",
+            "L"
+          ],
+          "avg_gf": 0.8,
+          "avg_ga": 2.0,
+          "over25_pct": 40,
+          "gg_pct": 60,
+          "avg_corners": 3.4,
+          "avg_cards": 2.5
+        },
+        "away": {
+          "last5": [
+            "D",
+            "L",
+            "W",
+            "W",
+            "W"
+          ],
+          "avg_gf": 1.6,
+          "avg_ga": 1.4,
+          "over25_pct": 60,
+          "gg_pct": 40,
+          "avg_corners": 4.3,
+          "avg_cards": 1.6
+        }
+      },
+      "stats": {
+        "avg_total_corners": 7.7,
+        "avg_total_cards": 4.1,
+        "home_avg_corners": 3.4,
+        "away_avg_corners": 4.3,
+        "home_avg_cards": 2.5,
+        "away_avg_cards": 1.6
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 2.7,
+          "1": 2.45,
+          "X": 3.45,
+          "Over 2.5": 1.68,
+          "Under 2.5": 2.13
+        },
+        "market_avg": {
+          "1": 2.35,
+          "X": 3.43,
+          "2": 2.65,
+          "Over 2.5": 1.68,
+          "Under 2.5": 2.1
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.68,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.68,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=KV+Kortrijk"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=KV+Kortrijk"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -524,6 +2017,8 @@
       "league": "Scottish Premiership",
       "home_team": "St Johnstone",
       "away_team": "Aberdeen",
+      "home_rank": 6,
+      "away_rank": 11,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -571,18 +2066,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "D",
+            "L",
+            "L",
+            "W",
+            "L"
+          ],
+          "avg_gf": 2.4,
+          "avg_ga": 3.0,
+          "over25_pct": 100,
+          "gg_pct": 100,
+          "avg_corners": 4.0,
+          "avg_cards": 1.7
+        },
+        "away": {
+          "last5": [
+            "L",
+            "D",
+            "L",
+            "L",
+            "W"
+          ],
+          "avg_gf": 0.8,
+          "avg_ga": 1.8,
+          "over25_pct": 60,
+          "gg_pct": 40,
+          "avg_corners": 5.4,
+          "avg_cards": 1.6
+        }
+      },
+      "stats": {
+        "avg_total_corners": 9.4,
+        "avg_total_cards": 3.3,
+        "home_avg_corners": 4.0,
+        "away_avg_corners": 5.4,
+        "home_avg_cards": 1.7,
+        "away_avg_cards": 1.6
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 2.8,
+          "1": 2.32,
+          "X": 3.4,
+          "Over 2.5": 1.7,
+          "Under 2.5": 2.08
+        },
+        "market_avg": {
+          "1": 2.34,
+          "X": 3.39,
+          "2": 2.74,
+          "Over 2.5": 1.68,
+          "Under 2.5": 2.06
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.7,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.68,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=St+Johnstone"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=St+Johnstone"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -593,6 +2148,8 @@
       "league": "Scottish Premiership",
       "home_team": "Celtic",
       "away_team": "Motherwell",
+      "home_rank": 2,
+      "away_rank": 8,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -640,18 +2197,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "W"
+          ],
+          "avg_gf": 3.2,
+          "avg_ga": 1.2,
+          "over25_pct": 100,
+          "gg_pct": 80,
+          "avg_corners": 8.5,
+          "avg_cards": 1.9
+        },
+        "away": {
+          "last5": [
+            "W",
+            "L",
+            "L",
+            "D",
+            "W"
+          ],
+          "avg_gf": 1.2,
+          "avg_ga": 1.0,
+          "over25_pct": 40,
+          "gg_pct": 20,
+          "avg_corners": 5.9,
+          "avg_cards": 2.1
+        }
+      },
+      "stats": {
+        "avg_total_corners": 14.4,
+        "avg_total_cards": 4.0,
+        "home_avg_corners": 8.5,
+        "away_avg_corners": 5.9,
+        "home_avg_cards": 1.9,
+        "away_avg_cards": 2.1
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 1.17,
+          "2": 12.5,
+          "X": 7.1,
+          "Over 2.5": 1.29,
+          "Under 2.5": 3.35
+        },
+        "market_avg": {
+          "1": 1.18,
+          "X": 6.92,
+          "2": 11.03,
+          "Over 2.5": 1.29,
+          "Under 2.5": 3.35
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.17,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.18,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Celtic"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Celtic"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -662,6 +2279,8 @@
       "league": "Scottish Premiership",
       "home_team": "Dundee FC",
       "away_team": "St Mirren",
+      "home_rank": 5,
+      "away_rank": 7,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -709,18 +2328,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "W",
+            "L",
+            "L",
+            "L",
+            "W"
+          ],
+          "avg_gf": 0.8,
+          "avg_ga": 1.6,
+          "over25_pct": 40,
+          "gg_pct": 40,
+          "avg_corners": 5.6,
+          "avg_cards": 1.0
+        },
+        "away": {
+          "last5": [
+            "D",
+            "W",
+            "L",
+            "W",
+            "L"
+          ],
+          "avg_gf": 1.8,
+          "avg_ga": 2.4,
+          "over25_pct": 80,
+          "gg_pct": 60,
+          "avg_corners": 4.2,
+          "avg_cards": 2.7
+        }
+      },
+      "stats": {
+        "avg_total_corners": 9.8,
+        "avg_total_cards": 3.7,
+        "home_avg_corners": 5.6,
+        "away_avg_corners": 4.2,
+        "home_avg_cards": 1.0,
+        "away_avg_cards": 2.7
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 2.45,
+          "2": 2.62,
+          "X": 3.4,
+          "Over 2.5": 1.75,
+          "Under 2.5": 1.98
+        },
+        "market_avg": {
+          "1": 2.43,
+          "X": 3.33,
+          "2": 2.65,
+          "Over 2.5": 1.72,
+          "Under 2.5": 1.98
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.75,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.72,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Dundee+FC"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Dundee+FC"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -731,6 +2410,8 @@
       "league": "Scottish Premiership",
       "home_team": "Falkirk F.C.",
       "away_team": "Dundee United",
+      "home_rank": 4,
+      "away_rank": 5,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -778,18 +2459,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "D",
+            "D",
+            "L",
+            "D",
+            "L"
+          ],
+          "avg_gf": 0.8,
+          "avg_ga": 1.2,
+          "over25_pct": 40,
+          "gg_pct": 60,
+          "avg_corners": 4.1,
+          "avg_cards": 2.4
+        },
+        "away": {
+          "last5": [
+            "W",
+            "L",
+            "L",
+            "L",
+            "W"
+          ],
+          "avg_gf": 0.8,
+          "avg_ga": 1.6,
+          "over25_pct": 40,
+          "gg_pct": 40,
+          "avg_corners": 5.6,
+          "avg_cards": 1.0
+        }
+      },
+      "stats": {
+        "avg_total_corners": 9.7,
+        "avg_total_cards": 3.4,
+        "home_avg_corners": 4.1,
+        "away_avg_corners": 5.6,
+        "home_avg_cards": 2.4,
+        "away_avg_cards": 1.0
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 2.35,
+          "1": 2.72,
+          "X": 3.45,
+          "Over 2.5": 1.52,
+          "Under 2.5": 2.42
+        },
+        "market_avg": {
+          "1": 2.63,
+          "X": 3.5,
+          "2": 2.38,
+          "Over 2.5": 1.52,
+          "Under 2.5": 2.32
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.52,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.52,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Falkirk+F.C."
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Falkirk+F.C."
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -800,6 +2541,8 @@
       "league": "Belgian Pro League",
       "home_team": "Leuven",
       "away_team": "Westerlo",
+      "home_rank": 13,
+      "away_rank": 12,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -847,18 +2590,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "W",
+            "D",
+            "L",
+            "W"
+          ],
+          "avg_gf": 1.2,
+          "avg_ga": 0.8,
+          "over25_pct": 20,
+          "gg_pct": 20,
+          "avg_corners": 5.5,
+          "avg_cards": 2.4
+        },
+        "away": {
+          "last5": [
+            "W",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "avg_gf": 1.0,
+          "avg_ga": 2.4,
+          "over25_pct": 60,
+          "gg_pct": 60,
+          "avg_corners": 3.7,
+          "avg_cards": 1.0
+        }
+      },
+      "stats": {
+        "avg_total_corners": 9.2,
+        "avg_total_cards": 3.4,
+        "home_avg_corners": 5.5,
+        "away_avg_corners": 3.7,
+        "home_avg_cards": 2.4,
+        "away_avg_cards": 1.0
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 1.98,
+          "2": 3.55,
+          "X": 3.6,
+          "Over 2.5": 1.54,
+          "Under 2.5": 2.42
+        },
+        "market_avg": {
+          "1": 1.95,
+          "X": 3.67,
+          "2": 3.24,
+          "Over 2.5": 1.54,
+          "Under 2.5": 2.42
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.54,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.54,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Leuven"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Leuven"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -869,6 +2672,8 @@
       "league": "Premier League",
       "home_team": "Hull City",
       "away_team": "Liverpool",
+      "home_rank": 9,
+      "away_rank": 4,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
       "sources": [
@@ -877,18 +2682,78 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": null,
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "W",
+            "W",
+            "D",
+            "W"
+          ],
+          "avg_gf": 1.8,
+          "avg_ga": 1.0,
+          "over25_pct": 40,
+          "gg_pct": 60,
+          "avg_corners": 4.4,
+          "avg_cards": 2.7
+        },
+        "away": {
+          "last5": [
+            "W",
+            "D",
+            "L",
+            "W",
+            "D"
+          ],
+          "avg_gf": 1.0,
+          "avg_ga": 1.2,
+          "over25_pct": 60,
+          "gg_pct": 60,
+          "avg_corners": 8.0,
+          "avg_cards": 2.5
+        }
+      },
+      "stats": {
+        "avg_total_corners": 12.4,
+        "avg_total_cards": 5.2,
+        "home_avg_corners": 4.4,
+        "away_avg_corners": 8.0,
+        "home_avg_cards": 2.7,
+        "away_avg_cards": 2.5
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 5.85,
+          "2": 1.53,
+          "X": 4.4,
+          "Over 2.5": 1.59,
+          "Under 2.5": 2.4
+        },
+        "market_avg": {
+          "1": 5.79,
+          "X": 4.47,
+          "2": 1.52,
+          "Over 2.5": 1.59,
+          "Under 2.5": 2.35
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.53,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.52,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.47,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Hull+City"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Hull+City"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -899,6 +2764,8 @@
       "league": "Scottish Premiership",
       "home_team": "Kilmarnock",
       "away_team": "Rangers",
+      "home_rank": 12,
+      "away_rank": 1,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
       "sources": [
@@ -946,18 +2813,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "W",
+            "W",
+            "L",
+            "W"
+          ],
+          "avg_gf": 1.8,
+          "avg_ga": 1.0,
+          "over25_pct": 60,
+          "gg_pct": 60,
+          "avg_corners": 5.5,
+          "avg_cards": 2.3
+        },
+        "away": {
+          "last5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "avg_gf": 2.8,
+          "avg_ga": 1.0,
+          "over25_pct": 100,
+          "gg_pct": 80,
+          "avg_corners": 6.9,
+          "avg_cards": 1.8
+        }
+      },
+      "stats": {
+        "avg_total_corners": 12.4,
+        "avg_total_cards": 4.1,
+        "home_avg_corners": 5.5,
+        "away_avg_corners": 6.9,
+        "home_avg_cards": 2.3,
+        "away_avg_cards": 1.8
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 8.3,
+          "2": 1.28,
+          "X": 5.7,
+          "Over 2.5": 1.41,
+          "Under 2.5": 2.82
+        },
+        "market_avg": {
+          "1": 8.36,
+          "X": 5.49,
+          "2": 1.28,
+          "Over 2.5": 1.41,
+          "Under 2.5": 2.82
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.28,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.28,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Kilmarnock"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Kilmarnock"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -968,6 +2895,8 @@
       "league": "Belgian Pro League",
       "home_team": "RAAL La Louvière",
       "away_team": "SK Beveren",
+      "home_rank": 17,
+      "away_rank": 10,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -976,18 +2905,78 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
       "h2h": null,
+      "form": {
+        "home": {
+          "last5": [
+            "D",
+            "D",
+            "W",
+            "L",
+            "L"
+          ],
+          "avg_gf": 1.4,
+          "avg_ga": 1.8,
+          "over25_pct": 60,
+          "gg_pct": 40,
+          "avg_corners": 3.8,
+          "avg_cards": 2.3
+        },
+        "away": {
+          "last5": [
+            "D",
+            "W",
+            "D",
+            "W",
+            "L"
+          ],
+          "avg_gf": 1.0,
+          "avg_ga": 0.8,
+          "over25_pct": 40,
+          "gg_pct": 20,
+          "avg_corners": 6.7,
+          "avg_cards": 2.3
+        }
+      },
+      "stats": {
+        "avg_total_corners": 10.5,
+        "avg_total_cards": 4.6,
+        "home_avg_corners": 3.8,
+        "away_avg_corners": 6.7,
+        "home_avg_cards": 2.3,
+        "away_avg_cards": 2.3
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 2.88,
+          "2": 2.35,
+          "X": 3.35,
+          "Over 2.5": 1.8,
+          "Under 2.5": 1.97
+        },
+        "market_avg": {
+          "1": 2.76,
+          "X": 3.32,
+          "2": 2.33,
+          "Over 2.5": 1.81,
+          "Under 2.5": 1.93
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.8,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.81,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=RAAL+La+Louvi%C3%A8re"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=RAAL+La+Louvi%C3%A8re"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -998,6 +2987,8 @@
       "league": "Belgian Pro League",
       "home_team": "Standard Liege",
       "away_team": "Union Saint-Gilloise",
+      "home_rank": 7,
+      "away_rank": 1,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
       "sources": [
@@ -1045,18 +3036,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "L",
+            "W",
+            "W",
+            "W"
+          ],
+          "avg_gf": 2.0,
+          "avg_ga": 1.6,
+          "over25_pct": 80,
+          "gg_pct": 60,
+          "avg_corners": 5.3,
+          "avg_cards": 0.9
+        },
+        "away": {
+          "last5": [
+            "D",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "avg_gf": 2.2,
+          "avg_ga": 0.6,
+          "over25_pct": 60,
+          "gg_pct": 40,
+          "avg_corners": 6.9,
+          "avg_cards": 1.4
+        }
+      },
+      "stats": {
+        "avg_total_corners": 12.2,
+        "avg_total_cards": 2.3,
+        "home_avg_corners": 5.3,
+        "away_avg_corners": 6.9,
+        "home_avg_cards": 0.9,
+        "away_avg_cards": 1.4
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 6.2,
+          "2": 1.49,
+          "X": 4.25,
+          "Over 2.5": 1.63,
+          "Under 2.5": 2.22
+        },
+        "market_avg": {
+          "1": 5.49,
+          "X": 4.18,
+          "2": 1.48,
+          "Over 2.5": 1.6,
+          "Under 2.5": 2.22
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.49,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.48,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.45,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Standard+Liege"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Standard+Liege"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1067,6 +3118,8 @@
       "league": "Premier League",
       "home_team": "Newcastle United",
       "away_team": "Manchester City",
+      "home_rank": 8,
+      "away_rank": 2,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
       "sources": [
@@ -1114,18 +3167,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "avg_gf": 2.0,
+          "avg_ga": 0.6,
+          "over25_pct": 60,
+          "gg_pct": 40,
+          "avg_corners": 5.8,
+          "avg_cards": 3.7
+        },
+        "away": {
+          "last5": [
+            "W",
+            "D",
+            "D",
+            "W",
+            "D"
+          ],
+          "avg_gf": 2.0,
+          "avg_ga": 1.4,
+          "over25_pct": 60,
+          "gg_pct": 80,
+          "avg_corners": 6.2,
+          "avg_cards": 1.6
+        }
+      },
+      "stats": {
+        "avg_total_corners": 12.0,
+        "avg_total_cards": 5.3,
+        "home_avg_corners": 5.8,
+        "away_avg_corners": 6.2,
+        "home_avg_cards": 3.7,
+        "away_avg_cards": 1.6
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 1.82,
+          "1": 3.92,
+          "X": 4.03,
+          "Over 2.5": 1.51,
+          "Under 2.5": 2.6
+        },
+        "market_avg": {
+          "1": 3.84,
+          "X": 4.02,
+          "2": 1.83,
+          "Over 2.5": 1.5,
+          "Under 2.5": 2.59
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.82,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.83,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.7,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Newcastle+United"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Newcastle+United"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1136,6 +3249,8 @@
       "league": "Scottish Premiership",
       "home_team": "Hearts",
       "away_team": "Hibernian",
+      "home_rank": 3,
+      "away_rank": 10,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -1183,18 +3298,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "avg_gf": 3.2,
+          "avg_ga": 1.2,
+          "over25_pct": 100,
+          "gg_pct": 60,
+          "avg_corners": 5.2,
+          "avg_cards": 2.2
+        },
+        "away": {
+          "last5": [
+            "D",
+            "L",
+            "W",
+            "L",
+            "W"
+          ],
+          "avg_gf": 1.4,
+          "avg_ga": 1.8,
+          "over25_pct": 100,
+          "gg_pct": 80,
+          "avg_corners": 4.8,
+          "avg_cards": 2.0
+        }
+      },
+      "stats": {
+        "avg_total_corners": 10.0,
+        "avg_total_cards": 4.2,
+        "home_avg_corners": 5.2,
+        "away_avg_corners": 4.8,
+        "home_avg_cards": 2.2,
+        "away_avg_cards": 2.0
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 1.55,
+          "2": 4.9,
+          "X": 4.15,
+          "Over 2.5": 1.58,
+          "Under 2.5": 2.28
+        },
+        "market_avg": {
+          "1": 1.53,
+          "X": 4.15,
+          "2": 5.06,
+          "Over 2.5": 1.55,
+          "Under 2.5": 2.25
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.55,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.53,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Hearts"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Hearts"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1205,6 +3380,8 @@
       "league": "Belgian Pro League",
       "home_team": "Anderlecht",
       "away_team": "Sint Truiden",
+      "home_rank": 3,
+      "away_rank": 11,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -1252,18 +3429,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "D"
+          ],
+          "avg_gf": 1.6,
+          "avg_ga": 0.2,
+          "over25_pct": 20,
+          "gg_pct": 20,
+          "avg_corners": 4.9,
+          "avg_cards": 2.8
+        },
+        "away": {
+          "last5": [
+            "W",
+            "D",
+            "D",
+            "D",
+            "W"
+          ],
+          "avg_gf": 3.2,
+          "avg_ga": 1.8,
+          "over25_pct": 100,
+          "gg_pct": 100,
+          "avg_corners": 6.7,
+          "avg_cards": 2.0
+        }
+      },
+      "stats": {
+        "avg_total_corners": 11.6,
+        "avg_total_cards": 4.8,
+        "home_avg_corners": 4.9,
+        "away_avg_corners": 6.7,
+        "home_avg_cards": 2.8,
+        "away_avg_cards": 2.0
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 1.88,
+          "2": 3.65,
+          "X": 3.85,
+          "Over 2.5": 1.52,
+          "Under 2.5": 2.47
+        },
+        "market_avg": {
+          "1": 1.79,
+          "X": 3.82,
+          "2": 3.64,
+          "Over 2.5": 1.51,
+          "Under 2.5": 2.41
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.88,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.79,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.73,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Anderlecht"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Anderlecht"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1274,6 +3511,8 @@
       "league": "Premier League",
       "home_team": "Coventry City",
       "away_team": "Chelsea",
+      "home_rank": 15,
+      "away_rank": 10,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
       "sources": [
@@ -1282,18 +3521,78 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": null,
+      "form": {
+        "home": {
+          "last5": [
+            "D",
+            "L",
+            "L",
+            "W",
+            "L"
+          ],
+          "avg_gf": 0.8,
+          "avg_ga": 2.6,
+          "over25_pct": 60,
+          "gg_pct": 40,
+          "avg_corners": 3.7,
+          "avg_cards": 1.3
+        },
+        "away": {
+          "last5": [
+            "L",
+            "D",
+            "W",
+            "W",
+            "L"
+          ],
+          "avg_gf": 2.0,
+          "avg_ga": 1.8,
+          "over25_pct": 80,
+          "gg_pct": 60,
+          "avg_corners": 5.8,
+          "avg_cards": 2.8
+        }
+      },
+      "stats": {
+        "avg_total_corners": 9.5,
+        "avg_total_cards": 4.1,
+        "home_avg_corners": 3.7,
+        "away_avg_corners": 5.8,
+        "home_avg_cards": 1.3,
+        "away_avg_cards": 2.8
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 1.6,
+          "1": 5.08,
+          "X": 4.36,
+          "Over 2.5": 1.52,
+          "Under 2.5": 2.58
+        },
+        "market_avg": {
+          "1": 4.67,
+          "X": 4.32,
+          "2": 1.64,
+          "Over 2.5": 1.51,
+          "Under 2.5": 2.56
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.6,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.64,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.55,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Coventry+City"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Coventry+City"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1304,6 +3603,8 @@
       "league": "Belgian Pro League",
       "home_team": "Genk",
       "away_team": "Lommel SK",
+      "home_rank": 6,
+      "away_rank": 9,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -1312,18 +3613,78 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": null,
+      "form": {
+        "home": {
+          "last5": [
+            "W",
+            "L",
+            "D",
+            "W",
+            "L"
+          ],
+          "avg_gf": 1.8,
+          "avg_ga": 1.6,
+          "over25_pct": 60,
+          "gg_pct": 40,
+          "avg_corners": 5.6,
+          "avg_cards": 1.6
+        },
+        "away": {
+          "last5": [
+            "D",
+            "D",
+            "L",
+            "L",
+            "D"
+          ],
+          "avg_gf": 1.4,
+          "avg_ga": 1.8,
+          "over25_pct": 60,
+          "gg_pct": 80,
+          "avg_corners": 5.3,
+          "avg_cards": 1.3
+        }
+      },
+      "stats": {
+        "avg_total_corners": 10.9,
+        "avg_total_cards": 2.9,
+        "home_avg_corners": 5.6,
+        "away_avg_corners": 5.3,
+        "home_avg_cards": 1.6,
+        "away_avg_cards": 1.3
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 1.34,
+          "2": 7.7,
+          "X": 5.2,
+          "Over 2.5": 1.39,
+          "Under 2.5": 2.91
+        },
+        "market_avg": {
+          "1": 1.32,
+          "X": 5.17,
+          "2": 6.85,
+          "Over 2.5": 1.39,
+          "Under 2.5": 2.91
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.34,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.32,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.3,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Genk"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Genk"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1334,6 +3695,8 @@
       "league": "Primeira Liga",
       "home_team": "Santa Clara",
       "away_team": "CF Estrela",
+      "home_rank": 4,
+      "away_rank": 14,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -1375,18 +3738,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "D",
+            "L",
+            "D",
+            "W",
+            "L"
+          ],
+          "avg_gf": 1.2,
+          "avg_ga": 1.4,
+          "over25_pct": 40,
+          "gg_pct": 60,
+          "avg_corners": 5.0,
+          "avg_cards": 3.5
+        },
+        "away": {
+          "last5": [
+            "D",
+            "L",
+            "W",
+            "D",
+            "L"
+          ],
+          "avg_gf": 1.4,
+          "avg_ga": 1.6,
+          "over25_pct": 40,
+          "gg_pct": 80,
+          "avg_corners": 3.9,
+          "avg_cards": 2.3
+        }
+      },
+      "stats": {
+        "avg_total_corners": 8.9,
+        "avg_total_cards": 5.8,
+        "home_avg_corners": 5.0,
+        "away_avg_corners": 3.9,
+        "home_avg_cards": 3.5,
+        "away_avg_cards": 2.3
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 3.7,
+          "1": 1.98,
+          "X": 3.3,
+          "Over 2.5": 1.98,
+          "Under 2.5": 1.75
+        },
+        "market_avg": {
+          "1": 1.94,
+          "X": 3.32,
+          "2": 3.61,
+          "Over 2.5": 2.0,
+          "Under 2.5": 1.73
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.98,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.94,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Santa+Clara"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Santa+Clara"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1397,6 +3820,8 @@
       "league": "Premier League",
       "home_team": "Manchester United",
       "away_team": "Nottingham Forest",
+      "home_rank": 20,
+      "away_rank": 13,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -1444,18 +3869,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "L"
+          ],
+          "avg_gf": 1.4,
+          "avg_ga": 2.4,
+          "over25_pct": 100,
+          "gg_pct": 80,
+          "avg_corners": 5.6,
+          "avg_cards": 2.5
+        },
+        "away": {
+          "last5": [
+            "W",
+            "D",
+            "D",
+            "D",
+            "W"
+          ],
+          "avg_gf": 1.6,
+          "avg_ga": 1.2,
+          "over25_pct": 60,
+          "gg_pct": 80,
+          "avg_corners": 3.8,
+          "avg_cards": 1.7
+        }
+      },
+      "stats": {
+        "avg_total_corners": 9.4,
+        "avg_total_cards": 4.2,
+        "home_avg_corners": 5.6,
+        "away_avg_corners": 3.8,
+        "home_avg_cards": 2.5,
+        "away_avg_cards": 1.7
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 2.09,
+          "2": 3.24,
+          "X": 3.79,
+          "Over 2.5": 1.67,
+          "Under 2.5": 2.23
+        },
+        "market_avg": {
+          "1": 2.09,
+          "X": 3.71,
+          "2": 3.24,
+          "Over 2.5": 1.67,
+          "Under 2.5": 2.19
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.67,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.67,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Manchester+United"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Manchester+United"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1466,6 +3951,8 @@
       "league": "Belgian Pro League",
       "home_team": "Gent",
       "away_team": "Royal Antwerp",
+      "home_rank": 4,
+      "away_rank": 14,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -1513,18 +4000,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "D",
+            "L",
+            "L",
+            "W"
+          ],
+          "avg_gf": 1.2,
+          "avg_ga": 1.8,
+          "over25_pct": 60,
+          "gg_pct": 60,
+          "avg_corners": 5.8,
+          "avg_cards": 2.2
+        },
+        "away": {
+          "last5": [
+            "W",
+            "D",
+            "L",
+            "D",
+            "D"
+          ],
+          "avg_gf": 1.4,
+          "avg_ga": 1.4,
+          "over25_pct": 60,
+          "gg_pct": 60,
+          "avg_corners": 4.0,
+          "avg_cards": 3.7
+        }
+      },
+      "stats": {
+        "avg_total_corners": 9.8,
+        "avg_total_cards": 5.9,
+        "home_avg_corners": 5.8,
+        "away_avg_corners": 4.0,
+        "home_avg_cards": 2.2,
+        "away_avg_cards": 3.7
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 1.68,
+          "2": 4.85,
+          "X": 3.8,
+          "Over 2.5": 1.76,
+          "Under 2.5": 2.02
+        },
+        "market_avg": {
+          "1": 1.63,
+          "X": 3.78,
+          "2": 4.66,
+          "Over 2.5": 1.74,
+          "Under 2.5": 2.01
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.68,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.63,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.61,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Gent"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Gent"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1535,6 +4082,8 @@
       "league": "Belgian Pro League",
       "home_team": "KV Mechelen",
       "away_team": "SV Zulte-Waregem",
+      "home_rank": 16,
+      "away_rank": 8,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -1564,18 +4113,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "D",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "avg_gf": 0.6,
+          "avg_ga": 3.0,
+          "over25_pct": 60,
+          "gg_pct": 60,
+          "avg_corners": 5.4,
+          "avg_cards": 2.3
+        },
+        "away": {
+          "last5": [
+            "D",
+            "W",
+            "W",
+            "D",
+            "L"
+          ],
+          "avg_gf": 2.2,
+          "avg_ga": 2.2,
+          "over25_pct": 80,
+          "gg_pct": 80,
+          "avg_corners": 3.5,
+          "avg_cards": 1.8
+        }
+      },
+      "stats": {
+        "avg_total_corners": 8.9,
+        "avg_total_cards": 4.1,
+        "home_avg_corners": 5.4,
+        "away_avg_corners": 3.5,
+        "home_avg_cards": 2.3,
+        "away_avg_cards": 1.8
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 2.82,
+          "2": 2.4,
+          "X": 3.35,
+          "Over 2.5": 1.76,
+          "Under 2.5": 2.02
+        },
+        "market_avg": {
+          "1": 2.73,
+          "X": 3.34,
+          "2": 2.33,
+          "Over 2.5": 1.74,
+          "Under 2.5": 2.01
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.76,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.74,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=KV+Mechelen"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=KV+Mechelen"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1586,6 +4195,8 @@
       "league": "Premier League",
       "home_team": "Crystal Palace",
       "away_team": "Arsenal",
+      "home_rank": 18,
+      "away_rank": 1,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
       "sources": [
@@ -1633,18 +4244,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "D",
+            "W",
+            "D",
+            "L",
+            "L"
+          ],
+          "avg_gf": 2.0,
+          "avg_ga": 2.2,
+          "over25_pct": 100,
+          "gg_pct": 100,
+          "avg_corners": 3.0,
+          "avg_cards": 2.3
+        },
+        "away": {
+          "last5": [
+            "W",
+            "W",
+            "D",
+            "D",
+            "D"
+          ],
+          "avg_gf": 2.2,
+          "avg_ga": 1.4,
+          "over25_pct": 60,
+          "gg_pct": 100,
+          "avg_corners": 5.3,
+          "avg_cards": 2.0
+        }
+      },
+      "stats": {
+        "avg_total_corners": 8.3,
+        "avg_total_cards": 4.3,
+        "home_avg_corners": 3.0,
+        "away_avg_corners": 5.3,
+        "home_avg_cards": 2.3,
+        "away_avg_cards": 2.0
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 1.43,
+          "1": 6.91,
+          "X": 4.78,
+          "Over 2.5": 1.59,
+          "Under 2.5": 2.39
+        },
+        "market_avg": {
+          "1": 6.86,
+          "X": 4.77,
+          "2": 1.43,
+          "Over 2.5": 1.57,
+          "Under 2.5": 2.38
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.43,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.43,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.36,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Crystal+Palace"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Crystal+Palace"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1655,6 +4326,8 @@
       "league": "Primeira Liga",
       "home_team": "CS Maritimo",
       "away_team": "Braga",
+      "home_rank": 17,
+      "away_rank": 7,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
       "sources": [
@@ -1663,18 +4336,78 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": null,
+      "form": {
+        "home": {
+          "last5": [
+            "D",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "avg_gf": 1.0,
+          "avg_ga": 2.0,
+          "over25_pct": 60,
+          "gg_pct": 80,
+          "avg_corners": 4.8,
+          "avg_cards": 3.1
+        },
+        "away": {
+          "last5": [
+            "L",
+            "W",
+            "D",
+            "W",
+            "W"
+          ],
+          "avg_gf": 2.0,
+          "avg_ga": 1.2,
+          "over25_pct": 60,
+          "gg_pct": 60,
+          "avg_corners": 6.2,
+          "avg_cards": 2.2
+        }
+      },
+      "stats": {
+        "avg_total_corners": 11.0,
+        "avg_total_cards": 5.3,
+        "home_avg_corners": 4.8,
+        "away_avg_corners": 6.2,
+        "home_avg_cards": 3.1,
+        "away_avg_cards": 2.2
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 1.65,
+          "1": 4.9,
+          "X": 3.6,
+          "Over 2.5": 1.88,
+          "Under 2.5": 1.85
+        },
+        "market_avg": {
+          "1": 5.1,
+          "X": 3.66,
+          "2": 1.6,
+          "Over 2.5": 1.87,
+          "Under 2.5": 1.84
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.65,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.6,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=CS+Maritimo"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=CS+Maritimo"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1685,6 +4418,8 @@
       "league": "Primeira Liga",
       "home_team": "Gil Vicente",
       "away_team": "Arouca",
+      "home_rank": 5,
+      "away_rank": 6,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -1732,18 +4467,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "W",
+            "L",
+            "L",
+            "W",
+            "W"
+          ],
+          "avg_gf": 1.4,
+          "avg_ga": 1.4,
+          "over25_pct": 60,
+          "gg_pct": 40,
+          "avg_corners": 3.9,
+          "avg_cards": 1.9
+        },
+        "away": {
+          "last5": [
+            "D",
+            "D",
+            "L",
+            "D",
+            "L"
+          ],
+          "avg_gf": 0.8,
+          "avg_ga": 1.2,
+          "over25_pct": 20,
+          "gg_pct": 60,
+          "avg_corners": 4.5,
+          "avg_cards": 2.7
+        }
+      },
+      "stats": {
+        "avg_total_corners": 8.4,
+        "avg_total_cards": 4.6,
+        "home_avg_corners": 3.9,
+        "away_avg_corners": 4.5,
+        "home_avg_cards": 1.9,
+        "away_avg_cards": 2.7
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 3.55,
+          "1": 2.08,
+          "X": 3.2,
+          "Over 2.5": 2.08,
+          "Under 2.5": 1.7
+        },
+        "market_avg": {
+          "1": 2.0,
+          "X": 3.22,
+          "2": 3.45,
+          "Over 2.5": 2.03,
+          "Under 2.5": 1.7
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 2.08,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 2.0,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Gil+Vicente"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Gil+Vicente"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1754,6 +4549,8 @@
       "league": "Primeira Liga",
       "home_team": "FC Porto",
       "away_team": "Nacional",
+      "home_rank": 1,
+      "away_rank": 11,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -1795,18 +4592,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "W",
+            "W",
+            "D",
+            "W",
+            "W"
+          ],
+          "avg_gf": 2.6,
+          "avg_ga": 1.6,
+          "over25_pct": 80,
+          "gg_pct": 80,
+          "avg_corners": 7.3,
+          "avg_cards": 2.7
+        },
+        "away": {
+          "last5": [
+            "D",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "avg_gf": 1.0,
+          "avg_ga": 1.2,
+          "over25_pct": 40,
+          "gg_pct": 40,
+          "avg_corners": 4.3,
+          "avg_cards": 2.3
+        }
+      },
+      "stats": {
+        "avg_total_corners": 11.6,
+        "avg_total_cards": 5.0,
+        "home_avg_corners": 7.3,
+        "away_avg_corners": 4.3,
+        "home_avg_cards": 2.7,
+        "away_avg_cards": 2.3
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 1.08,
+          "2": 24.0,
+          "X": 9.3,
+          "Over 2.5": 1.35,
+          "Under 2.5": 3.05
+        },
+        "market_avg": {
+          "1": 1.08,
+          "X": 9.16,
+          "2": 20.17,
+          "Over 2.5": 1.35,
+          "Under 2.5": 3.05
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.08,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.08,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=FC+Porto"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=FC+Porto"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1817,6 +4674,8 @@
       "league": "Primeira Liga",
       "home_team": "Casa Pia",
       "away_team": "Famalicão",
+      "home_rank": 16,
+      "away_rank": 10,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
       "sources": [
@@ -1864,18 +4723,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "D",
+            "L",
+            "D",
+            "D",
+            "D"
+          ],
+          "avg_gf": 1.0,
+          "avg_ga": 1.2,
+          "over25_pct": 20,
+          "gg_pct": 80,
+          "avg_corners": 3.7,
+          "avg_cards": 2.4
+        },
+        "away": {
+          "last5": [
+            "L",
+            "D",
+            "W",
+            "L",
+            "W"
+          ],
+          "avg_gf": 1.8,
+          "avg_ga": 2.2,
+          "over25_pct": 80,
+          "gg_pct": 60,
+          "avg_corners": 4.0,
+          "avg_cards": 2.4
+        }
+      },
+      "stats": {
+        "avg_total_corners": 7.7,
+        "avg_total_cards": 4.8,
+        "home_avg_corners": 3.7,
+        "away_avg_corners": 4.0,
+        "home_avg_cards": 2.4,
+        "away_avg_cards": 2.4
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 2.8,
+          "2": 2.42,
+          "X": 3.2,
+          "Over 2.5": 2.02,
+          "Under 2.5": 1.72
+        },
+        "market_avg": {
+          "1": 2.83,
+          "X": 3.16,
+          "2": 2.31,
+          "Over 2.5": 2.09,
+          "Under 2.5": 1.66
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 2.42,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 2.31,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Casa+Pia"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Casa+Pia"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1886,6 +4805,8 @@
       "league": "Premier League",
       "home_team": "Tottenham Hotspur",
       "away_team": "Brighton and Hove Albion",
+      "home_rank": 12,
+      "away_rank": 3,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -1933,18 +4854,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "L",
+            "D",
+            "D",
+            "W"
+          ],
+          "avg_gf": 1.0,
+          "avg_ga": 1.2,
+          "over25_pct": 20,
+          "gg_pct": 60,
+          "avg_corners": 7.1,
+          "avg_cards": 2.2
+        },
+        "away": {
+          "last5": [
+            "W",
+            "W",
+            "D",
+            "D",
+            "L"
+          ],
+          "avg_gf": 1.2,
+          "avg_ga": 0.4,
+          "over25_pct": 40,
+          "gg_pct": 20,
+          "avg_corners": 5.0,
+          "avg_cards": 2.5
+        }
+      },
+      "stats": {
+        "avg_total_corners": 12.1,
+        "avg_total_cards": 4.7,
+        "home_avg_corners": 7.1,
+        "away_avg_corners": 5.0,
+        "home_avg_cards": 2.2,
+        "away_avg_cards": 2.5
+      },
+      "all_odds": {
+        "betsson": {
+          "2": 2.67,
+          "1": 2.54,
+          "X": 3.52,
+          "Over 2.5": 1.74,
+          "Under 2.5": 2.11
+        },
+        "market_avg": {
+          "1": 2.53,
+          "X": 3.48,
+          "2": 2.6,
+          "Over 2.5": 1.75,
+          "Under 2.5": 2.06
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.74,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.75,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Tottenham+Hotspur"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Tottenham+Hotspur"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -1955,6 +4936,8 @@
       "league": "Premier League",
       "home_team": "Hull City",
       "away_team": "Leeds United",
+      "home_rank": 9,
+      "away_rank": 5,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
       "sources": [
@@ -1978,18 +4961,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "W",
+            "W",
+            "D",
+            "W"
+          ],
+          "avg_gf": 1.8,
+          "avg_ga": 1.0,
+          "over25_pct": 40,
+          "gg_pct": 60,
+          "avg_corners": 4.4,
+          "avg_cards": 2.7
+        },
+        "away": {
+          "last5": [
+            "L",
+            "W",
+            "L",
+            "D",
+            "W"
+          ],
+          "avg_gf": 1.6,
+          "avg_ga": 1.2,
+          "over25_pct": 80,
+          "gg_pct": 60,
+          "avg_corners": 5.3,
+          "avg_cards": 1.9
+        }
+      },
+      "stats": {
+        "avg_total_corners": 9.7,
+        "avg_total_cards": 4.6,
+        "home_avg_corners": 4.4,
+        "away_avg_corners": 5.3,
+        "home_avg_cards": 2.7,
+        "away_avg_cards": 1.9
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 4.99,
+          "2": 1.73,
+          "X": 3.66,
+          "Over 2.5": 2.03,
+          "Under 2.5": 1.8
+        },
+        "market_avg": {
+          "1": 4.82,
+          "X": 3.63,
+          "2": 1.72,
+          "Over 2.5": 2.03,
+          "Under 2.5": 1.77
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.73,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.72,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.65,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Hull+City"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Hull+City"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -2000,6 +5043,8 @@
       "league": "Premier League",
       "home_team": "Everton",
       "away_team": "Manchester City",
+      "home_rank": 14,
+      "away_rank": 2,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
       "sources": [
@@ -2047,18 +5092,78 @@
           }
         ]
       },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "L",
+            "D",
+            "L",
+            "D"
+          ],
+          "avg_gf": 1.2,
+          "avg_ga": 1.8,
+          "over25_pct": 80,
+          "gg_pct": 100,
+          "avg_corners": 4.9,
+          "avg_cards": 2.2
+        },
+        "away": {
+          "last5": [
+            "W",
+            "D",
+            "D",
+            "W",
+            "D"
+          ],
+          "avg_gf": 2.0,
+          "avg_ga": 1.4,
+          "over25_pct": 60,
+          "gg_pct": 80,
+          "avg_corners": 6.2,
+          "avg_cards": 1.6
+        }
+      },
+      "stats": {
+        "avg_total_corners": 11.1,
+        "avg_total_cards": 3.8,
+        "home_avg_corners": 4.9,
+        "away_avg_corners": 6.2,
+        "home_avg_cards": 2.2,
+        "away_avg_cards": 1.6
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 4.84,
+          "2": 1.66,
+          "X": 4.13,
+          "Over 2.5": 1.61,
+          "Under 2.5": 2.36
+        },
+        "market_avg": {
+          "1": 4.61,
+          "X": 4.09,
+          "2": 1.65,
+          "Over 2.5": 1.59,
+          "Under 2.5": 2.31
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.66,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.65,
+          "url": null
+        },
         "stoiximan": {
-          "odds": 1.57,
+          "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Everton"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Everton"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     },
@@ -2069,6 +5174,8 @@
       "league": "Primeira Liga",
       "home_team": "Benfica",
       "away_team": "Sporting Lisbon",
+      "home_rank": 2,
+      "away_rank": null,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -2077,18 +5184,64 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": null,
+      "form": {
+        "home": {
+          "last5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "avg_gf": 3.8,
+          "avg_ga": 1.2,
+          "over25_pct": 100,
+          "gg_pct": 60,
+          "avg_corners": 7.4,
+          "avg_cards": 1.8
+        },
+        "away": null
+      },
+      "stats": {
+        "avg_total_corners": null,
+        "avg_total_cards": null,
+        "home_avg_corners": 7.4,
+        "away_avg_corners": null,
+        "home_avg_cards": 1.8,
+        "away_avg_cards": null
+      },
+      "all_odds": {
+        "betsson": {
+          "1": 1.65,
+          "2": 4.25,
+          "X": 4.15,
+          "Over 2.5": 1.44,
+          "Under 2.5": 2.68
+        },
+        "market_avg": {
+          "1": 1.61,
+          "X": 4.04,
+          "2": 4.14,
+          "Over 2.5": 1.47,
+          "Under 2.5": 2.46
+        }
+      },
       "bookmakers": {
+        "betsson": {
+          "odds": 1.65,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.61,
+          "url": null
+        },
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Benfica"
         },
-        "novibet": {
+        "pamestoixima": {
           "odds": null,
-          "url": "https://www.novibet.gr/stoixima?search=Benfica"
-        },
-        "bet365": {
-          "odds": null,
-          "url": "https://www.bet365.gr/"
+          "url": "https://www.pamestoixima.gr/sports/football"
         }
       }
     }
