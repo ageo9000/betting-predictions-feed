@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:39:00.516892+00:00",
+  "updated_at": "2026-12-24T16:54:16.651898+00:00",
   "odds_updated_at": "2026-12-23T06:39:14.837903+00:00",
   "standings": {
     "Primeira Liga": [
@@ -29,14 +29,14 @@
       },
       {
         "team": "Sp Lisbon",
-        "played": 14,
-        "won": 9,
+        "played": 15,
+        "won": 10,
         "drawn": 3,
         "lost": 2,
-        "gf": 31,
-        "ga": 15,
-        "pts": 30,
-        "gd": 16,
+        "gf": 34,
+        "ga": 16,
+        "pts": 33,
+        "gd": 18,
         "rank": 3
       },
       {
@@ -52,6 +52,18 @@
         "rank": 4
       },
       {
+        "team": "Sp Braga",
+        "played": 15,
+        "won": 7,
+        "drawn": 3,
+        "lost": 5,
+        "gf": 22,
+        "ga": 19,
+        "pts": 24,
+        "gd": 3,
+        "rank": 5
+      },
+      {
         "team": "Gil Vicente",
         "played": 15,
         "won": 7,
@@ -61,7 +73,7 @@
         "ga": 14,
         "pts": 24,
         "gd": 1,
-        "rank": 5
+        "rank": 6
       },
       {
         "team": "Arouca",
@@ -73,30 +85,18 @@
         "ga": 13,
         "pts": 23,
         "gd": 4,
-        "rank": 6
-      },
-      {
-        "team": "Sp Braga",
-        "played": 14,
-        "won": 6,
-        "drawn": 3,
-        "lost": 5,
-        "gf": 19,
-        "ga": 17,
-        "pts": 21,
-        "gd": 2,
         "rank": 7
       },
       {
         "team": "Academico Viseu",
-        "played": 14,
+        "played": 15,
         "won": 6,
         "drawn": 3,
-        "lost": 5,
-        "gf": 18,
-        "ga": 19,
+        "lost": 6,
+        "gf": 20,
+        "ga": 22,
         "pts": 21,
-        "gd": -1,
+        "gd": -2,
         "rank": 8
       },
       {
@@ -209,14 +209,14 @@
       },
       {
         "team": "Estoril",
-        "played": 13,
+        "played": 14,
         "won": 1,
         "drawn": 3,
-        "lost": 9,
-        "gf": 8,
-        "ga": 23,
+        "lost": 10,
+        "gf": 9,
+        "ga": 26,
         "pts": 6,
-        "gd": -15,
+        "gd": -17,
         "rank": 18
       }
     ],
@@ -436,6 +436,152 @@
         "pts": 6,
         "gd": -24,
         "rank": 18
+      }
+    ],
+    "Scottish Premiership": [
+      {
+        "team": "Rangers",
+        "played": 18,
+        "won": 14,
+        "drawn": 3,
+        "lost": 1,
+        "gf": 37,
+        "ga": 15,
+        "pts": 45,
+        "gd": 22,
+        "rank": 1
+      },
+      {
+        "team": "Celtic",
+        "played": 18,
+        "won": 14,
+        "drawn": 1,
+        "lost": 3,
+        "gf": 44,
+        "ga": 16,
+        "pts": 43,
+        "gd": 28,
+        "rank": 2
+      },
+      {
+        "team": "Hearts",
+        "played": 18,
+        "won": 11,
+        "drawn": 2,
+        "lost": 5,
+        "gf": 50,
+        "ga": 28,
+        "pts": 35,
+        "gd": 22,
+        "rank": 3
+      },
+      {
+        "team": "Falkirk",
+        "played": 19,
+        "won": 7,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 26,
+        "ga": 21,
+        "pts": 27,
+        "gd": 5,
+        "rank": 4
+      },
+      {
+        "team": "Dundee United",
+        "played": 18,
+        "won": 7,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 26,
+        "ga": 30,
+        "pts": 26,
+        "gd": -4,
+        "rank": 5
+      },
+      {
+        "team": "St Johnstone",
+        "played": 18,
+        "won": 5,
+        "drawn": 6,
+        "lost": 7,
+        "gf": 29,
+        "ga": 35,
+        "pts": 21,
+        "gd": -6,
+        "rank": 6
+      },
+      {
+        "team": "St Mirren",
+        "played": 19,
+        "won": 6,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 22,
+        "ga": 38,
+        "pts": 21,
+        "gd": -16,
+        "rank": 7
+      },
+      {
+        "team": "Motherwell",
+        "played": 19,
+        "won": 5,
+        "drawn": 5,
+        "lost": 9,
+        "gf": 22,
+        "ga": 28,
+        "pts": 20,
+        "gd": -6,
+        "rank": 8
+      },
+      {
+        "team": "Dundee",
+        "played": 19,
+        "won": 6,
+        "drawn": 2,
+        "lost": 11,
+        "gf": 22,
+        "ga": 35,
+        "pts": 20,
+        "gd": -13,
+        "rank": 9
+      },
+      {
+        "team": "Hibernian",
+        "played": 18,
+        "won": 5,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 22,
+        "ga": 30,
+        "pts": 18,
+        "gd": -8,
+        "rank": 10
+      },
+      {
+        "team": "Aberdeen",
+        "played": 19,
+        "won": 5,
+        "drawn": 3,
+        "lost": 11,
+        "gf": 22,
+        "ga": 32,
+        "pts": 18,
+        "gd": -10,
+        "rank": 11
+      },
+      {
+        "team": "Kilmarnock",
+        "played": 19,
+        "won": 5,
+        "drawn": 3,
+        "lost": 11,
+        "gf": 24,
+        "ga": 38,
+        "pts": 18,
+        "gd": -14,
+        "rank": 12
       }
     ],
     "Premier League": [
@@ -679,152 +825,6 @@
         "gd": -14,
         "rank": 20
       }
-    ],
-    "Scottish Premiership": [
-      {
-        "team": "Rangers",
-        "played": 18,
-        "won": 14,
-        "drawn": 3,
-        "lost": 1,
-        "gf": 37,
-        "ga": 15,
-        "pts": 45,
-        "gd": 22,
-        "rank": 1
-      },
-      {
-        "team": "Celtic",
-        "played": 18,
-        "won": 14,
-        "drawn": 1,
-        "lost": 3,
-        "gf": 44,
-        "ga": 16,
-        "pts": 43,
-        "gd": 28,
-        "rank": 2
-      },
-      {
-        "team": "Hearts",
-        "played": 18,
-        "won": 11,
-        "drawn": 2,
-        "lost": 5,
-        "gf": 50,
-        "ga": 28,
-        "pts": 35,
-        "gd": 22,
-        "rank": 3
-      },
-      {
-        "team": "Falkirk",
-        "played": 19,
-        "won": 7,
-        "drawn": 6,
-        "lost": 6,
-        "gf": 26,
-        "ga": 21,
-        "pts": 27,
-        "gd": 5,
-        "rank": 4
-      },
-      {
-        "team": "Dundee United",
-        "played": 18,
-        "won": 7,
-        "drawn": 5,
-        "lost": 6,
-        "gf": 26,
-        "ga": 30,
-        "pts": 26,
-        "gd": -4,
-        "rank": 5
-      },
-      {
-        "team": "St Johnstone",
-        "played": 18,
-        "won": 5,
-        "drawn": 6,
-        "lost": 7,
-        "gf": 29,
-        "ga": 35,
-        "pts": 21,
-        "gd": -6,
-        "rank": 6
-      },
-      {
-        "team": "St Mirren",
-        "played": 19,
-        "won": 6,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 22,
-        "ga": 38,
-        "pts": 21,
-        "gd": -16,
-        "rank": 7
-      },
-      {
-        "team": "Motherwell",
-        "played": 19,
-        "won": 5,
-        "drawn": 5,
-        "lost": 9,
-        "gf": 22,
-        "ga": 28,
-        "pts": 20,
-        "gd": -6,
-        "rank": 8
-      },
-      {
-        "team": "Dundee",
-        "played": 19,
-        "won": 6,
-        "drawn": 2,
-        "lost": 11,
-        "gf": 22,
-        "ga": 35,
-        "pts": 20,
-        "gd": -13,
-        "rank": 9
-      },
-      {
-        "team": "Hibernian",
-        "played": 18,
-        "won": 5,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 22,
-        "ga": 30,
-        "pts": 18,
-        "gd": -8,
-        "rank": 10
-      },
-      {
-        "team": "Aberdeen",
-        "played": 19,
-        "won": 5,
-        "drawn": 3,
-        "lost": 11,
-        "gf": 22,
-        "ga": 32,
-        "pts": 18,
-        "gd": -10,
-        "rank": 11
-      },
-      {
-        "team": "Kilmarnock",
-        "played": 19,
-        "won": 5,
-        "drawn": 3,
-        "lost": 11,
-        "gf": 24,
-        "ga": 38,
-        "pts": 18,
-        "gd": -14,
-        "rank": 12
-      }
     ]
   },
   "predictions": [
@@ -851,6 +851,14 @@
         "away_wins": 1,
         "over25_count": 4,
         "gg_count": 5,
+        "ht_over05_count": 4,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "1X",
+          "double_chance_hits": "4/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-11-08",
@@ -924,6 +932,16 @@
         "home_avg_cards": 2.6,
         "away_avg_cards": 1.9
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 12,
+        "rain_pct": 90,
+        "wind_kmh": 28
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 2.17,
@@ -982,6 +1000,14 @@
         "away_wins": 0,
         "over25_count": 3,
         "gg_count": 4,
+        "ht_over05_count": 3,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "1X",
+          "double_chance_hits": "5/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-03-01",
@@ -1055,6 +1081,16 @@
         "home_avg_cards": 1.4,
         "away_avg_cards": 2.6
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 12,
+        "rain_pct": 19,
+        "wind_kmh": 23
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "2": 6.7,
@@ -1113,6 +1149,14 @@
         "away_wins": 3,
         "over25_count": 3,
         "gg_count": 3,
+        "ht_over05_count": 5,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "4/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-01-07",
@@ -1186,6 +1230,27 @@
         "home_avg_cards": 2.2,
         "away_avg_cards": 1.9
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 13,
+        "rain_pct": 78,
+        "wind_kmh": 27
+      },
+      "news": [
+        {
+          "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
+          "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+          "source": "Sky Sports"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "2": 3.2,
@@ -1244,6 +1309,14 @@
         "away_wins": 2,
         "over25_count": 1,
         "gg_count": 1,
+        "ht_over05_count": 2,
+        "ht_total": 2,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "2/2",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
         "last_matches": [
           {
             "date": "2025-05-10",
@@ -1299,6 +1372,27 @@
         "home_avg_cards": 2.2,
         "away_avg_cards": 1.2
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 13,
+        "rain_pct": 78,
+        "wind_kmh": 27
+      },
+      "news": [
+        {
+          "title": "Barry to remain with England as Ipswich move off",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
+          "url": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
+          "source": "Sky Sports"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "2": 1.68,
@@ -1357,6 +1451,14 @@
         "away_wins": 1,
         "over25_count": 4,
         "gg_count": 4,
+        "ht_over05_count": 4,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "1X",
+          "double_chance_hits": "4/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-01-24",
@@ -1430,6 +1532,16 @@
         "home_avg_cards": 2.2,
         "away_avg_cards": 2.5
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 13,
+        "rain_pct": 78,
+        "wind_kmh": 27
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "2": 1.9,
@@ -1488,6 +1600,14 @@
         "away_wins": 1,
         "over25_count": 1,
         "gg_count": 2,
+        "ht_over05_count": 2,
+        "ht_total": 2,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "2/2",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
         "last_matches": [
           {
             "date": "2026-05-17",
@@ -1543,6 +1663,27 @@
         "home_avg_cards": 2.2,
         "away_avg_cards": 2.2
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 14,
+        "rain_pct": 100,
+        "wind_kmh": 25
+      },
+      "news": [
+        {
+          "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "1": 1.83,
@@ -1601,6 +1742,14 @@
         "away_wins": 1,
         "over25_count": 3,
         "gg_count": 3,
+        "ht_over05_count": 5,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "1X",
+          "double_chance_hits": "4/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2025-05-03",
@@ -1674,6 +1823,16 @@
         "home_avg_cards": 2.5,
         "away_avg_cards": 1.6
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 12,
+        "rain_pct": 19,
+        "wind_kmh": 23
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "2": 2.7,
@@ -1732,6 +1891,14 @@
         "away_wins": 2,
         "over25_count": 1,
         "gg_count": 2,
+        "ht_over05_count": 3,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "4/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
         "last_matches": [
           {
             "date": "2026-10-11",
@@ -1805,6 +1972,16 @@
         "home_avg_cards": 1.7,
         "away_avg_cards": 1.6
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 10,
+        "rain_pct": 100,
+        "wind_kmh": 18
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "2": 2.8,
@@ -1863,6 +2040,14 @@
         "away_wins": 1,
         "over25_count": 3,
         "gg_count": 3,
+        "ht_over05_count": 5,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "12",
+          "double_chance_hits": "5/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-10-11",
@@ -1936,6 +2121,22 @@
         "home_avg_cards": 1.9,
         "away_avg_cards": 2.1
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 10,
+        "rain_pct": 100,
+        "wind_kmh": 18
+      },
+      "news": [
+        {
+          "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "1": 1.17,
@@ -1994,6 +2195,14 @@
         "away_wins": 2,
         "over25_count": 2,
         "gg_count": 2,
+        "ht_over05_count": 5,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "12",
+          "double_chance_hits": "4/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
         "last_matches": [
           {
             "date": "2026-12-12",
@@ -2067,6 +2276,16 @@
         "home_avg_cards": 1.0,
         "away_avg_cards": 2.7
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 10,
+        "rain_pct": 100,
+        "wind_kmh": 18
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 2.45,
@@ -2125,6 +2344,14 @@
         "away_wins": 3,
         "over25_count": 2,
         "gg_count": 3,
+        "ht_over05_count": 3,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "4/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
         "last_matches": [
           {
             "date": "2026-12-05",
@@ -2198,6 +2425,16 @@
         "home_avg_cards": 2.4,
         "away_avg_cards": 1.0
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 10,
+        "rain_pct": 100,
+        "wind_kmh": 18
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "2": 2.35,
@@ -2256,6 +2493,14 @@
         "away_wins": 4,
         "over25_count": 1,
         "gg_count": 1,
+        "ht_over05_count": 4,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "5/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
         "last_matches": [
           {
             "date": "2026-05-02",
@@ -2329,6 +2574,16 @@
         "home_avg_cards": 2.4,
         "away_avg_cards": 1.0
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 12,
+        "rain_pct": 19,
+        "wind_kmh": 23
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 1.98,
@@ -2421,6 +2676,27 @@
         "home_avg_cards": 2.7,
         "away_avg_cards": 2.5
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 13,
+        "rain_pct": 78,
+        "wind_kmh": 27
+      },
+      "news": [
+        {
+          "title": "Liverpool favour Fajardo as new technical director",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
+          "url": "https://www.skysports.com/football/news/12040/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
+          "source": "Sky Sports"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "1": 5.85,
@@ -2479,6 +2755,14 @@
         "away_wins": 5,
         "over25_count": 5,
         "gg_count": 4,
+        "ht_over05_count": 5,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "5/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-10-10",
@@ -2552,6 +2836,22 @@
         "home_avg_cards": 2.3,
         "away_avg_cards": 1.8
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 10,
+        "rain_pct": 100,
+        "wind_kmh": 18
+      },
+      "news": [
+        {
+          "title": "'Right place for me' - winger Gassama extends Rangers stay",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "1": 8.3,
@@ -2644,6 +2944,16 @@
         "home_avg_cards": 2.3,
         "away_avg_cards": 2.3
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 12,
+        "rain_pct": 19,
+        "wind_kmh": 23
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 2.88,
@@ -2702,6 +3012,14 @@
         "away_wins": 3,
         "over25_count": 3,
         "gg_count": 2,
+        "ht_over05_count": 4,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "5/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-02-14",
@@ -2775,6 +3093,16 @@
         "home_avg_cards": 0.9,
         "away_avg_cards": 1.4
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 12,
+        "rain_pct": 19,
+        "wind_kmh": 23
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 6.2,
@@ -2833,6 +3161,14 @@
         "away_wins": 3,
         "over25_count": 4,
         "gg_count": 4,
+        "ht_over05_count": 4,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "4/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-02-21",
@@ -2906,6 +3242,27 @@
         "home_avg_cards": 3.7,
         "away_avg_cards": 1.6
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 14,
+        "rain_pct": 98,
+        "wind_kmh": 30
+      },
+      "news": [
+        {
+          "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
+          "url": "https://www.skysports.com/football/news/12040/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
+          "source": "Sky Sports"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "2": 1.82,
@@ -2964,6 +3321,14 @@
         "away_wins": 1,
         "over25_count": 3,
         "gg_count": 3,
+        "ht_over05_count": 3,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "12",
+          "double_chance_hits": "5/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-09-03",
@@ -3037,6 +3402,16 @@
         "home_avg_cards": 2.2,
         "away_avg_cards": 2.0
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 10,
+        "rain_pct": 88,
+        "wind_kmh": 32
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 1.55,
@@ -3095,6 +3470,14 @@
         "away_wins": 1,
         "over25_count": 3,
         "gg_count": 3,
+        "ht_over05_count": 3,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "1X",
+          "double_chance_hits": "4/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-05-21",
@@ -3168,6 +3551,16 @@
         "home_avg_cards": 2.8,
         "away_avg_cards": 2.0
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 9,
+        "rain_pct": 60,
+        "wind_kmh": 23
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 1.88,
@@ -3260,6 +3653,27 @@
         "home_avg_cards": 1.3,
         "away_avg_cards": 2.8
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 8,
+        "rain_pct": 51,
+        "wind_kmh": 15
+      },
+      "news": [
+        {
+          "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "2": 1.6,
@@ -3352,6 +3766,16 @@
         "home_avg_cards": 1.6,
         "away_avg_cards": 1.3
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 9,
+        "rain_pct": 60,
+        "wind_kmh": 23
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 1.34,
@@ -3410,6 +3834,14 @@
         "away_wins": 1,
         "over25_count": 0,
         "gg_count": 0,
+        "ht_over05_count": 0,
+        "ht_total": 4,
+        "suggestions": {
+          "double_chance": "1X",
+          "double_chance_hits": "3/4",
+          "ht_over05": "ΟΧΙ",
+          "over25": "ΟΧΙ"
+        },
         "last_matches": [
           {
             "date": "2026-02-07",
@@ -3477,6 +3909,16 @@
         "home_avg_cards": 3.5,
         "away_avg_cards": 2.3
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 15,
+        "rain_pct": 0,
+        "wind_kmh": 21
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "2": 3.7,
@@ -3535,6 +3977,14 @@
         "away_wins": 3,
         "over25_count": 4,
         "gg_count": 4,
+        "ht_over05_count": 4,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "4/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-05-17",
@@ -3608,6 +4058,27 @@
         "home_avg_cards": 2.5,
         "away_avg_cards": 1.7
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 10,
+        "rain_pct": 69,
+        "wind_kmh": 18
+      },
+      "news": [
+        {
+          "title": "Man Utd push for January Nunez deal - Thursday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "1": 2.09,
@@ -3666,6 +4137,14 @@
         "away_wins": 2,
         "over25_count": 2,
         "gg_count": 1,
+        "ht_over05_count": 4,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "12",
+          "double_chance_hits": "5/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
         "last_matches": [
           {
             "date": "2025-12-14",
@@ -3739,6 +4218,16 @@
         "home_avg_cards": 2.2,
         "away_avg_cards": 3.7
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 9,
+        "rain_pct": 60,
+        "wind_kmh": 23
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 1.68,
@@ -3797,6 +4286,14 @@
         "away_wins": 0,
         "over25_count": 1,
         "gg_count": 2,
+        "ht_over05_count": 2,
+        "ht_total": 2,
+        "suggestions": {
+          "double_chance": "1X",
+          "double_chance_hits": "2/2",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
         "last_matches": [
           {
             "date": "2026-02-28",
@@ -3852,6 +4349,16 @@
         "home_avg_cards": 2.3,
         "away_avg_cards": 1.8
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 9,
+        "rain_pct": 60,
+        "wind_kmh": 23
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 2.82,
@@ -3910,6 +4417,14 @@
         "away_wins": 4,
         "over25_count": 4,
         "gg_count": 3,
+        "ht_over05_count": 5,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "5/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-05-24",
@@ -3983,6 +4498,27 @@
         "home_avg_cards": 2.3,
         "away_avg_cards": 2.0
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 8,
+        "rain_pct": 51,
+        "wind_kmh": 15
+      },
+      "news": [
+        {
+          "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Do Arsenal have a midfield dilemma?",
+          "url": "https://www.skysports.com/football/news/12040/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
+          "source": "Sky Sports"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "2": 1.43,
@@ -4026,7 +4562,7 @@
       "home_team": "CS Maritimo",
       "away_team": "Braga",
       "home_rank": 17,
-      "away_rank": 7,
+      "away_rank": 5,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
       "sources": [
@@ -4053,28 +4589,38 @@
         },
         "away": {
           "last5": [
+            "W",
             "L",
             "W",
             "D",
-            "W",
             "W"
           ],
           "avg_gf": 2.0,
-          "avg_ga": 1.2,
+          "avg_ga": 1.6,
           "over25_pct": 60,
-          "gg_pct": 60,
-          "avg_corners": 6.2,
-          "avg_cards": 2.2
+          "gg_pct": 80,
+          "avg_corners": 6.8,
+          "avg_cards": 2.3
         }
       },
       "stats": {
-        "avg_total_corners": 11.0,
-        "avg_total_cards": 5.3,
+        "avg_total_corners": 11.6,
+        "avg_total_cards": 5.4,
         "home_avg_corners": 4.8,
-        "away_avg_corners": 6.2,
+        "away_avg_corners": 6.8,
         "home_avg_cards": 3.1,
-        "away_avg_cards": 2.2
+        "away_avg_cards": 2.3
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 14,
+        "rain_pct": 3,
+        "wind_kmh": 18
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "2": 1.65,
@@ -4117,8 +4663,8 @@
       "league": "Primeira Liga",
       "home_team": "Gil Vicente",
       "away_team": "Arouca",
-      "home_rank": 5,
-      "away_rank": 6,
+      "home_rank": 6,
+      "away_rank": 7,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -4133,6 +4679,14 @@
         "away_wins": 1,
         "over25_count": 3,
         "gg_count": 5,
+        "ht_over05_count": 1,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "5/5",
+          "ht_over05": "ΟΧΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-05-11",
@@ -4206,6 +4760,16 @@
         "home_avg_cards": 1.9,
         "away_avg_cards": 2.7
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 14,
+        "rain_pct": 3,
+        "wind_kmh": 18
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "2": 3.55,
@@ -4264,6 +4828,14 @@
         "away_wins": 1,
         "over25_count": 1,
         "gg_count": 0,
+        "ht_over05_count": 3,
+        "ht_total": 4,
+        "suggestions": {
+          "double_chance": "12",
+          "double_chance_hits": "4/4",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
         "last_matches": [
           {
             "date": "2026-02-15",
@@ -4331,6 +4903,16 @@
         "home_avg_cards": 2.7,
         "away_avg_cards": 2.3
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 14,
+        "rain_pct": 0,
+        "wind_kmh": 9
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 1.08,
@@ -4389,6 +4971,14 @@
         "away_wins": 2,
         "over25_count": 2,
         "gg_count": 4,
+        "ht_over05_count": 4,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "4/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
         "last_matches": [
           {
             "date": "2026-02-23",
@@ -4462,6 +5052,16 @@
         "home_avg_cards": 2.4,
         "away_avg_cards": 2.4
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 14,
+        "rain_pct": 3,
+        "wind_kmh": 7
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 2.8,
@@ -4520,6 +5120,14 @@
         "away_wins": 2,
         "over25_count": 5,
         "gg_count": 5,
+        "ht_over05_count": 5,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "4/5",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
         "last_matches": [
           {
             "date": "2026-04-18",
@@ -4593,6 +5201,27 @@
         "home_avg_cards": 2.2,
         "away_avg_cards": 2.5
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 12,
+        "rain_pct": 22,
+        "wind_kmh": 21
+      },
+      "news": [
+        {
+          "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
+          "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+          "source": "Sky Sports"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "2": 2.67,
@@ -4651,6 +5280,14 @@
         "away_wins": 0,
         "over25_count": 0,
         "gg_count": 0,
+        "ht_over05_count": 1,
+        "ht_total": 1,
+        "suggestions": {
+          "double_chance": "1X",
+          "double_chance_hits": "1/1",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
         "last_matches": [
           {
             "date": "2026-08-22",
@@ -4700,6 +5337,16 @@
         "home_avg_cards": 2.7,
         "away_avg_cards": 1.9
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 12,
+        "rain_pct": 22,
+        "wind_kmh": 21
+      },
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 4.99,
@@ -4758,6 +5405,14 @@
         "away_wins": 3,
         "over25_count": 1,
         "gg_count": 2,
+        "ht_over05_count": 2,
+        "ht_total": 5,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "5/5",
+          "ht_over05": "ΟΧΙ",
+          "over25": "ΟΧΙ"
+        },
         "last_matches": [
           {
             "date": "2026-05-04",
@@ -4831,6 +5486,27 @@
         "home_avg_cards": 2.2,
         "away_avg_cards": 1.6
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 10,
+        "rain_pct": 86,
+        "wind_kmh": 27
+      },
+      "news": [
+        {
+          "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
+          "url": "https://www.skysports.com/football/news/12040/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
+          "source": "Sky Sports"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "1": 4.84,
@@ -4909,6 +5585,22 @@
         "home_avg_cards": 1.8,
         "away_avg_cards": null
       },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 14,
+        "rain_pct": 3,
+        "wind_kmh": 7
+      },
+      "news": [
+        {
+          "title": "Who was 2026's biggest sporting superstar?",
+          "url": "https://www.skysports.com/football/story-telling/12040/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
+          "source": "Sky Sports"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "1": 1.65,
