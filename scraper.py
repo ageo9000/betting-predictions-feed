@@ -72,7 +72,6 @@ RSS_FEEDS = [
     ("Sky Sports", "https://www.skysports.com/rss/12040"),
 ]
 
-# Συντεταγμένες για Open-Meteo (δωρεάν καιρός αγώνα) — πόλεις ομάδων + fallback ανά λίγκα
 LEAGUE_DEFAULT_COORDS = {
     "Premier League": (51.51, -0.13),
     "La Liga": (40.42, -3.70),
@@ -390,10 +389,12 @@ def load_understat_xg(leagues_needed):
         url = f"https://understat.com/league/{u_code}/{season_year}"
         try:
             resp = cffi_requests.get(url, impersonate="chrome124", timeout=20)
+            print(f"[DEBUG] Understat {league} ({url}) -> Status: {resp.status_code}, Chars: {len(resp.text)}")
             if resp.status_code != 200:
                 continue
-            m = re.search(r"var\s+teamsData\s*=\s*JSON\.parse\('([^']+)'\)", resp.text)
+            m = re.search(r"teamsData\s*=\s*JSON\.parse\('([^']+)'\)", resp.text)
             if not m:
+                print(f"[DEBUG] Understat {league}: teamsData regex did not match")
                 continue
             raw_json = m.group(1).encode("utf-8").decode("unicode_escape")
             teams_data = json.loads(raw_json)
@@ -435,20 +436,21 @@ def load_injuries(leagues_needed):
             continue
         try:
             resp = cffi_requests.get(url, impersonate="chrome124", timeout=20)
+            print(f"[DEBUG] SportsGambler {league} -> Status: {resp.status_code}, Chars: {len(resp.text)}")
             if resp.status_code != 200:
                 continue
             soup = BeautifulSoup(resp.text, "lxml")
             league_inj = {}
-            for block in soup.select(".injuries-block, .team-injuries, div[class*='injury']"):
-                h = block.find(["h2", "h3", "h4", ".team-name"])
+            for block in soup.select(".injuries-block, .team-injuries, .inj-container, div[class*='injur']"):
+                h = block.find(["h2", "h3", "h4", "strong"])
                 if not h:
                     continue
                 t_name = h.get_text(" ", strip=True)
                 players = []
-                for row in block.select("tr, li"):
+                for row in block.select("tr, li, .inj-row"):
                     cells = [c.get_text(" ", strip=True) for c in row.select("td, span")]
-                    p_name = cells[0] if cells else row.get_text(" ", strip=True)
-                    if p_name and 3 <= len(p_name) <= 45 and "player" not in p_name.lower():
+                    p_name = next((c for c in cells if 3 <= len(c) <= 40), "")
+                    if p_name and "player" not in p_name.lower() and "injury" not in p_name.lower():
                         players.append(p_name)
                 if t_name and players:
                     league_inj[t_name] = list(dict.fromkeys(players))[:8]
@@ -850,7 +852,7 @@ def fetch_blocks(url: str, selectors: str):
 
 
 def match_sites_against_games(games, history_by_league, standings_by_league, xg_by_league, injuries_by_league, rss_articles, weather_cache):
-    # 5 Πηγές Προβλέψεων για πιο δυνατό Consensus
+    # 4 Πηγές Προβλέψεων (χωρίς PredictZ/WinDrawWin που έδιναν 403)
     site_blocks = {
         "FreeSuperTips": fetch_blocks(
             "https://www.freesupertips.com/free-football-betting-tips/",
@@ -864,13 +866,9 @@ def match_sites_against_games(games, history_by_league, standings_by_league, xg_
             fetch_blocks("https://www.betclan.com/todays-football-predictions/", "tr, .match-row, .prediction-item, div[class*='match']")
             + fetch_blocks("https://www.betclan.com/tomorrows-football-predictions/", "tr, .match-row, .prediction-item, div[class*='match']")
         ),
-        "PredictZ": (
-            fetch_blocks("https://www.predictz.com/predictions/today/", "tr, .pttr, div[class*='match']")
-            + fetch_blocks("https://www.predictz.com/predictions/tomorrow/", "tr, .pttr, div[class*='match']")
-        ),
-        "WinDrawWin": (
-            fetch_blocks("https://www.windrawwin.com/predictions/today/", "tr, .wttr, div[class*='match']")
-            + fetch_blocks("https://www.windrawwin.com/predictions/tomorrow/", "tr, .wttr, div[class*='match']")
+        "Statarea": fetch_blocks(
+            "https://www.statarea.com/predictions",
+            ".match, .cmatch, tr, div[class*='match']"
         ),
     }
 
