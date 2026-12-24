@@ -24,6 +24,14 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Cache historical football-data CSVs
+        uses: actions/cache@v4
+        with:
+          path: csv_cache
+          key: football-data-csv-${{ github.run_id }}
+          restore-keys: |
+            football-data-csv-
+
       - name: Run predictions scraper
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
