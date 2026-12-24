@@ -72,6 +72,12 @@ RSS_FEEDS = [
     ("Sky Sports", "https://www.skysports.com/rss/12040"),
 ]
 
+GREEK_MONTHS = {
+    1: "Ιανουάριο", 2: "Φεβρουάριο", 3: "Μάρτιο", 4: "Απρίλιο",
+    5: "Μάιο", 6: "Ιούνιο", 7: "Ιούλιο", 8: "Αύγουστο",
+    9: "Σεπτέμβριο", 10: "Οκτώβριο", 11: "Νοέμβριο", 12: "Δεκέμβριο",
+}
+
 LEAGUE_DEFAULT_COORDS = {
     "Premier League": (51.51, -0.13),
     "La Liga": (40.42, -3.70),
@@ -216,10 +222,10 @@ def safe_int(val):
     return int(s) if s.isdigit() else None
 
 
-def get_recent_seasons():
+def get_recent_seasons(num_seasons=20):
     now = datetime.now(timezone.utc)
     start_year = now.year if now.month >= 7 else now.year - 1
-    return [f"{str(y)[-2:]}{str(y + 1)[-2:]}" for y in range(start_year, start_year - 4, -1)]
+    return [f"{str(y)[-2:]}{str(y + 1)[-2:]}" for y in range(start_year, start_year - num_seasons, -1)]
 
 
 def compute_odds_model_pick(market_avg):
@@ -576,11 +582,13 @@ def fetch_weather_cache(games):
     return weather_cache
 
 
+# --- 5. ΙΣΤΟΡΙΚΟ 20ΕΤΙΑΣ (FOOTBALL-DATA.CO.UK ΜΕ CSV CACHE) ---
 def load_league_history(leagues_needed):
     history_by_league = {}
-    seasons = get_recent_seasons()
+    seasons = get_recent_seasons(20)
     now = datetime.now(timezone.utc)
     season_start_dt = datetime(now.year if now.month >= 7 else now.year - 1, 7, 1)
+    os.makedirs("csv_cache", exist_ok=True)
 
     for league in leagues_needed:
         cfg = FOOTBALL_DATA_LEAGUES.get(league)
@@ -590,16 +598,30 @@ def load_league_history(leagues_needed):
         matches = []
 
         if kind == "main":
-            url_pairs = [(f"https://www.football-data.co.uk/mmz4281/{s}/{code}.csv", idx == 0) for idx, s in enumerate(seasons)]
+            url_pairs = [
+                (f"https://www.football-data.co.uk/mmz4281/{s}/{code}.csv", idx == 0, f"{s}_{code}.csv")
+                for idx, s in enumerate(seasons)
+            ]
         else:
-            url_pairs = [(f"https://www.football-data.co.uk/new/{code}.csv", None)]
+            url_pairs = [(f"https://www.football-data.co.uk/new/{code}.csv", None, None)]
 
-        for url, is_curr_flag in url_pairs:
+        for url, is_curr_flag, cache_name in url_pairs:
             try:
-                r = requests.get(url, timeout=15)
-                if r.status_code != 200 or not r.text.strip():
-                    continue
-                text = r.content.decode("utf-8-sig", errors="ignore")
+                text = None
+                cache_path = os.path.join("csv_cache", cache_name) if (cache_name and is_curr_flag is False) else None
+
+                if cache_path and os.path.exists(cache_path):
+                    with open(cache_path, "r", encoding="utf-8", errors="ignore") as cf:
+                        text = cf.read()
+                else:
+                    r = requests.get(url, timeout=15)
+                    if r.status_code != 200 or not r.text.strip():
+                        continue
+                    text = r.content.decode("utf-8-sig", errors="ignore")
+                    if cache_path:
+                        with open(cache_path, "w", encoding="utf-8") as cf:
+                            cf.write(text)
+
                 reader = csv.DictReader(io.StringIO(text))
                 for row in reader:
                     raw_date = row.get("Date") or ""
@@ -744,12 +766,13 @@ def compute_team_form(league: str, team_name: str, history_by_league):
     }
 
 
-def compute_h2h(league: str, home_team: str, away_team: str, history_by_league):
+def compute_h2h(league: str, home_team: str, away_team: str, match_date: str, history_by_league):
     league_matches = history_by_league.get(league, [])
     if not league_matches:
         return None
     home_terms = get_team_search_terms(home_team)
     away_terms = get_team_search_terms(away_team)
+    target_month = int(match_date.split("-")[1])
     h2h_list = []
 
     for m in league_matches:
@@ -758,14 +781,13 @@ def compute_h2h(league: str, home_team: str, away_team: str, history_by_league):
         if not (h_is_home or h_is_away):
             continue
         h2h_list.append((m, h_is_home))
-        if len(h2h_list) >= 5:
-            break
 
     if not h2h_list:
         return None
 
     home_wins = draws = away_wins = over25_count = gg_count = 0
     ht_over05_count = ht_total = 0
+    sm_wins = sm_draws = sm_losses = 0
     last_matches = []
 
     for m, h_is_home in h2h_list:
@@ -785,6 +807,16 @@ def compute_h2h(league: str, home_team: str, away_team: str, history_by_league):
             home_wins += 1
         else:
             away_wins += 1
+
+        # Ίδιος μήνας & ίδιος γηπεδούχος (20ετία)
+        if h_is_home and m["dt"].month == target_month:
+            if hg > ag:
+                sm_wins += 1
+            elif hg == ag:
+                sm_draws += 1
+            else:
+                sm_losses += 1
+
         last_matches.append({"date": m["date"], "home": m["home"], "away": m["away"], "score": f"{hg}-{ag}"})
 
     total = len(h2h_list)
@@ -792,6 +824,15 @@ def compute_h2h(league: str, home_team: str, away_team: str, history_by_league):
     best_dc, best_dc_hits = max(dc_options, key=lambda x: x[1])
     ht_over05_rec = ("ΝΑΙ" if (ht_over05_count / ht_total) >= 0.6 else "ΟΧΙ") if ht_total > 0 else None
     over25_rec = "ΝΑΙ" if (over25_count / total) >= 0.6 else "ΟΧΙ"
+
+    sm_total = sm_wins + sm_draws + sm_losses
+    same_month_home = {
+        "month_name": GREEK_MONTHS.get(target_month, ""),
+        "total": sm_total,
+        "wins": sm_wins,
+        "draws": sm_draws,
+        "losses": sm_losses,
+    } if sm_total > 0 else None
 
     return {
         "total": total,
@@ -802,13 +843,14 @@ def compute_h2h(league: str, home_team: str, away_team: str, history_by_league):
         "gg_count": gg_count,
         "ht_over05_count": ht_over05_count,
         "ht_total": ht_total,
+        "same_month_home": same_month_home,
         "suggestions": {
             "double_chance": best_dc,
             "double_chance_hits": f"{best_dc_hits}/{total}",
             "ht_over05": ht_over05_rec,
             "over25": over25_rec,
         },
-        "last_matches": last_matches,
+        "last_matches": last_matches[:10],
     }
 
 
@@ -934,7 +976,7 @@ def match_sites_against_games(games, history_by_league, standings_by_league, xg_
             "sources": sources,
             "confidence": confidence,
             "short_analysis": f"Επιλογή από {sources_count} πηγή/ές ({', '.join(sources)}) για την αγορά {market}.",
-            "h2h": compute_h2h(g["league"], g["home_team"], g["away_team"], history_by_league),
+            "h2h": compute_h2h(g["league"], g["home_team"], g["away_team"], g["match_date"], history_by_league),
             "form": {"home": home_form, "away": away_form} if (home_form or away_form) else None,
             "stats": {
                 "avg_total_corners": match_corners,
