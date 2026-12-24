@@ -376,7 +376,7 @@ def fetch_upcoming_games_from_odds_api():
     return games
 
 
-# --- 1. UNDERSTAT xG / xGA (Top 5 Πρωταθλήματα) ---
+# --- 1. UNDERSTAT xG / xGA (Top 5 Πρωταθλήματα via JSON API) ---
 def load_understat_xg(leagues_needed):
     xg_by_league = {}
     now = datetime.now(timezone.utc)
@@ -386,18 +386,21 @@ def load_understat_xg(leagues_needed):
         u_code = UNDERSTAT_LEAGUES.get(league)
         if not u_code:
             continue
-        url = f"https://understat.com/league/{u_code}/{season_year}"
+        url = f"https://understat.com/getLeagueData/{u_code}/{season_year}"
         try:
-            resp = cffi_requests.get(url, impersonate="chrome124", timeout=20)
-            print(f"[DEBUG] Understat {league} ({url}) -> Status: {resp.status_code}, Chars: {len(resp.text)}")
+            resp = cffi_requests.get(
+                url,
+                impersonate="chrome124",
+                headers={
+                    "X-Requested-With": "XMLHttpRequest",
+                    "Referer": f"https://understat.com/league/{u_code}/{season_year}",
+                },
+                timeout=20,
+            )
+            print(f"[DEBUG] Understat API {league} -> Status: {resp.status_code}")
             if resp.status_code != 200:
                 continue
-            m = re.search(r"teamsData\s*=\s*JSON\.parse\('([^']+)'\)", resp.text)
-            if not m:
-                print(f"[DEBUG] Understat {league}: teamsData regex did not match")
-                continue
-            raw_json = m.group(1).encode("utf-8").decode("unicode_escape")
-            teams_data = json.loads(raw_json)
+            teams_data = resp.json().get("teams", {})
             team_stats = {}
             for _, tinfo in teams_data.items():
                 title = tinfo.get("title", "")
@@ -852,7 +855,6 @@ def fetch_blocks(url: str, selectors: str):
 
 
 def match_sites_against_games(games, history_by_league, standings_by_league, xg_by_league, injuries_by_league, rss_articles, weather_cache):
-    # 4 Πηγές Προβλέψεων (χωρίς PredictZ/WinDrawWin που έδιναν 403)
     site_blocks = {
         "FreeSuperTips": fetch_blocks(
             "https://www.freesupertips.com/free-football-betting-tips/",
