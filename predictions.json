@@ -1,7 +1,225 @@
 {
-  "updated_at": "2026-12-23T07:09:22.667357+00:00",
+  "updated_at": "2026-12-24T06:39:00.516892+00:00",
   "odds_updated_at": "2026-12-23T06:39:14.837903+00:00",
   "standings": {
+    "Primeira Liga": [
+      {
+        "team": "Porto",
+        "played": 15,
+        "won": 14,
+        "drawn": 1,
+        "lost": 0,
+        "gf": 38,
+        "ga": 12,
+        "pts": 43,
+        "gd": 26,
+        "rank": 1
+      },
+      {
+        "team": "Benfica",
+        "played": 15,
+        "won": 13,
+        "drawn": 1,
+        "lost": 1,
+        "gf": 46,
+        "ga": 14,
+        "pts": 40,
+        "gd": 32,
+        "rank": 2
+      },
+      {
+        "team": "Sp Lisbon",
+        "played": 14,
+        "won": 9,
+        "drawn": 3,
+        "lost": 2,
+        "gf": 31,
+        "ga": 15,
+        "pts": 30,
+        "gd": 16,
+        "rank": 3
+      },
+      {
+        "team": "Santa Clara",
+        "played": 15,
+        "won": 7,
+        "drawn": 5,
+        "lost": 3,
+        "gf": 21,
+        "ga": 13,
+        "pts": 26,
+        "gd": 8,
+        "rank": 4
+      },
+      {
+        "team": "Gil Vicente",
+        "played": 15,
+        "won": 7,
+        "drawn": 3,
+        "lost": 5,
+        "gf": 15,
+        "ga": 14,
+        "pts": 24,
+        "gd": 1,
+        "rank": 5
+      },
+      {
+        "team": "Arouca",
+        "played": 15,
+        "won": 6,
+        "drawn": 5,
+        "lost": 4,
+        "gf": 17,
+        "ga": 13,
+        "pts": 23,
+        "gd": 4,
+        "rank": 6
+      },
+      {
+        "team": "Sp Braga",
+        "played": 14,
+        "won": 6,
+        "drawn": 3,
+        "lost": 5,
+        "gf": 19,
+        "ga": 17,
+        "pts": 21,
+        "gd": 2,
+        "rank": 7
+      },
+      {
+        "team": "Academico Viseu",
+        "played": 14,
+        "won": 6,
+        "drawn": 3,
+        "lost": 5,
+        "gf": 18,
+        "ga": 19,
+        "pts": 21,
+        "gd": -1,
+        "rank": 8
+      },
+      {
+        "team": "Alverca",
+        "played": 15,
+        "won": 5,
+        "drawn": 3,
+        "lost": 7,
+        "gf": 21,
+        "ga": 21,
+        "pts": 18,
+        "gd": 0,
+        "rank": 9
+      },
+      {
+        "team": "Famalicao",
+        "played": 15,
+        "won": 4,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 23,
+        "ga": 25,
+        "pts": 17,
+        "gd": -2,
+        "rank": 10
+      },
+      {
+        "team": "Nacional",
+        "played": 15,
+        "won": 5,
+        "drawn": 2,
+        "lost": 8,
+        "gf": 15,
+        "ga": 25,
+        "pts": 17,
+        "gd": -10,
+        "rank": 11
+      },
+      {
+        "team": "Moreirense",
+        "played": 15,
+        "won": 4,
+        "drawn": 4,
+        "lost": 7,
+        "gf": 18,
+        "ga": 27,
+        "pts": 16,
+        "gd": -9,
+        "rank": 12
+      },
+      {
+        "team": "Guimaraes",
+        "played": 15,
+        "won": 3,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 15,
+        "ga": 15,
+        "pts": 15,
+        "gd": 0,
+        "rank": 13
+      },
+      {
+        "team": "Estrela",
+        "played": 15,
+        "won": 3,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 22,
+        "ga": 27,
+        "pts": 15,
+        "gd": -5,
+        "rank": 14
+      },
+      {
+        "team": "Rio Ave",
+        "played": 15,
+        "won": 3,
+        "drawn": 3,
+        "lost": 9,
+        "gf": 15,
+        "ga": 32,
+        "pts": 12,
+        "gd": -17,
+        "rank": 15
+      },
+      {
+        "team": "Casa Pia",
+        "played": 15,
+        "won": 2,
+        "drawn": 5,
+        "lost": 8,
+        "gf": 10,
+        "ga": 25,
+        "pts": 11,
+        "gd": -15,
+        "rank": 16
+      },
+      {
+        "team": "Maritimo",
+        "played": 14,
+        "won": 2,
+        "drawn": 3,
+        "lost": 9,
+        "gf": 14,
+        "ga": 29,
+        "pts": 9,
+        "gd": -15,
+        "rank": 17
+      },
+      {
+        "team": "Estoril",
+        "played": 13,
+        "won": 1,
+        "drawn": 3,
+        "lost": 9,
+        "gf": 8,
+        "ga": 23,
+        "pts": 6,
+        "gd": -15,
+        "rank": 18
+      }
+    ],
     "Belgian Pro League": [
       {
         "team": "St. Gilloise",
@@ -607,528 +825,9 @@
         "gd": -14,
         "rank": 12
       }
-    ],
-    "Primeira Liga": [
-      {
-        "team": "Porto",
-        "played": 15,
-        "won": 14,
-        "drawn": 1,
-        "lost": 0,
-        "gf": 38,
-        "ga": 12,
-        "pts": 43,
-        "gd": 26,
-        "rank": 1
-      },
-      {
-        "team": "Benfica",
-        "played": 15,
-        "won": 13,
-        "drawn": 1,
-        "lost": 1,
-        "gf": 46,
-        "ga": 14,
-        "pts": 40,
-        "gd": 32,
-        "rank": 2
-      },
-      {
-        "team": "Sp Lisbon",
-        "played": 14,
-        "won": 9,
-        "drawn": 3,
-        "lost": 2,
-        "gf": 31,
-        "ga": 15,
-        "pts": 30,
-        "gd": 16,
-        "rank": 3
-      },
-      {
-        "team": "Santa Clara",
-        "played": 15,
-        "won": 7,
-        "drawn": 5,
-        "lost": 3,
-        "gf": 21,
-        "ga": 13,
-        "pts": 26,
-        "gd": 8,
-        "rank": 4
-      },
-      {
-        "team": "Gil Vicente",
-        "played": 15,
-        "won": 7,
-        "drawn": 3,
-        "lost": 5,
-        "gf": 15,
-        "ga": 14,
-        "pts": 24,
-        "gd": 1,
-        "rank": 5
-      },
-      {
-        "team": "Arouca",
-        "played": 15,
-        "won": 6,
-        "drawn": 5,
-        "lost": 4,
-        "gf": 17,
-        "ga": 13,
-        "pts": 23,
-        "gd": 4,
-        "rank": 6
-      },
-      {
-        "team": "Sp Braga",
-        "played": 14,
-        "won": 6,
-        "drawn": 3,
-        "lost": 5,
-        "gf": 19,
-        "ga": 17,
-        "pts": 21,
-        "gd": 2,
-        "rank": 7
-      },
-      {
-        "team": "Academico Viseu",
-        "played": 14,
-        "won": 6,
-        "drawn": 3,
-        "lost": 5,
-        "gf": 18,
-        "ga": 19,
-        "pts": 21,
-        "gd": -1,
-        "rank": 8
-      },
-      {
-        "team": "Alverca",
-        "played": 15,
-        "won": 5,
-        "drawn": 3,
-        "lost": 7,
-        "gf": 21,
-        "ga": 21,
-        "pts": 18,
-        "gd": 0,
-        "rank": 9
-      },
-      {
-        "team": "Famalicao",
-        "played": 15,
-        "won": 4,
-        "drawn": 5,
-        "lost": 6,
-        "gf": 23,
-        "ga": 25,
-        "pts": 17,
-        "gd": -2,
-        "rank": 10
-      },
-      {
-        "team": "Nacional",
-        "played": 15,
-        "won": 5,
-        "drawn": 2,
-        "lost": 8,
-        "gf": 15,
-        "ga": 25,
-        "pts": 17,
-        "gd": -10,
-        "rank": 11
-      },
-      {
-        "team": "Moreirense",
-        "played": 15,
-        "won": 4,
-        "drawn": 4,
-        "lost": 7,
-        "gf": 18,
-        "ga": 27,
-        "pts": 16,
-        "gd": -9,
-        "rank": 12
-      },
-      {
-        "team": "Guimaraes",
-        "played": 15,
-        "won": 3,
-        "drawn": 6,
-        "lost": 6,
-        "gf": 15,
-        "ga": 15,
-        "pts": 15,
-        "gd": 0,
-        "rank": 13
-      },
-      {
-        "team": "Estrela",
-        "played": 15,
-        "won": 3,
-        "drawn": 6,
-        "lost": 6,
-        "gf": 22,
-        "ga": 27,
-        "pts": 15,
-        "gd": -5,
-        "rank": 14
-      },
-      {
-        "team": "Rio Ave",
-        "played": 15,
-        "won": 3,
-        "drawn": 3,
-        "lost": 9,
-        "gf": 15,
-        "ga": 32,
-        "pts": 12,
-        "gd": -17,
-        "rank": 15
-      },
-      {
-        "team": "Casa Pia",
-        "played": 15,
-        "won": 2,
-        "drawn": 5,
-        "lost": 8,
-        "gf": 10,
-        "ga": 25,
-        "pts": 11,
-        "gd": -15,
-        "rank": 16
-      },
-      {
-        "team": "Maritimo",
-        "played": 14,
-        "won": 2,
-        "drawn": 3,
-        "lost": 9,
-        "gf": 14,
-        "ga": 29,
-        "pts": 9,
-        "gd": -15,
-        "rank": 17
-      },
-      {
-        "team": "Estoril",
-        "played": 13,
-        "won": 1,
-        "drawn": 3,
-        "lost": 9,
-        "gf": 8,
-        "ga": 23,
-        "pts": 6,
-        "gd": -15,
-        "rank": 18
-      }
-    ],
-    "Super League Ελλάδα": [
-      {
-        "team": "Panathinaikos",
-        "played": 15,
-        "won": 14,
-        "drawn": 0,
-        "lost": 1,
-        "gf": 35,
-        "ga": 7,
-        "pts": 42,
-        "gd": 28,
-        "rank": 1
-      },
-      {
-        "team": "Olympiakos",
-        "played": 14,
-        "won": 11,
-        "drawn": 2,
-        "lost": 1,
-        "gf": 30,
-        "ga": 8,
-        "pts": 35,
-        "gd": 22,
-        "rank": 2
-      },
-      {
-        "team": "AEK",
-        "played": 14,
-        "won": 10,
-        "drawn": 3,
-        "lost": 1,
-        "gf": 34,
-        "ga": 8,
-        "pts": 33,
-        "gd": 26,
-        "rank": 3
-      },
-      {
-        "team": "PAOK",
-        "played": 15,
-        "won": 9,
-        "drawn": 1,
-        "lost": 5,
-        "gf": 30,
-        "ga": 19,
-        "pts": 28,
-        "gd": 11,
-        "rank": 4
-      },
-      {
-        "team": "OFI Crete",
-        "played": 15,
-        "won": 8,
-        "drawn": 3,
-        "lost": 4,
-        "gf": 20,
-        "ga": 16,
-        "pts": 27,
-        "gd": 4,
-        "rank": 5
-      },
-      {
-        "team": "Aris",
-        "played": 15,
-        "won": 8,
-        "drawn": 2,
-        "lost": 5,
-        "gf": 19,
-        "ga": 22,
-        "pts": 26,
-        "gd": -3,
-        "rank": 6
-      },
-      {
-        "team": "Kifisia",
-        "played": 15,
-        "won": 6,
-        "drawn": 4,
-        "lost": 5,
-        "gf": 25,
-        "ga": 25,
-        "pts": 22,
-        "gd": 0,
-        "rank": 7
-      },
-      {
-        "team": "Kalamata",
-        "played": 15,
-        "won": 5,
-        "drawn": 4,
-        "lost": 6,
-        "gf": 22,
-        "ga": 25,
-        "pts": 19,
-        "gd": -3,
-        "rank": 8
-      },
-      {
-        "team": "Panetolikos",
-        "played": 15,
-        "won": 5,
-        "drawn": 0,
-        "lost": 10,
-        "gf": 12,
-        "ga": 30,
-        "pts": 15,
-        "gd": -18,
-        "rank": 9
-      },
-      {
-        "team": "Iraklis",
-        "played": 15,
-        "won": 3,
-        "drawn": 4,
-        "lost": 8,
-        "gf": 18,
-        "ga": 27,
-        "pts": 13,
-        "gd": -9,
-        "rank": 10
-      },
-      {
-        "team": "Levadeiakos",
-        "played": 15,
-        "won": 1,
-        "drawn": 6,
-        "lost": 8,
-        "gf": 9,
-        "ga": 21,
-        "pts": 9,
-        "gd": -12,
-        "rank": 11
-      },
-      {
-        "team": "Asteras Tripolis",
-        "played": 15,
-        "won": 1,
-        "drawn": 6,
-        "lost": 8,
-        "gf": 12,
-        "ga": 26,
-        "pts": 9,
-        "gd": -14,
-        "rank": 12
-      },
-      {
-        "team": "Atromitos",
-        "played": 15,
-        "won": 1,
-        "drawn": 4,
-        "lost": 10,
-        "gf": 13,
-        "ga": 26,
-        "pts": 7,
-        "gd": -13,
-        "rank": 13
-      },
-      {
-        "team": "Volos NFC",
-        "played": 15,
-        "won": 0,
-        "drawn": 5,
-        "lost": 10,
-        "gf": 9,
-        "ga": 28,
-        "pts": 5,
-        "gd": -19,
-        "rank": 14
-      }
     ]
   },
   "predictions": [
-    {
-      "id": "2026-12-23-olympiakos-piraeus-aek-athens-1",
-      "match_date": "2026-12-23",
-      "kickoff_time": "18:00",
-      "league": "Super League Ελλάδα",
-      "home_team": "Olympiakos Piraeus",
-      "away_team": "AEK Athens",
-      "home_rank": 2,
-      "away_rank": 3,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
-      "sources": [
-        "Odds Model"
-      ],
-      "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
-      "h2h": {
-        "total": 5,
-        "home_wins": 2,
-        "draws": 2,
-        "away_wins": 1,
-        "over25_count": 0,
-        "gg_count": 2,
-        "last_matches": [
-          {
-            "date": "2026-05-17",
-            "home": "AEK",
-            "away": "Olympiakos",
-            "score": "1-1"
-          },
-          {
-            "date": "2026-04-05",
-            "home": "Olympiakos",
-            "away": "AEK",
-            "score": "0-1"
-          },
-          {
-            "date": "2026-02-01",
-            "home": "AEK",
-            "away": "Olympiakos",
-            "score": "1-1"
-          },
-          {
-            "date": "2025-10-26",
-            "home": "Olympiakos",
-            "away": "AEK",
-            "score": "2-0"
-          },
-          {
-            "date": "2025-04-27",
-            "home": "AEK",
-            "away": "Olympiakos",
-            "score": "0-2"
-          }
-        ]
-      },
-      "form": {
-        "home": {
-          "last5": [
-            "W",
-            "W",
-            "W",
-            "W",
-            "D"
-          ],
-          "avg_gf": 3.0,
-          "avg_ga": 0.8,
-          "over25_pct": 60,
-          "gg_pct": 60,
-          "avg_corners": 6.9,
-          "avg_cards": 1.7
-        },
-        "away": {
-          "last5": [
-            "D",
-            "W",
-            "W",
-            "W",
-            "W"
-          ],
-          "avg_gf": 2.2,
-          "avg_ga": 0.4,
-          "over25_pct": 60,
-          "gg_pct": 20,
-          "avg_corners": 7.2,
-          "avg_cards": 2.1
-        }
-      },
-      "stats": {
-        "avg_total_corners": 14.1,
-        "avg_total_cards": 3.8,
-        "home_avg_corners": 6.9,
-        "away_avg_corners": 7.2,
-        "home_avg_cards": 1.7,
-        "away_avg_cards": 2.1
-      },
-      "all_odds": {
-        "betsson": {
-          "2": 3.8,
-          "1": 1.95,
-          "X": 3.55,
-          "Over 2.5": 1.95,
-          "Under 2.5": 1.88
-        },
-        "market_avg": {
-          "1": 1.85,
-          "X": 3.49,
-          "2": 3.95,
-          "Over 2.5": 1.89,
-          "Under 2.5": 1.84
-        }
-      },
-      "bookmakers": {
-        "betsson": {
-          "odds": 1.95,
-          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
-        },
-        "market_avg": {
-          "odds": 1.85,
-          "url": null
-        },
-        "stoiximan": {
-          "odds": null,
-          "url": "https://www.stoiximan.gr/search/?q=Olympiakos+Piraeus"
-        },
-        "pamestoixima": {
-          "odds": null,
-          "url": "https://www.pamestoixima.gr/sports/football"
-        }
-      }
-    },
     {
       "id": "2026-12-26-aston-villa-leeds-united-1",
       "match_date": "2026-12-26",
