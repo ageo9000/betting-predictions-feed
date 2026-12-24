@@ -3,6 +3,7 @@ import io
 import json
 import os
 import re
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote_plus
 import requests
@@ -45,6 +46,80 @@ FOOTBALL_DATA_LEAGUES = {
     "Eliteserien": ("new", "NOR"),
     "Superliga Δανίας": ("new", "DNK"),
     "Allsvenskan": ("new", "SWE"),
+}
+
+UNDERSTAT_LEAGUES = {
+    "Premier League": "EPL",
+    "La Liga": "La_liga",
+    "Serie A": "Serie_A",
+    "Bundesliga": "Bundesliga",
+    "Ligue 1": "Ligue_1",
+}
+
+SPORTSGAMBLER_INJURY_URLS = {
+    "Premier League": "https://www.sportsgambler.com/injuries/football/england-premier-league/",
+    "La Liga": "https://www.sportsgambler.com/injuries/football/spain-la-liga/",
+    "Serie A": "https://www.sportsgambler.com/injuries/football/italy-serie-a/",
+    "Bundesliga": "https://www.sportsgambler.com/injuries/football/germany-bundesliga/",
+    "Ligue 1": "https://www.sportsgambler.com/injuries/football/france-ligue-1/",
+    "Super League Ελλάδα": "https://www.sportsgambler.com/injuries/football/greece-super-league/",
+    "Eredivisie": "https://www.sportsgambler.com/injuries/football/netherlands-eredivisie/",
+    "Primeira Liga": "https://www.sportsgambler.com/injuries/football/portugal-primeira-liga/",
+}
+
+RSS_FEEDS = [
+    ("BBC Sport", "https://feeds.bbci.co.uk/sport/football/rss.xml"),
+    ("Sky Sports", "https://www.skysports.com/rss/12040"),
+]
+
+# Συντεταγμένες για Open-Meteo (δωρεάν καιρός αγώνα) — πόλεις ομάδων + fallback ανά λίγκα
+LEAGUE_DEFAULT_COORDS = {
+    "Premier League": (51.51, -0.13),
+    "La Liga": (40.42, -3.70),
+    "Serie A": (45.46, 9.19),
+    "Bundesliga": (50.11, 8.68),
+    "Ligue 1": (48.86, 2.35),
+    "Super League Ελλάδα": (37.98, 23.73),
+    "Belgian Pro League": (50.85, 4.35),
+    "Eredivisie": (52.37, 4.90),
+    "Primeira Liga": (38.72, -9.14),
+    "Scottish Premiership": (55.86, -4.25),
+    "Eliteserien": (59.91, 10.75),
+    "Superliga Δανίας": (55.68, 12.57),
+    "Allsvenskan": (59.33, 18.07),
+    "Champions League": (48.86, 2.35),
+    "Europa League": (48.86, 2.35),
+    "Conference League": (48.86, 2.35),
+}
+
+TEAM_CITY_COORDS = {
+    "manchester": (53.48, -2.24),
+    "liverpool": (53.41, -2.99),
+    "everton": (53.41, -2.99),
+    "newcastle": (54.98, -1.61),
+    "aston villa": (52.49, -1.89),
+    "barcelona": (41.38, 2.17),
+    "sevilla": (37.39, -5.98),
+    "betis": (37.39, -5.98),
+    "valencia": (39.47, -0.38),
+    "bilbao": (43.26, -2.93),
+    "napoli": (40.85, 14.27),
+    "roma": (41.90, 12.50),
+    "lazio": (41.90, 12.50),
+    "juventus": (45.07, 7.69),
+    "torino": (45.07, 7.69),
+    "bayern": (48.14, 11.58),
+    "dortmund": (51.51, 7.47),
+    "marseille": (43.30, 5.37),
+    "lyon": (45.76, 4.84),
+    "paok": (40.64, 22.94),
+    "aris": (40.64, 22.94),
+    "ofi": (35.34, 25.13),
+    "porto": (41.16, -8.63),
+    "feyenoord": (51.92, 4.48),
+    "psv": (51.44, 5.47),
+    "bodo": (67.28, 14.40),
+    "malmo": (55.60, 13.00),
 }
 
 TEAM_KEYWORDS = {
@@ -180,7 +255,6 @@ def should_refresh_odds(existing_payload, now_utc):
         return True
     try:
         last_dt = datetime.fromisoformat(last_str.replace("Z", "+00:00"))
-        # Ανανεώνουμε αποδόσεις αν πέρασαν τουλάχιστον 44 ώρες (~κάθε 2η μέρα)
         return (now_utc - last_dt) >= timedelta(hours=44)
     except Exception:
         return True
@@ -195,7 +269,6 @@ def load_cached_games(existing_payload, now_utc):
         all_odds = p.get("all_odds") or {}
         betsson_odds = all_odds.get("betsson") or {}
         market_avg = all_odds.get("market_avg") or {}
-        # Fallback αν το προηγούμενο JSON δεν είχε ακόμα το πεδίο all_odds
         if not betsson_odds and p.get("bookmakers", {}).get("betsson", {}).get("odds") is not None:
             betsson_odds = {p["pick"]: p["bookmakers"]["betsson"]["odds"]}
         if not market_avg and p.get("bookmakers", {}).get("market_avg", {}).get("odds") is not None:
@@ -215,7 +288,6 @@ def load_cached_games(existing_payload, now_utc):
 
 
 def get_active_sport_keys(api_key: str):
-    """Δωρεάν endpoint (0 credits): επιστρέφει μόνο τις ενεργές λίγκες."""
     url = f"https://api.the-odds-api.com/v4/sports/?apiKey={api_key}"
     try:
         r = requests.get(url, timeout=15)
@@ -224,7 +296,7 @@ def get_active_sport_keys(api_key: str):
             print(f"[INFO] Active sports check (0 credits): {len(active)} total active sports")
             return active
     except Exception as e:
-        print(f"[WARN] Active sports check failed, falling back to all configured leagues: {e}")
+        print(f"[WARN] Active sports check failed: {e}")
     return set(ODDS_API_SPORTS.values())
 
 
@@ -305,6 +377,200 @@ def fetch_upcoming_games_from_odds_api():
     return games
 
 
+# --- 1. UNDERSTAT xG / xGA (Top 5 Πρωταθλήματα) ---
+def load_understat_xg(leagues_needed):
+    xg_by_league = {}
+    now = datetime.now(timezone.utc)
+    season_year = now.year if now.month >= 7 else now.year - 1
+
+    for league in leagues_needed:
+        u_code = UNDERSTAT_LEAGUES.get(league)
+        if not u_code:
+            continue
+        url = f"https://understat.com/league/{u_code}/{season_year}"
+        try:
+            resp = cffi_requests.get(url, impersonate="chrome124", timeout=20)
+            if resp.status_code != 200:
+                continue
+            m = re.search(r"var\s+teamsData\s*=\s*JSON\.parse\('([^']+)'\)", resp.text)
+            if not m:
+                continue
+            raw_json = m.group(1).encode("utf-8").decode("unicode_escape")
+            teams_data = json.loads(raw_json)
+            team_stats = {}
+            for _, tinfo in teams_data.items():
+                title = tinfo.get("title", "")
+                hist = tinfo.get("history", [])
+                if not title or not hist:
+                    continue
+                n = len(hist)
+                avg_xg = round(sum(float(x.get("xG", 0)) for x in hist) / n, 2)
+                avg_xga = round(sum(float(x.get("xGA", 0)) for x in hist) / n, 2)
+                team_stats[title] = {"avg_xg": avg_xg, "avg_xga": avg_xga}
+            xg_by_league[league] = team_stats
+            print(f"[INFO] Understat xG loaded for {league}: {len(team_stats)} teams")
+        except Exception as e:
+            print(f"[WARN] Understat xG error for {league}: {e}")
+
+    return xg_by_league
+
+
+def find_team_xg(league: str, team_name: str, xg_by_league):
+    stats_map = xg_by_league.get(league)
+    if not stats_map:
+        return None
+    terms = get_team_search_terms(team_name)
+    for t_title, vals in stats_map.items():
+        if team_matches(t_title, terms):
+            return vals
+    return None
+
+
+# --- 2. SPORTSGAMBLER ΤΡΑΥΜΑΤΙΣΜΟΙ & ΤΙΜΩΡΗΜΕΝΟΙ ---
+def load_injuries(leagues_needed):
+    injuries_by_league = {}
+    for league in leagues_needed:
+        url = SPORTSGAMBLER_INJURY_URLS.get(league)
+        if not url:
+            continue
+        try:
+            resp = cffi_requests.get(url, impersonate="chrome124", timeout=20)
+            if resp.status_code != 200:
+                continue
+            soup = BeautifulSoup(resp.text, "lxml")
+            league_inj = {}
+            for block in soup.select(".injuries-block, .team-injuries, div[class*='injury']"):
+                h = block.find(["h2", "h3", "h4", ".team-name"])
+                if not h:
+                    continue
+                t_name = h.get_text(" ", strip=True)
+                players = []
+                for row in block.select("tr, li"):
+                    cells = [c.get_text(" ", strip=True) for c in row.select("td, span")]
+                    p_name = cells[0] if cells else row.get_text(" ", strip=True)
+                    if p_name and 3 <= len(p_name) <= 45 and "player" not in p_name.lower():
+                        players.append(p_name)
+                if t_name and players:
+                    league_inj[t_name] = list(dict.fromkeys(players))[:8]
+            injuries_by_league[league] = league_inj
+            print(f"[INFO] Injuries loaded for {league}: {len(league_inj)} teams")
+        except Exception as e:
+            print(f"[WARN] Injuries error for {league}: {e}")
+    return injuries_by_league
+
+
+def find_team_injuries(league: str, team_name: str, injuries_by_league):
+    league_inj = injuries_by_league.get(league)
+    if not league_inj:
+        return []
+    terms = get_team_search_terms(team_name)
+    for t_name, players in league_inj.items():
+        if team_matches(t_name, terms):
+            return players
+    return []
+
+
+# --- 3. RSS ΕΙΔΗΣΕΙΣ ΑΓΩΝΑ ---
+def load_rss_news():
+    articles = []
+    for source_name, url in RSS_FEEDS:
+        try:
+            r = requests.get(url, timeout=15)
+            if r.status_code != 200:
+                continue
+            root = ET.fromstring(r.content)
+            for item in root.findall(".//item")[:40]:
+                title = (item.findtext("title") or "").strip()
+                link = (item.findtext("link") or "").strip()
+                if title and link:
+                    articles.append({
+                        "title": title,
+                        "norm_title": normalize_text(title),
+                        "url": link,
+                        "source": source_name,
+                    })
+        except Exception as e:
+            print(f"[WARN] RSS error for {source_name}: {e}")
+    print(f"[INFO] RSS news loaded: {len(articles)} headlines")
+    return articles
+
+
+def find_match_news(home_team: str, away_team: str, articles):
+    h_terms = [t for t in get_team_search_terms(home_team) if len(t) >= 4]
+    a_terms = [t for t in get_team_search_terms(away_team) if len(t) >= 4]
+    matched = []
+    for art in articles:
+        nt = art["norm_title"]
+        if any(t in nt for t in h_terms) or any(t in nt for t in a_terms):
+            matched.append({"title": art["title"], "url": art["url"], "source": art["source"]})
+            if len(matched) >= 2:
+                break
+    return matched
+
+
+# --- 4. ΚΑΙΡΟΣ ΑΓΩΝΑ (OPEN-METEO API — ΔΩΡΕΑΝ, ΧΩΡΙΣ KEY) ---
+def weather_code_to_greek(code):
+    if code is None:
+        return None, None
+    if code == 0:
+        return "☀️", "Αίθριος"
+    if code in (1, 2, 3):
+        return "⛅", "Νεφελώδης"
+    if code in (45, 48):
+        return "🌫️", "Ομίχλη"
+    if code in (51, 53, 55, 61, 63, 65, 80, 81, 82):
+        return "🌧️", "Βροχή"
+    if code in (71, 73, 75, 77, 85, 86):
+        return "❄️", "Χιόνι"
+    if code in (95, 96, 99):
+        return "⛈️", "Καταιγίδα"
+    return "🌤️", "Μεταβλητός"
+
+
+def get_match_coords(league: str, home_team: str):
+    norm_h = normalize_text(home_team)
+    for key, coords in TEAM_CITY_COORDS.items():
+        if key in norm_h:
+            return coords
+    return LEAGUE_DEFAULT_COORDS.get(league, (48.86, 2.35))
+
+
+def fetch_weather_cache(games):
+    weather_cache = {}
+    unique_coords = {get_match_coords(g["league"], g["home_team"]) for g in games}
+    for lat, lon in unique_coords:
+        url = (
+            f"https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}"
+            f"&daily=temperature_2m_max,precipitation_probability_max,windspeed_10m_max,weathercode"
+            f"&timezone=UTC&forecast_days=8"
+        )
+        try:
+            r = requests.get(url, timeout=10)
+            if r.status_code != 200:
+                continue
+            daily = r.json().get("daily", {})
+            dates = daily.get("time", [])
+            temps = daily.get("temperature_2m_max", [])
+            rains = daily.get("precipitation_probability_max", [])
+            winds = daily.get("windspeed_10m_max", [])
+            codes = daily.get("weathercode", [])
+            by_date = {}
+            for i, d in enumerate(dates):
+                icon, desc = weather_code_to_greek(codes[i] if i < len(codes) else None)
+                by_date[d] = {
+                    "icon": icon,
+                    "desc": desc,
+                    "temp_c": round(temps[i]) if i < len(temps) and temps[i] is not None else None,
+                    "rain_pct": rains[i] if i < len(rains) else None,
+                    "wind_kmh": round(winds[i]) if i < len(winds) and winds[i] is not None else None,
+                }
+            weather_cache[(lat, lon)] = by_date
+        except Exception as e:
+            print(f"[WARN] Weather API error for ({lat},{lon}): {e}")
+    print(f"[INFO] Weather forecast loaded for {len(weather_cache)} locations")
+    return weather_cache
+
+
 def load_league_history(leagues_needed):
     history_by_league = {}
     seasons = get_recent_seasons()
@@ -349,6 +615,8 @@ def load_league_history(leagues_needed):
                         "away": away,
                         "hg": hg,
                         "ag": ag,
+                        "hthg": safe_int(row.get("HTHG")),
+                        "htag": safe_int(row.get("HTAG")),
                         "hc": safe_int(row.get("HC")),
                         "ac": safe_int(row.get("AC")),
                         "hy": safe_int(row.get("HY")),
@@ -492,13 +760,20 @@ def compute_h2h(league: str, home_team: str, away_team: str, history_by_league):
         return None
 
     home_wins = draws = away_wins = over25_count = gg_count = 0
+    ht_over05_count = ht_total = 0
     last_matches = []
+
     for m, h_is_home in h2h_list:
         hg, ag = m["hg"], m["ag"]
         if hg + ag >= 3:
             over25_count += 1
         if hg > 0 and ag > 0:
             gg_count += 1
+        if m.get("hthg") is not None and m.get("htag") is not None:
+            ht_total += 1
+            if m["hthg"] + m["htag"] >= 1:
+                ht_over05_count += 1
+
         if hg == ag:
             draws += 1
         elif (h_is_home and hg > ag) or (not h_is_home and ag > hg):
@@ -507,13 +782,27 @@ def compute_h2h(league: str, home_team: str, away_team: str, history_by_league):
             away_wins += 1
         last_matches.append({"date": m["date"], "home": m["home"], "away": m["away"], "score": f"{hg}-{ag}"})
 
+    total = len(h2h_list)
+    dc_options = [("1X", home_wins + draws), ("X2", away_wins + draws), ("12", home_wins + away_wins)]
+    best_dc, best_dc_hits = max(dc_options, key=lambda x: x[1])
+    ht_over05_rec = ("ΝΑΙ" if (ht_over05_count / ht_total) >= 0.6 else "ΟΧΙ") if ht_total > 0 else None
+    over25_rec = "ΝΑΙ" if (over25_count / total) >= 0.6 else "ΟΧΙ"
+
     return {
-        "total": len(h2h_list),
+        "total": total,
         "home_wins": home_wins,
         "draws": draws,
         "away_wins": away_wins,
         "over25_count": over25_count,
         "gg_count": gg_count,
+        "ht_over05_count": ht_over05_count,
+        "ht_total": ht_total,
+        "suggestions": {
+            "double_chance": best_dc,
+            "double_chance_hits": f"{best_dc_hits}/{total}",
+            "ht_over05": ht_over05_rec,
+            "over25": over25_rec,
+        },
         "last_matches": last_matches,
     }
 
@@ -560,7 +849,8 @@ def fetch_blocks(url: str, selectors: str):
         return []
 
 
-def match_sites_against_games(games, history_by_league, standings_by_league):
+def match_sites_against_games(games, history_by_league, standings_by_league, xg_by_league, injuries_by_league, rss_articles, weather_cache):
+    # 5 Πηγές Προβλέψεων για πιο δυνατό Consensus
     site_blocks = {
         "FreeSuperTips": fetch_blocks(
             "https://www.freesupertips.com/free-football-betting-tips/",
@@ -573,6 +863,14 @@ def match_sites_against_games(games, history_by_league, standings_by_league):
         "BetClan": (
             fetch_blocks("https://www.betclan.com/todays-football-predictions/", "tr, .match-row, .prediction-item, div[class*='match']")
             + fetch_blocks("https://www.betclan.com/tomorrows-football-predictions/", "tr, .match-row, .prediction-item, div[class*='match']")
+        ),
+        "PredictZ": (
+            fetch_blocks("https://www.predictz.com/predictions/today/", "tr, .pttr, div[class*='match']")
+            + fetch_blocks("https://www.predictz.com/predictions/tomorrow/", "tr, .pttr, div[class*='match']")
+        ),
+        "WinDrawWin": (
+            fetch_blocks("https://www.windrawwin.com/predictions/today/", "tr, .wttr, div[class*='match']")
+            + fetch_blocks("https://www.windrawwin.com/predictions/tomorrow/", "tr, .wttr, div[class*='match']")
         ),
     }
 
@@ -611,6 +909,13 @@ def match_sites_against_games(games, history_by_league, standings_by_league):
             if home_form["avg_cards"] is not None and away_form["avg_cards"] is not None:
                 match_cards = round(home_form["avg_cards"] + away_form["avg_cards"], 1)
 
+        home_xg = find_team_xg(g["league"], g["home_team"], xg_by_league)
+        away_xg = find_team_xg(g["league"], g["away_team"], xg_by_league)
+        home_inj = find_team_injuries(g["league"], g["home_team"], injuries_by_league)
+        away_inj = find_team_injuries(g["league"], g["away_team"], injuries_by_league)
+        coords = get_match_coords(g["league"], g["home_team"])
+        match_weather = weather_cache.get(coords, {}).get(g["match_date"])
+
         q_team = quote_plus(g["home_team"])
         norm_home = normalize_text(g["home_team"]).replace(" ", "-")
         norm_away = normalize_text(g["away_team"]).replace(" ", "-")
@@ -639,6 +944,10 @@ def match_sites_against_games(games, history_by_league, standings_by_league):
                 "home_avg_cards": home_form["avg_cards"] if home_form else None,
                 "away_avg_cards": away_form["avg_cards"] if away_form else None,
             },
+            "xg": {"home": home_xg, "away": away_xg} if (home_xg or away_xg) else None,
+            "injuries": {"home": home_inj, "away": away_inj} if (home_inj or away_inj) else None,
+            "weather": match_weather,
+            "news": find_match_news(g["home_team"], g["away_team"], rss_articles),
             "all_odds": {
                 "betsson": g["betsson_odds"],
                 "market_avg": g["market_avg_odds"],
@@ -687,7 +996,15 @@ def main():
     leagues_needed = {g["league"] for g in games}
     history_by_league = load_league_history(leagues_needed)
     standings_by_league = compute_standings(history_by_league)
-    predictions = match_sites_against_games(games, history_by_league, standings_by_league)
+    xg_by_league = load_understat_xg(leagues_needed)
+    injuries_by_league = load_injuries(leagues_needed)
+    rss_articles = load_rss_news()
+    weather_cache = fetch_weather_cache(games)
+
+    predictions = match_sites_against_games(
+        games, history_by_league, standings_by_league,
+        xg_by_league, injuries_by_league, rss_articles, weather_cache
+    )
 
     payload = {
         "updated_at": now_utc.isoformat(),
