@@ -1,7 +1,395 @@
 {
-  "updated_at": "2026-12-24T17:17:45.534544+00:00",
+  "updated_at": "2026-12-24T17:51:24.581190+00:00",
   "odds_updated_at": "2026-12-23T06:39:14.837903+00:00",
   "standings": {
+    "Premier League": [
+      {
+        "team": "Arsenal",
+        "played": 16,
+        "won": 11,
+        "drawn": 4,
+        "lost": 1,
+        "gf": 28,
+        "ga": 14,
+        "pts": 37,
+        "gd": 14,
+        "rank": 1
+      },
+      {
+        "team": "Man City",
+        "played": 16,
+        "won": 9,
+        "drawn": 4,
+        "lost": 3,
+        "gf": 32,
+        "ga": 21,
+        "pts": 31,
+        "gd": 11,
+        "rank": 2
+      },
+      {
+        "team": "Brighton",
+        "played": 16,
+        "won": 9,
+        "drawn": 3,
+        "lost": 4,
+        "gf": 32,
+        "ga": 11,
+        "pts": 30,
+        "gd": 21,
+        "rank": 3
+      },
+      {
+        "team": "Liverpool",
+        "played": 16,
+        "won": 8,
+        "drawn": 5,
+        "lost": 3,
+        "gf": 23,
+        "ga": 16,
+        "pts": 29,
+        "gd": 7,
+        "rank": 4
+      },
+      {
+        "team": "Leeds",
+        "played": 16,
+        "won": 7,
+        "drawn": 6,
+        "lost": 3,
+        "gf": 22,
+        "ga": 12,
+        "pts": 27,
+        "gd": 10,
+        "rank": 5
+      },
+      {
+        "team": "Brentford",
+        "played": 16,
+        "won": 6,
+        "drawn": 7,
+        "lost": 3,
+        "gf": 29,
+        "ga": 17,
+        "pts": 25,
+        "gd": 12,
+        "rank": 6
+      },
+      {
+        "team": "Aston Villa",
+        "played": 16,
+        "won": 6,
+        "drawn": 7,
+        "lost": 3,
+        "gf": 29,
+        "ga": 23,
+        "pts": 25,
+        "gd": 6,
+        "rank": 7
+      },
+      {
+        "team": "Newcastle",
+        "played": 16,
+        "won": 7,
+        "drawn": 4,
+        "lost": 5,
+        "gf": 25,
+        "ga": 21,
+        "pts": 25,
+        "gd": 4,
+        "rank": 8
+      },
+      {
+        "team": "Hull",
+        "played": 16,
+        "won": 6,
+        "drawn": 6,
+        "lost": 4,
+        "gf": 22,
+        "ga": 16,
+        "pts": 24,
+        "gd": 6,
+        "rank": 9
+      },
+      {
+        "team": "Chelsea",
+        "played": 16,
+        "won": 7,
+        "drawn": 2,
+        "lost": 7,
+        "gf": 30,
+        "ga": 29,
+        "pts": 23,
+        "gd": 1,
+        "rank": 10
+      },
+      {
+        "team": "Bournemouth",
+        "played": 16,
+        "won": 6,
+        "drawn": 5,
+        "lost": 5,
+        "gf": 22,
+        "ga": 22,
+        "pts": 23,
+        "gd": 0,
+        "rank": 11
+      },
+      {
+        "team": "Tottenham",
+        "played": 16,
+        "won": 5,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 17,
+        "ga": 17,
+        "pts": 20,
+        "gd": 0,
+        "rank": 12
+      },
+      {
+        "team": "Nott'm Forest",
+        "played": 16,
+        "won": 4,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 17,
+        "ga": 21,
+        "pts": 18,
+        "gd": -4,
+        "rank": 13
+      },
+      {
+        "team": "Everton",
+        "played": 16,
+        "won": 4,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 18,
+        "ga": 23,
+        "pts": 18,
+        "gd": -5,
+        "rank": 14
+      },
+      {
+        "team": "Coventry",
+        "played": 16,
+        "won": 5,
+        "drawn": 1,
+        "lost": 10,
+        "gf": 17,
+        "ga": 34,
+        "pts": 16,
+        "gd": -17,
+        "rank": 15
+      },
+      {
+        "team": "Sunderland",
+        "played": 16,
+        "won": 3,
+        "drawn": 5,
+        "lost": 8,
+        "gf": 14,
+        "ga": 25,
+        "pts": 14,
+        "gd": -11,
+        "rank": 16
+      },
+      {
+        "team": "Fulham",
+        "played": 16,
+        "won": 2,
+        "drawn": 7,
+        "lost": 7,
+        "gf": 15,
+        "ga": 23,
+        "pts": 13,
+        "gd": -8,
+        "rank": 17
+      },
+      {
+        "team": "Crystal Palace",
+        "played": 16,
+        "won": 3,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 22,
+        "ga": 38,
+        "pts": 12,
+        "gd": -16,
+        "rank": 18
+      },
+      {
+        "team": "Ipswich",
+        "played": 16,
+        "won": 3,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 18,
+        "ga": 35,
+        "pts": 12,
+        "gd": -17,
+        "rank": 19
+      },
+      {
+        "team": "Man United",
+        "played": 16,
+        "won": 2,
+        "drawn": 5,
+        "lost": 9,
+        "gf": 21,
+        "ga": 35,
+        "pts": 11,
+        "gd": -14,
+        "rank": 20
+      }
+    ],
+    "Scottish Premiership": [
+      {
+        "team": "Rangers",
+        "played": 18,
+        "won": 14,
+        "drawn": 3,
+        "lost": 1,
+        "gf": 37,
+        "ga": 15,
+        "pts": 45,
+        "gd": 22,
+        "rank": 1
+      },
+      {
+        "team": "Celtic",
+        "played": 18,
+        "won": 14,
+        "drawn": 1,
+        "lost": 3,
+        "gf": 44,
+        "ga": 16,
+        "pts": 43,
+        "gd": 28,
+        "rank": 2
+      },
+      {
+        "team": "Hearts",
+        "played": 18,
+        "won": 11,
+        "drawn": 2,
+        "lost": 5,
+        "gf": 50,
+        "ga": 28,
+        "pts": 35,
+        "gd": 22,
+        "rank": 3
+      },
+      {
+        "team": "Falkirk",
+        "played": 19,
+        "won": 7,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 26,
+        "ga": 21,
+        "pts": 27,
+        "gd": 5,
+        "rank": 4
+      },
+      {
+        "team": "Dundee United",
+        "played": 18,
+        "won": 7,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 26,
+        "ga": 30,
+        "pts": 26,
+        "gd": -4,
+        "rank": 5
+      },
+      {
+        "team": "St Johnstone",
+        "played": 18,
+        "won": 5,
+        "drawn": 6,
+        "lost": 7,
+        "gf": 29,
+        "ga": 35,
+        "pts": 21,
+        "gd": -6,
+        "rank": 6
+      },
+      {
+        "team": "St Mirren",
+        "played": 19,
+        "won": 6,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 22,
+        "ga": 38,
+        "pts": 21,
+        "gd": -16,
+        "rank": 7
+      },
+      {
+        "team": "Motherwell",
+        "played": 19,
+        "won": 5,
+        "drawn": 5,
+        "lost": 9,
+        "gf": 22,
+        "ga": 28,
+        "pts": 20,
+        "gd": -6,
+        "rank": 8
+      },
+      {
+        "team": "Dundee",
+        "played": 19,
+        "won": 6,
+        "drawn": 2,
+        "lost": 11,
+        "gf": 22,
+        "ga": 35,
+        "pts": 20,
+        "gd": -13,
+        "rank": 9
+      },
+      {
+        "team": "Hibernian",
+        "played": 18,
+        "won": 5,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 22,
+        "ga": 30,
+        "pts": 18,
+        "gd": -8,
+        "rank": 10
+      },
+      {
+        "team": "Aberdeen",
+        "played": 19,
+        "won": 5,
+        "drawn": 3,
+        "lost": 11,
+        "gf": 22,
+        "ga": 32,
+        "pts": 18,
+        "gd": -10,
+        "rank": 11
+      },
+      {
+        "team": "Kilmarnock",
+        "played": 19,
+        "won": 5,
+        "drawn": 3,
+        "lost": 11,
+        "gf": 24,
+        "ga": 38,
+        "pts": 18,
+        "gd": -14,
+        "rank": 12
+      }
+    ],
     "Belgian Pro League": [
       {
         "team": "St. Gilloise",
@@ -437,394 +825,6 @@
         "gd": -17,
         "rank": 18
       }
-    ],
-    "Scottish Premiership": [
-      {
-        "team": "Rangers",
-        "played": 18,
-        "won": 14,
-        "drawn": 3,
-        "lost": 1,
-        "gf": 37,
-        "ga": 15,
-        "pts": 45,
-        "gd": 22,
-        "rank": 1
-      },
-      {
-        "team": "Celtic",
-        "played": 18,
-        "won": 14,
-        "drawn": 1,
-        "lost": 3,
-        "gf": 44,
-        "ga": 16,
-        "pts": 43,
-        "gd": 28,
-        "rank": 2
-      },
-      {
-        "team": "Hearts",
-        "played": 18,
-        "won": 11,
-        "drawn": 2,
-        "lost": 5,
-        "gf": 50,
-        "ga": 28,
-        "pts": 35,
-        "gd": 22,
-        "rank": 3
-      },
-      {
-        "team": "Falkirk",
-        "played": 19,
-        "won": 7,
-        "drawn": 6,
-        "lost": 6,
-        "gf": 26,
-        "ga": 21,
-        "pts": 27,
-        "gd": 5,
-        "rank": 4
-      },
-      {
-        "team": "Dundee United",
-        "played": 18,
-        "won": 7,
-        "drawn": 5,
-        "lost": 6,
-        "gf": 26,
-        "ga": 30,
-        "pts": 26,
-        "gd": -4,
-        "rank": 5
-      },
-      {
-        "team": "St Johnstone",
-        "played": 18,
-        "won": 5,
-        "drawn": 6,
-        "lost": 7,
-        "gf": 29,
-        "ga": 35,
-        "pts": 21,
-        "gd": -6,
-        "rank": 6
-      },
-      {
-        "team": "St Mirren",
-        "played": 19,
-        "won": 6,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 22,
-        "ga": 38,
-        "pts": 21,
-        "gd": -16,
-        "rank": 7
-      },
-      {
-        "team": "Motherwell",
-        "played": 19,
-        "won": 5,
-        "drawn": 5,
-        "lost": 9,
-        "gf": 22,
-        "ga": 28,
-        "pts": 20,
-        "gd": -6,
-        "rank": 8
-      },
-      {
-        "team": "Dundee",
-        "played": 19,
-        "won": 6,
-        "drawn": 2,
-        "lost": 11,
-        "gf": 22,
-        "ga": 35,
-        "pts": 20,
-        "gd": -13,
-        "rank": 9
-      },
-      {
-        "team": "Hibernian",
-        "played": 18,
-        "won": 5,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 22,
-        "ga": 30,
-        "pts": 18,
-        "gd": -8,
-        "rank": 10
-      },
-      {
-        "team": "Aberdeen",
-        "played": 19,
-        "won": 5,
-        "drawn": 3,
-        "lost": 11,
-        "gf": 22,
-        "ga": 32,
-        "pts": 18,
-        "gd": -10,
-        "rank": 11
-      },
-      {
-        "team": "Kilmarnock",
-        "played": 19,
-        "won": 5,
-        "drawn": 3,
-        "lost": 11,
-        "gf": 24,
-        "ga": 38,
-        "pts": 18,
-        "gd": -14,
-        "rank": 12
-      }
-    ],
-    "Premier League": [
-      {
-        "team": "Arsenal",
-        "played": 16,
-        "won": 11,
-        "drawn": 4,
-        "lost": 1,
-        "gf": 28,
-        "ga": 14,
-        "pts": 37,
-        "gd": 14,
-        "rank": 1
-      },
-      {
-        "team": "Man City",
-        "played": 16,
-        "won": 9,
-        "drawn": 4,
-        "lost": 3,
-        "gf": 32,
-        "ga": 21,
-        "pts": 31,
-        "gd": 11,
-        "rank": 2
-      },
-      {
-        "team": "Brighton",
-        "played": 16,
-        "won": 9,
-        "drawn": 3,
-        "lost": 4,
-        "gf": 32,
-        "ga": 11,
-        "pts": 30,
-        "gd": 21,
-        "rank": 3
-      },
-      {
-        "team": "Liverpool",
-        "played": 16,
-        "won": 8,
-        "drawn": 5,
-        "lost": 3,
-        "gf": 23,
-        "ga": 16,
-        "pts": 29,
-        "gd": 7,
-        "rank": 4
-      },
-      {
-        "team": "Leeds",
-        "played": 16,
-        "won": 7,
-        "drawn": 6,
-        "lost": 3,
-        "gf": 22,
-        "ga": 12,
-        "pts": 27,
-        "gd": 10,
-        "rank": 5
-      },
-      {
-        "team": "Brentford",
-        "played": 16,
-        "won": 6,
-        "drawn": 7,
-        "lost": 3,
-        "gf": 29,
-        "ga": 17,
-        "pts": 25,
-        "gd": 12,
-        "rank": 6
-      },
-      {
-        "team": "Aston Villa",
-        "played": 16,
-        "won": 6,
-        "drawn": 7,
-        "lost": 3,
-        "gf": 29,
-        "ga": 23,
-        "pts": 25,
-        "gd": 6,
-        "rank": 7
-      },
-      {
-        "team": "Newcastle",
-        "played": 16,
-        "won": 7,
-        "drawn": 4,
-        "lost": 5,
-        "gf": 25,
-        "ga": 21,
-        "pts": 25,
-        "gd": 4,
-        "rank": 8
-      },
-      {
-        "team": "Hull",
-        "played": 16,
-        "won": 6,
-        "drawn": 6,
-        "lost": 4,
-        "gf": 22,
-        "ga": 16,
-        "pts": 24,
-        "gd": 6,
-        "rank": 9
-      },
-      {
-        "team": "Chelsea",
-        "played": 16,
-        "won": 7,
-        "drawn": 2,
-        "lost": 7,
-        "gf": 30,
-        "ga": 29,
-        "pts": 23,
-        "gd": 1,
-        "rank": 10
-      },
-      {
-        "team": "Bournemouth",
-        "played": 16,
-        "won": 6,
-        "drawn": 5,
-        "lost": 5,
-        "gf": 22,
-        "ga": 22,
-        "pts": 23,
-        "gd": 0,
-        "rank": 11
-      },
-      {
-        "team": "Tottenham",
-        "played": 16,
-        "won": 5,
-        "drawn": 5,
-        "lost": 6,
-        "gf": 17,
-        "ga": 17,
-        "pts": 20,
-        "gd": 0,
-        "rank": 12
-      },
-      {
-        "team": "Nott'm Forest",
-        "played": 16,
-        "won": 4,
-        "drawn": 6,
-        "lost": 6,
-        "gf": 17,
-        "ga": 21,
-        "pts": 18,
-        "gd": -4,
-        "rank": 13
-      },
-      {
-        "team": "Everton",
-        "played": 16,
-        "won": 4,
-        "drawn": 6,
-        "lost": 6,
-        "gf": 18,
-        "ga": 23,
-        "pts": 18,
-        "gd": -5,
-        "rank": 14
-      },
-      {
-        "team": "Coventry",
-        "played": 16,
-        "won": 5,
-        "drawn": 1,
-        "lost": 10,
-        "gf": 17,
-        "ga": 34,
-        "pts": 16,
-        "gd": -17,
-        "rank": 15
-      },
-      {
-        "team": "Sunderland",
-        "played": 16,
-        "won": 3,
-        "drawn": 5,
-        "lost": 8,
-        "gf": 14,
-        "ga": 25,
-        "pts": 14,
-        "gd": -11,
-        "rank": 16
-      },
-      {
-        "team": "Fulham",
-        "played": 16,
-        "won": 2,
-        "drawn": 7,
-        "lost": 7,
-        "gf": 15,
-        "ga": 23,
-        "pts": 13,
-        "gd": -8,
-        "rank": 17
-      },
-      {
-        "team": "Crystal Palace",
-        "played": 16,
-        "won": 3,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 22,
-        "ga": 38,
-        "pts": 12,
-        "gd": -16,
-        "rank": 18
-      },
-      {
-        "team": "Ipswich",
-        "played": 16,
-        "won": 3,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 18,
-        "ga": 35,
-        "pts": 12,
-        "gd": -17,
-        "rank": 19
-      },
-      {
-        "team": "Man United",
-        "played": 16,
-        "won": 2,
-        "drawn": 5,
-        "lost": 9,
-        "gf": 21,
-        "ga": 35,
-        "pts": 11,
-        "gd": -14,
-        "rank": 20
-      }
     ]
   },
   "predictions": [
@@ -845,19 +845,26 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 5,
-        "home_wins": 2,
-        "draws": 2,
-        "away_wins": 1,
-        "over25_count": 4,
-        "gg_count": 5,
-        "ht_over05_count": 4,
-        "ht_total": 5,
+        "total": 47,
+        "home_wins": 10,
+        "draws": 13,
+        "away_wins": 24,
+        "over25_count": 28,
+        "gg_count": 24,
+        "ht_over05_count": 35,
+        "ht_total": 47,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 5,
+          "wins": 1,
+          "draws": 2,
+          "losses": 2
+        },
         "suggestions": {
-          "double_chance": "1X",
-          "double_chance_hits": "4/5",
+          "double_chance": "X2",
+          "double_chance_hits": "37/47",
           "ht_over05": "ΝΑΙ",
-          "over25": "ΝΑΙ"
+          "over25": "ΟΧΙ"
         },
         "last_matches": [
           {
@@ -889,6 +896,36 @@
             "home": "Leeds",
             "away": "Aston Villa",
             "score": "1-2"
+          },
+          {
+            "date": "2025-05-25",
+            "home": "Man United",
+            "away": "Aston Villa",
+            "score": "2-0"
+          },
+          {
+            "date": "2024-10-06",
+            "home": "Aston Villa",
+            "away": "Man United",
+            "score": "0-0"
+          },
+          {
+            "date": "2024-02-11",
+            "home": "Aston Villa",
+            "away": "Man United",
+            "score": "1-2"
+          },
+          {
+            "date": "2024-02-03",
+            "home": "Sheffield United",
+            "away": "Aston Villa",
+            "score": "0-5"
+          },
+          {
+            "date": "2023-12-26",
+            "home": "Man United",
+            "away": "Aston Villa",
+            "score": "3-2"
           }
         ]
       },
@@ -942,8 +979,10 @@
         ],
         "away": [
           "Ethan Ampadu",
-          "Mateo Joseph",
           "Noah Okafor",
+          "Anton Stach",
+          "Gabriel Gudmundsson",
+          "Mateo Joseph",
           "Brenden Aaronson"
         ]
       },
@@ -1007,19 +1046,26 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 5,
-        "home_wins": 4,
-        "draws": 1,
-        "away_wins": 0,
-        "over25_count": 3,
-        "gg_count": 4,
-        "ht_over05_count": 3,
-        "ht_total": 5,
+        "total": 36,
+        "home_wins": 21,
+        "draws": 10,
+        "away_wins": 5,
+        "over25_count": 16,
+        "gg_count": 17,
+        "ht_over05_count": 20,
+        "ht_total": 36,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 2,
+          "wins": 2,
+          "draws": 0,
+          "losses": 0
+        },
         "suggestions": {
           "double_chance": "1X",
-          "double_chance_hits": "5/5",
-          "ht_over05": "ΝΑΙ",
-          "over25": "ΝΑΙ"
+          "double_chance_hits": "31/36",
+          "ht_over05": "ΟΧΙ",
+          "over25": "ΟΧΙ"
         },
         "last_matches": [
           {
@@ -1051,6 +1097,36 @@
             "home": "Charleroi",
             "away": "Club Brugge",
             "score": "1-4"
+          },
+          {
+            "date": "2023-09-16",
+            "home": "Club Brugge",
+            "away": "Charleroi",
+            "score": "4-2"
+          },
+          {
+            "date": "2023-01-22",
+            "home": "Club Brugge",
+            "away": "Charleroi",
+            "score": "2-2"
+          },
+          {
+            "date": "2022-08-26",
+            "home": "Charleroi",
+            "away": "Club Brugge",
+            "score": "1-3"
+          },
+          {
+            "date": "2022-02-13",
+            "home": "Club Brugge",
+            "away": "Charleroi",
+            "score": "2-0"
+          },
+          {
+            "date": "2021-09-18",
+            "home": "Charleroi",
+            "away": "Club Brugge",
+            "score": "0-1"
           }
         ]
       },
@@ -1101,7 +1177,7 @@
         "desc": "Νεφελώδης",
         "temp_c": 12,
         "rain_pct": 19,
-        "wind_kmh": 23
+        "wind_kmh": 25
       },
       "news": [],
       "all_odds": {
@@ -1156,17 +1232,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
       "h2h": {
-        "total": 5,
-        "home_wins": 1,
-        "draws": 1,
-        "away_wins": 3,
-        "over25_count": 3,
-        "gg_count": 3,
-        "ht_over05_count": 5,
-        "ht_total": 5,
+        "total": 18,
+        "home_wins": 10,
+        "draws": 3,
+        "away_wins": 5,
+        "over25_count": 11,
+        "gg_count": 8,
+        "ht_over05_count": 14,
+        "ht_total": 18,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 2,
+          "wins": 2,
+          "draws": 0,
+          "losses": 0
+        },
         "suggestions": {
-          "double_chance": "X2",
-          "double_chance_hits": "4/5",
+          "double_chance": "12",
+          "double_chance_hits": "15/18",
           "ht_over05": "ΝΑΙ",
           "over25": "ΝΑΙ"
         },
@@ -1200,6 +1283,36 @@
             "home": "Tottenham",
             "away": "Bournemouth",
             "score": "3-1"
+          },
+          {
+            "date": "2023-08-26",
+            "home": "Bournemouth",
+            "away": "Tottenham",
+            "score": "0-2"
+          },
+          {
+            "date": "2023-04-15",
+            "home": "Tottenham",
+            "away": "Bournemouth",
+            "score": "2-3"
+          },
+          {
+            "date": "2022-10-29",
+            "home": "Bournemouth",
+            "away": "Tottenham",
+            "score": "2-3"
+          },
+          {
+            "date": "2020-07-09",
+            "home": "Bournemouth",
+            "away": "Tottenham",
+            "score": "0-0"
+          },
+          {
+            "date": "2019-11-30",
+            "home": "Tottenham",
+            "away": "Bournemouth",
+            "score": "3-2"
           }
         ]
       },
@@ -1338,6 +1451,7 @@
         "gg_count": 1,
         "ht_over05_count": 2,
         "ht_total": 2,
+        "same_month_home": null,
         "suggestions": {
           "double_chance": "X2",
           "double_chance_hits": "2/2",
@@ -1489,19 +1603,26 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
       "h2h": {
-        "total": 5,
-        "home_wins": 3,
-        "draws": 1,
+        "total": 12,
+        "home_wins": 6,
+        "draws": 5,
         "away_wins": 1,
-        "over25_count": 4,
-        "gg_count": 4,
-        "ht_over05_count": 4,
-        "ht_total": 5,
+        "over25_count": 7,
+        "gg_count": 8,
+        "ht_over05_count": 7,
+        "ht_total": 12,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 2,
+          "wins": 1,
+          "draws": 1,
+          "losses": 0
+        },
         "suggestions": {
           "double_chance": "1X",
-          "double_chance_hits": "4/5",
-          "ht_over05": "ΝΑΙ",
-          "over25": "ΝΑΙ"
+          "double_chance_hits": "11/12",
+          "ht_over05": "ΟΧΙ",
+          "over25": "ΟΧΙ"
         },
         "last_matches": [
           {
@@ -1533,6 +1654,36 @@
             "home": "Fulham",
             "away": "Brighton",
             "score": "3-0"
+          },
+          {
+            "date": "2023-10-29",
+            "home": "Brighton",
+            "away": "Fulham",
+            "score": "1-1"
+          },
+          {
+            "date": "2023-02-18",
+            "home": "Brighton",
+            "away": "Fulham",
+            "score": "0-1"
+          },
+          {
+            "date": "2022-08-30",
+            "home": "Fulham",
+            "away": "Brighton",
+            "score": "2-1"
+          },
+          {
+            "date": "2021-01-27",
+            "home": "Brighton",
+            "away": "Fulham",
+            "score": "0-0"
+          },
+          {
+            "date": "2020-12-16",
+            "home": "Fulham",
+            "away": "Brighton",
+            "score": "0-0"
           }
         ]
       },
@@ -1656,17 +1807,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 2,
-        "home_wins": 0,
-        "draws": 1,
-        "away_wins": 1,
-        "over25_count": 1,
-        "gg_count": 2,
-        "ht_over05_count": 2,
-        "ht_total": 2,
+        "total": 22,
+        "home_wins": 12,
+        "draws": 5,
+        "away_wins": 5,
+        "over25_count": 9,
+        "gg_count": 9,
+        "ht_over05_count": 15,
+        "ht_total": 22,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 2,
+          "wins": 1,
+          "draws": 0,
+          "losses": 1
+        },
         "suggestions": {
-          "double_chance": "X2",
-          "double_chance_hits": "2/2",
+          "double_chance": "1X",
+          "double_chance_hits": "17/22",
           "ht_over05": "ΝΑΙ",
           "over25": "ΟΧΙ"
         },
@@ -1682,6 +1840,54 @@
             "home": "Sunderland",
             "away": "Everton",
             "score": "1-1"
+          },
+          {
+            "date": "2017-02-25",
+            "home": "Everton",
+            "away": "Sunderland",
+            "score": "2-0"
+          },
+          {
+            "date": "2016-09-12",
+            "home": "Sunderland",
+            "away": "Everton",
+            "score": "0-3"
+          },
+          {
+            "date": "2016-05-11",
+            "home": "Sunderland",
+            "away": "Everton",
+            "score": "3-0"
+          },
+          {
+            "date": "2015-11-01",
+            "home": "Everton",
+            "away": "Sunderland",
+            "score": "6-2"
+          },
+          {
+            "date": "2015-05-09",
+            "home": "Everton",
+            "away": "Sunderland",
+            "score": "0-2"
+          },
+          {
+            "date": "2014-11-09",
+            "home": "Sunderland",
+            "away": "Everton",
+            "score": "1-1"
+          },
+          {
+            "date": "2014-04-12",
+            "home": "Sunderland",
+            "away": "Everton",
+            "score": "0-1"
+          },
+          {
+            "date": "2013-12-26",
+            "home": "Everton",
+            "away": "Sunderland",
+            "score": "0-1"
           }
         ]
       },
@@ -1732,13 +1938,13 @@
           "Christian Noergaard"
         ],
         "away": [
+          "Omar Alderete",
+          "Brian Brobbey",
+          "Granit Xhaka",
           "Daniel Ballard",
           "Chris Rigg",
           "Enzo Le Fee",
-          "Omar Alderete",
-          "Brian Brobbey",
           "Wilson Isidor",
-          "Granit Xhaka",
           "Chemsdine Talbi"
         ]
       },
@@ -1813,19 +2019,26 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
       "h2h": {
-        "total": 5,
-        "home_wins": 2,
-        "draws": 2,
-        "away_wins": 1,
-        "over25_count": 3,
-        "gg_count": 3,
-        "ht_over05_count": 5,
-        "ht_total": 5,
+        "total": 30,
+        "home_wins": 18,
+        "draws": 5,
+        "away_wins": 7,
+        "over25_count": 17,
+        "gg_count": 18,
+        "ht_over05_count": 24,
+        "ht_total": 30,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 2,
+          "wins": 1,
+          "draws": 0,
+          "losses": 1
+        },
         "suggestions": {
-          "double_chance": "1X",
-          "double_chance_hits": "4/5",
+          "double_chance": "12",
+          "double_chance_hits": "25/30",
           "ht_over05": "ΝΑΙ",
-          "over25": "ΝΑΙ"
+          "over25": "ΟΧΙ"
         },
         "last_matches": [
           {
@@ -1857,6 +2070,36 @@
             "home": "Cercle Brugge",
             "away": "Kortrijk",
             "score": "3-0"
+          },
+          {
+            "date": "2023-09-29",
+            "home": "Kortrijk",
+            "away": "Cercle Brugge",
+            "score": "2-1"
+          },
+          {
+            "date": "2023-04-01",
+            "home": "Cercle Brugge",
+            "away": "Kortrijk",
+            "score": "2-0"
+          },
+          {
+            "date": "2022-10-29",
+            "home": "Kortrijk",
+            "away": "Cercle Brugge",
+            "score": "1-1"
+          },
+          {
+            "date": "2022-03-12",
+            "home": "Cercle Brugge",
+            "away": "Kortrijk",
+            "score": "2-0"
+          },
+          {
+            "date": "2021-12-04",
+            "home": "Kortrijk",
+            "away": "Cercle Brugge",
+            "score": "0-2"
           }
         ]
       },
@@ -1907,7 +2150,7 @@
         "desc": "Νεφελώδης",
         "temp_c": 12,
         "rain_pct": 19,
-        "wind_kmh": 23
+        "wind_kmh": 25
       },
       "news": [],
       "all_odds": {
@@ -1962,18 +2205,25 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
       "h2h": {
-        "total": 5,
-        "home_wins": 1,
-        "draws": 2,
-        "away_wins": 2,
-        "over25_count": 1,
-        "gg_count": 2,
-        "ht_over05_count": 3,
-        "ht_total": 5,
+        "total": 58,
+        "home_wins": 16,
+        "draws": 19,
+        "away_wins": 23,
+        "over25_count": 14,
+        "gg_count": 21,
+        "ht_over05_count": 34,
+        "ht_total": 58,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4
+        },
         "suggestions": {
           "double_chance": "X2",
-          "double_chance_hits": "4/5",
-          "ht_over05": "ΝΑΙ",
+          "double_chance_hits": "42/58",
+          "ht_over05": "ΟΧΙ",
           "over25": "ΟΧΙ"
         },
         "last_matches": [
@@ -2006,6 +2256,36 @@
             "home": "Aberdeen",
             "away": "St Johnstone",
             "score": "1-0"
+          },
+          {
+            "date": "2024-02-28",
+            "home": "Aberdeen",
+            "away": "St Johnstone",
+            "score": "0-2"
+          },
+          {
+            "date": "2024-01-24",
+            "home": "St Johnstone",
+            "away": "Aberdeen",
+            "score": "1-1"
+          },
+          {
+            "date": "2023-10-08",
+            "home": "Aberdeen",
+            "away": "St Johnstone",
+            "score": "0-0"
+          },
+          {
+            "date": "2023-04-01",
+            "home": "St Johnstone",
+            "away": "Aberdeen",
+            "score": "0-1"
+          },
+          {
+            "date": "2023-01-07",
+            "home": "Aberdeen",
+            "away": "St Johnstone",
+            "score": "2-0"
           }
         ]
       },
@@ -2111,17 +2391,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 5,
-        "home_wins": 4,
-        "draws": 0,
-        "away_wins": 1,
-        "over25_count": 3,
-        "gg_count": 3,
-        "ht_over05_count": 5,
-        "ht_total": 5,
+        "total": 67,
+        "home_wins": 52,
+        "draws": 9,
+        "away_wins": 6,
+        "over25_count": 41,
+        "gg_count": 31,
+        "ht_over05_count": 53,
+        "ht_total": 67,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 6,
+          "wins": 5,
+          "draws": 0,
+          "losses": 1
+        },
         "suggestions": {
-          "double_chance": "12",
-          "double_chance_hits": "5/5",
+          "double_chance": "1X",
+          "double_chance_hits": "61/67",
           "ht_over05": "ΝΑΙ",
           "over25": "ΝΑΙ"
         },
@@ -2155,6 +2442,36 @@
             "home": "Celtic",
             "away": "Motherwell",
             "score": "3-2"
+          },
+          {
+            "date": "2025-02-02",
+            "home": "Motherwell",
+            "away": "Celtic",
+            "score": "1-3"
+          },
+          {
+            "date": "2024-12-26",
+            "home": "Celtic",
+            "away": "Motherwell",
+            "score": "4-0"
+          },
+          {
+            "date": "2024-10-27",
+            "home": "Motherwell",
+            "away": "Celtic",
+            "score": "0-3"
+          },
+          {
+            "date": "2024-02-25",
+            "home": "Motherwell",
+            "away": "Celtic",
+            "score": "1-3"
+          },
+          {
+            "date": "2023-11-25",
+            "home": "Celtic",
+            "away": "Motherwell",
+            "score": "1-1"
           }
         ]
       },
@@ -2266,17 +2583,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
       "h2h": {
-        "total": 5,
-        "home_wins": 2,
-        "draws": 1,
-        "away_wins": 2,
-        "over25_count": 2,
-        "gg_count": 2,
-        "ht_over05_count": 5,
-        "ht_total": 5,
+        "total": 71,
+        "home_wins": 30,
+        "draws": 18,
+        "away_wins": 23,
+        "over25_count": 37,
+        "gg_count": 38,
+        "ht_over05_count": 51,
+        "ht_total": 71,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 4,
+          "wins": 1,
+          "draws": 0,
+          "losses": 3
+        },
         "suggestions": {
           "double_chance": "12",
-          "double_chance_hits": "4/5",
+          "double_chance_hits": "53/71",
           "ht_over05": "ΝΑΙ",
           "over25": "ΟΧΙ"
         },
@@ -2310,6 +2634,36 @@
             "home": "Dundee",
             "away": "St Mirren",
             "score": "1-0"
+          },
+          {
+            "date": "2026-03-03",
+            "home": "Dundee United",
+            "away": "St Mirren",
+            "score": "2-1"
+          },
+          {
+            "date": "2026-01-31",
+            "home": "St Mirren",
+            "away": "Dundee",
+            "score": "0-0"
+          },
+          {
+            "date": "2025-12-06",
+            "home": "St Mirren",
+            "away": "Dundee United",
+            "score": "2-0"
+          },
+          {
+            "date": "2025-11-29",
+            "home": "Dundee",
+            "away": "St Mirren",
+            "score": "3-1"
+          },
+          {
+            "date": "2025-10-25",
+            "home": "Dundee United",
+            "away": "St Mirren",
+            "score": "3-1"
           }
         ]
       },
@@ -2415,17 +2769,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
       "h2h": {
-        "total": 5,
-        "home_wins": 1,
-        "draws": 1,
-        "away_wins": 3,
-        "over25_count": 2,
-        "gg_count": 3,
-        "ht_over05_count": 3,
-        "ht_total": 5,
+        "total": 18,
+        "home_wins": 4,
+        "draws": 4,
+        "away_wins": 10,
+        "over25_count": 9,
+        "gg_count": 7,
+        "ht_over05_count": 12,
+        "ht_total": 18,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 0
+        },
         "suggestions": {
           "double_chance": "X2",
-          "double_chance_hits": "4/5",
+          "double_chance_hits": "14/18",
           "ht_over05": "ΝΑΙ",
           "over25": "ΟΧΙ"
         },
@@ -2459,6 +2820,36 @@
             "home": "Falkirk",
             "away": "Dundee",
             "score": "1-0"
+          },
+          {
+            "date": "2025-12-27",
+            "home": "Dundee",
+            "away": "Falkirk",
+            "score": "1-0"
+          },
+          {
+            "date": "2025-11-22",
+            "home": "Dundee United",
+            "away": "Falkirk",
+            "score": "0-3"
+          },
+          {
+            "date": "2025-10-25",
+            "home": "Falkirk",
+            "away": "Dundee",
+            "score": "2-1"
+          },
+          {
+            "date": "2025-08-03",
+            "home": "Falkirk",
+            "away": "Dundee United",
+            "score": "2-2"
+          },
+          {
+            "date": "2010-02-27",
+            "home": "Dundee United",
+            "away": "Falkirk",
+            "score": "3-0"
           }
         ]
       },
@@ -2564,17 +2955,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
       "h2h": {
-        "total": 5,
-        "home_wins": 0,
-        "draws": 1,
-        "away_wins": 4,
-        "over25_count": 1,
-        "gg_count": 1,
-        "ht_over05_count": 4,
-        "ht_total": 5,
+        "total": 18,
+        "home_wins": 5,
+        "draws": 6,
+        "away_wins": 7,
+        "over25_count": 8,
+        "gg_count": 10,
+        "ht_over05_count": 13,
+        "ht_total": 18,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 0
+        },
         "suggestions": {
           "double_chance": "X2",
-          "double_chance_hits": "5/5",
+          "double_chance_hits": "13/18",
           "ht_over05": "ΝΑΙ",
           "over25": "ΟΧΙ"
         },
@@ -2608,6 +3006,36 @@
             "home": "Oud-Heverlee Leuven",
             "away": "Westerlo",
             "score": "0-2"
+          },
+          {
+            "date": "2025-04-05",
+            "home": "Westerlo",
+            "away": "Oud-Heverlee Leuven",
+            "score": "2-2"
+          },
+          {
+            "date": "2025-03-02",
+            "home": "Oud-Heverlee Leuven",
+            "away": "Westerlo",
+            "score": "0-0"
+          },
+          {
+            "date": "2024-08-24",
+            "home": "Westerlo",
+            "away": "Oud-Heverlee Leuven",
+            "score": "1-1"
+          },
+          {
+            "date": "2024-05-25",
+            "home": "Oud-Heverlee Leuven",
+            "away": "Westerlo",
+            "score": "1-2"
+          },
+          {
+            "date": "2024-04-23",
+            "home": "Westerlo",
+            "away": "Oud-Heverlee Leuven",
+            "score": "1-1"
           }
         ]
       },
@@ -2658,7 +3086,7 @@
         "desc": "Νεφελώδης",
         "temp_c": 12,
         "rain_pct": 19,
-        "wind_kmh": 23
+        "wind_kmh": 25
       },
       "news": [],
       "all_odds": {
@@ -2712,7 +3140,91 @@
       ],
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
-      "h2h": null,
+      "h2h": {
+        "total": 10,
+        "home_wins": 3,
+        "draws": 3,
+        "away_wins": 4,
+        "over25_count": 5,
+        "gg_count": 5,
+        "ht_over05_count": 8,
+        "ht_total": 10,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 0
+        },
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "7/10",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
+        "last_matches": [
+          {
+            "date": "2017-02-04",
+            "home": "Hull",
+            "away": "Liverpool",
+            "score": "2-0"
+          },
+          {
+            "date": "2016-09-24",
+            "home": "Liverpool",
+            "away": "Hull",
+            "score": "5-1"
+          },
+          {
+            "date": "2015-04-28",
+            "home": "Hull",
+            "away": "Liverpool",
+            "score": "1-0"
+          },
+          {
+            "date": "2014-10-25",
+            "home": "Liverpool",
+            "away": "Hull",
+            "score": "0-0"
+          },
+          {
+            "date": "2014-01-01",
+            "home": "Liverpool",
+            "away": "Hull",
+            "score": "2-0"
+          },
+          {
+            "date": "2013-12-01",
+            "home": "Hull",
+            "away": "Liverpool",
+            "score": "3-1"
+          },
+          {
+            "date": "2010-05-09",
+            "home": "Hull",
+            "away": "Liverpool",
+            "score": "0-0"
+          },
+          {
+            "date": "2009-09-26",
+            "home": "Liverpool",
+            "away": "Hull",
+            "score": "6-1"
+          },
+          {
+            "date": "2009-04-25",
+            "home": "Hull",
+            "away": "Liverpool",
+            "score": "1-3"
+          },
+          {
+            "date": "2008-12-13",
+            "home": "Liverpool",
+            "away": "Hull",
+            "score": "2-2"
+          }
+        ]
+      },
       "form": {
         "home": {
           "last5": [
@@ -2766,12 +3278,13 @@
           "Tim Iroegbunam"
         ],
         "away": [
+          "Victor Munoz",
+          "Ryan Gravenberch",
+          "Conor Bradley",
+          "Hugo Ekitike",
           "Dominik Szoboszlai",
           "Virgil van Dijk",
-          "Ryan Gravenberch",
           "Wataru Endo",
-          "Hugo Ekitike",
-          "Conor Bradley",
           "Vitezslav Jaros"
         ]
       },
@@ -2846,19 +3359,26 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 5,
-        "home_wins": 0,
-        "draws": 0,
-        "away_wins": 5,
-        "over25_count": 5,
-        "gg_count": 4,
-        "ht_over05_count": 5,
-        "ht_total": 5,
+        "total": 47,
+        "home_wins": 9,
+        "draws": 6,
+        "away_wins": 32,
+        "over25_count": 26,
+        "gg_count": 25,
+        "ht_over05_count": 33,
+        "ht_total": 47,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 2,
+          "wins": 1,
+          "draws": 0,
+          "losses": 1
+        },
         "suggestions": {
-          "double_chance": "X2",
-          "double_chance_hits": "5/5",
+          "double_chance": "12",
+          "double_chance_hits": "41/47",
           "ht_over05": "ΝΑΙ",
-          "over25": "ΝΑΙ"
+          "over25": "ΟΧΙ"
         },
         "last_matches": [
           {
@@ -2890,6 +3410,36 @@
             "home": "Kilmarnock",
             "away": "Rangers",
             "score": "2-4"
+          },
+          {
+            "date": "2024-12-04",
+            "home": "Rangers",
+            "away": "Kilmarnock",
+            "score": "6-0"
+          },
+          {
+            "date": "2024-10-20",
+            "home": "Kilmarnock",
+            "away": "Rangers",
+            "score": "1-0"
+          },
+          {
+            "date": "2024-05-05",
+            "home": "Rangers",
+            "away": "Kilmarnock",
+            "score": "4-1"
+          },
+          {
+            "date": "2024-02-28",
+            "home": "Kilmarnock",
+            "away": "Rangers",
+            "score": "1-2"
+          },
+          {
+            "date": "2024-01-02",
+            "home": "Rangers",
+            "away": "Kilmarnock",
+            "score": "3-1"
           }
         ]
       },
@@ -3048,7 +3598,7 @@
         "desc": "Νεφελώδης",
         "temp_c": 12,
         "rain_pct": 19,
-        "wind_kmh": 23
+        "wind_kmh": 25
       },
       "news": [],
       "all_odds": {
@@ -3103,17 +3653,18 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 5,
-        "home_wins": 0,
+        "total": 10,
+        "home_wins": 1,
         "draws": 2,
-        "away_wins": 3,
-        "over25_count": 3,
-        "gg_count": 2,
-        "ht_over05_count": 4,
-        "ht_total": 5,
+        "away_wins": 7,
+        "over25_count": 7,
+        "gg_count": 5,
+        "ht_over05_count": 9,
+        "ht_total": 10,
+        "same_month_home": null,
         "suggestions": {
           "double_chance": "X2",
-          "double_chance_hits": "5/5",
+          "double_chance_hits": "9/10",
           "ht_over05": "ΝΑΙ",
           "over25": "ΝΑΙ"
         },
@@ -3147,6 +3698,36 @@
             "home": "St. Gilloise",
             "away": "Standard",
             "score": "2-1"
+          },
+          {
+            "date": "2023-08-04",
+            "home": "Standard",
+            "away": "St. Gilloise",
+            "score": "0-1"
+          },
+          {
+            "date": "2023-02-18",
+            "home": "St. Gilloise",
+            "away": "Standard",
+            "score": "2-4"
+          },
+          {
+            "date": "2022-11-13",
+            "home": "Standard",
+            "away": "St. Gilloise",
+            "score": "2-3"
+          },
+          {
+            "date": "2022-04-03",
+            "home": "Standard",
+            "away": "St. Gilloise",
+            "score": "1-3"
+          },
+          {
+            "date": "2021-08-28",
+            "home": "St. Gilloise",
+            "away": "Standard",
+            "score": "4-0"
           }
         ]
       },
@@ -3197,7 +3778,7 @@
         "desc": "Νεφελώδης",
         "temp_c": 12,
         "rain_pct": 19,
-        "wind_kmh": 23
+        "wind_kmh": 25
       },
       "news": [],
       "all_odds": {
@@ -3252,17 +3833,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 5,
-        "home_wins": 1,
-        "draws": 1,
-        "away_wins": 3,
-        "over25_count": 4,
-        "gg_count": 4,
-        "ht_over05_count": 4,
-        "ht_total": 5,
+        "total": 34,
+        "home_wins": 2,
+        "draws": 5,
+        "away_wins": 27,
+        "over25_count": 24,
+        "gg_count": 19,
+        "ht_over05_count": 32,
+        "ht_total": 34,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 4,
+          "wins": 0,
+          "draws": 0,
+          "losses": 4
+        },
         "suggestions": {
           "double_chance": "X2",
-          "double_chance_hits": "4/5",
+          "double_chance_hits": "32/34",
           "ht_over05": "ΝΑΙ",
           "over25": "ΝΑΙ"
         },
@@ -3296,6 +3884,36 @@
             "home": "Newcastle",
             "away": "Man City",
             "score": "2-3"
+          },
+          {
+            "date": "2023-08-19",
+            "home": "Man City",
+            "away": "Newcastle",
+            "score": "1-0"
+          },
+          {
+            "date": "2023-03-04",
+            "home": "Man City",
+            "away": "Newcastle",
+            "score": "2-0"
+          },
+          {
+            "date": "2022-08-21",
+            "home": "Newcastle",
+            "away": "Man City",
+            "score": "3-3"
+          },
+          {
+            "date": "2022-05-08",
+            "home": "Man City",
+            "away": "Newcastle",
+            "score": "5-0"
+          },
+          {
+            "date": "2021-12-19",
+            "home": "Newcastle",
+            "away": "Man City",
+            "score": "0-4"
           }
         ]
       },
@@ -3343,10 +3961,10 @@
       "injuries": {
         "home": [
           "Yoane Wissa",
+          "Ewen Jaouen",
           "Sven Botman",
           "Amar Dedic",
           "Daniel Burn",
-          "Ewen Jaouen",
           "Valentino Livramento"
         ],
         "away": [
@@ -3424,19 +4042,26 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 5,
-        "home_wins": 4,
-        "draws": 0,
-        "away_wins": 1,
-        "over25_count": 3,
-        "gg_count": 3,
-        "ht_over05_count": 3,
-        "ht_total": 5,
+        "total": 54,
+        "home_wins": 22,
+        "draws": 19,
+        "away_wins": 13,
+        "over25_count": 19,
+        "gg_count": 27,
+        "ht_over05_count": 31,
+        "ht_total": 54,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 3,
+          "wins": 0,
+          "draws": 1,
+          "losses": 2
+        },
         "suggestions": {
-          "double_chance": "12",
-          "double_chance_hits": "5/5",
-          "ht_over05": "ΝΑΙ",
-          "over25": "ΝΑΙ"
+          "double_chance": "1X",
+          "double_chance_hits": "41/54",
+          "ht_over05": "ΟΧΙ",
+          "over25": "ΟΧΙ"
         },
         "last_matches": [
           {
@@ -3468,6 +4093,36 @@
             "home": "Hearts",
             "away": "Hibernian",
             "score": "1-0"
+          },
+          {
+            "date": "2025-03-02",
+            "home": "Hibernian",
+            "away": "Hearts",
+            "score": "2-1"
+          },
+          {
+            "date": "2024-12-26",
+            "home": "Hearts",
+            "away": "Hibernian",
+            "score": "1-2"
+          },
+          {
+            "date": "2024-10-27",
+            "home": "Hibernian",
+            "away": "Hearts",
+            "score": "1-1"
+          },
+          {
+            "date": "2024-02-28",
+            "home": "Hearts",
+            "away": "Hibernian",
+            "score": "1-1"
+          },
+          {
+            "date": "2023-12-27",
+            "home": "Hibernian",
+            "away": "Hearts",
+            "score": "0-1"
           }
         ]
       },
@@ -3573,17 +4228,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 5,
-        "home_wins": 3,
-        "draws": 1,
-        "away_wins": 1,
-        "over25_count": 3,
-        "gg_count": 3,
-        "ht_over05_count": 3,
-        "ht_total": 5,
+        "total": 31,
+        "home_wins": 19,
+        "draws": 5,
+        "away_wins": 7,
+        "over25_count": 19,
+        "gg_count": 18,
+        "ht_over05_count": 20,
+        "ht_total": 31,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 2,
+          "wins": 2,
+          "draws": 0,
+          "losses": 0
+        },
         "suggestions": {
-          "double_chance": "1X",
-          "double_chance_hits": "4/5",
+          "double_chance": "12",
+          "double_chance_hits": "26/31",
           "ht_over05": "ΝΑΙ",
           "over25": "ΝΑΙ"
         },
@@ -3617,6 +4279,36 @@
             "home": "St Truiden",
             "away": "Anderlecht",
             "score": "0-2"
+          },
+          {
+            "date": "2024-07-27",
+            "home": "Anderlecht",
+            "away": "St Truiden",
+            "score": "1-0"
+          },
+          {
+            "date": "2024-02-18",
+            "home": "Anderlecht",
+            "away": "St Truiden",
+            "score": "4-1"
+          },
+          {
+            "date": "2023-08-13",
+            "home": "St Truiden",
+            "away": "Anderlecht",
+            "score": "0-1"
+          },
+          {
+            "date": "2023-02-12",
+            "home": "Anderlecht",
+            "away": "St Truiden",
+            "score": "3-1"
+          },
+          {
+            "date": "2022-08-14",
+            "home": "St Truiden",
+            "away": "Anderlecht",
+            "score": "0-3"
           }
         ]
       },
@@ -3667,7 +4359,7 @@
         "desc": "Βροχή",
         "temp_c": 9,
         "rain_pct": 60,
-        "wind_kmh": 23
+        "wind_kmh": 25
       },
       "news": [],
       "all_odds": {
@@ -3900,7 +4592,7 @@
         "desc": "Βροχή",
         "temp_c": 9,
         "rain_pct": 60,
-        "wind_kmh": 23
+        "wind_kmh": 25
       },
       "news": [],
       "all_odds": {
@@ -3963,6 +4655,7 @@
         "gg_count": 0,
         "ht_over05_count": 0,
         "ht_total": 4,
+        "same_month_home": null,
         "suggestions": {
           "double_chance": "1X",
           "double_chance_hits": "3/4",
@@ -4053,9 +4746,9 @@
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 15,
+        "temp_c": 16,
         "rain_pct": 0,
-        "wind_kmh": 21
+        "wind_kmh": 19
       },
       "news": [],
       "all_odds": {
@@ -4110,17 +4803,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
       "h2h": {
-        "total": 5,
-        "home_wins": 1,
+        "total": 8,
+        "home_wins": 4,
         "draws": 1,
         "away_wins": 3,
-        "over25_count": 4,
-        "gg_count": 4,
-        "ht_over05_count": 4,
-        "ht_total": 5,
+        "over25_count": 6,
+        "gg_count": 5,
+        "ht_over05_count": 7,
+        "ht_total": 8,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 2,
+          "wins": 1,
+          "draws": 0,
+          "losses": 1
+        },
         "suggestions": {
-          "double_chance": "X2",
-          "double_chance_hits": "4/5",
+          "double_chance": "12",
+          "double_chance_hits": "7/8",
           "ht_over05": "ΝΑΙ",
           "over25": "ΝΑΙ"
         },
@@ -4154,6 +4854,24 @@
             "home": "Nott'm Forest",
             "away": "Man United",
             "score": "2-1"
+          },
+          {
+            "date": "2023-08-26",
+            "home": "Man United",
+            "away": "Nott'm Forest",
+            "score": "3-2"
+          },
+          {
+            "date": "2023-04-16",
+            "home": "Nott'm Forest",
+            "away": "Man United",
+            "score": "0-2"
+          },
+          {
+            "date": "2022-12-27",
+            "home": "Man United",
+            "away": "Nott'm Forest",
+            "score": "3-0"
           }
         ]
       },
@@ -4211,11 +4929,11 @@
         "away": [
           "Tyler Bindon",
           "Murillo",
+          "James McAtee",
+          "Chris Wood",
           "Liam Delap",
           "Nicolas Dominguez",
-          "Nicolo Savona",
-          "Chris Wood",
-          "James McAtee"
+          "Nicolo Savona"
         ]
       },
       "weather": {
@@ -4289,17 +5007,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 5,
+        "total": 20,
         "home_wins": 3,
-        "draws": 0,
-        "away_wins": 2,
-        "over25_count": 2,
-        "gg_count": 1,
-        "ht_over05_count": 4,
-        "ht_total": 5,
+        "draws": 7,
+        "away_wins": 10,
+        "over25_count": 6,
+        "gg_count": 8,
+        "ht_over05_count": 15,
+        "ht_total": 20,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1
+        },
         "suggestions": {
-          "double_chance": "12",
-          "double_chance_hits": "5/5",
+          "double_chance": "X2",
+          "double_chance_hits": "17/20",
           "ht_over05": "ΝΑΙ",
           "over25": "ΟΧΙ"
         },
@@ -4333,6 +5058,36 @@
             "home": "Antwerp",
             "away": "Gent",
             "score": "0-1"
+          },
+          {
+            "date": "2024-09-01",
+            "home": "Gent",
+            "away": "Antwerp",
+            "score": "1-1"
+          },
+          {
+            "date": "2024-02-25",
+            "home": "Gent",
+            "away": "Antwerp",
+            "score": "2-2"
+          },
+          {
+            "date": "2023-09-27",
+            "home": "Antwerp",
+            "away": "Gent",
+            "score": "0-0"
+          },
+          {
+            "date": "2023-01-07",
+            "home": "Antwerp",
+            "away": "Gent",
+            "score": "2-0"
+          },
+          {
+            "date": "2022-08-28",
+            "home": "Gent",
+            "away": "Antwerp",
+            "score": "1-2"
           }
         ]
       },
@@ -4383,7 +5138,7 @@
         "desc": "Βροχή",
         "temp_c": 9,
         "rain_pct": 60,
-        "wind_kmh": 23
+        "wind_kmh": 25
       },
       "news": [],
       "all_odds": {
@@ -4438,17 +5193,18 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
       "h2h": {
-        "total": 2,
-        "home_wins": 1,
-        "draws": 1,
-        "away_wins": 0,
-        "over25_count": 1,
-        "gg_count": 2,
-        "ht_over05_count": 2,
-        "ht_total": 2,
+        "total": 32,
+        "home_wins": 9,
+        "draws": 10,
+        "away_wins": 13,
+        "over25_count": 18,
+        "gg_count": 23,
+        "ht_over05_count": 23,
+        "ht_total": 32,
+        "same_month_home": null,
         "suggestions": {
-          "double_chance": "1X",
-          "double_chance_hits": "2/2",
+          "double_chance": "X2",
+          "double_chance_hits": "23/32",
           "ht_over05": "ΝΑΙ",
           "over25": "ΟΧΙ"
         },
@@ -4464,6 +5220,54 @@
             "home": "Waregem",
             "away": "Mechelen",
             "score": "1-1"
+          },
+          {
+            "date": "2023-01-08",
+            "home": "Waregem",
+            "away": "Mechelen",
+            "score": "2-0"
+          },
+          {
+            "date": "2022-11-05",
+            "home": "Mechelen",
+            "away": "Waregem",
+            "score": "2-2"
+          },
+          {
+            "date": "2021-12-18",
+            "home": "Waregem",
+            "away": "Mechelen",
+            "score": "3-2"
+          },
+          {
+            "date": "2021-10-23",
+            "home": "Mechelen",
+            "away": "Waregem",
+            "score": "2-2"
+          },
+          {
+            "date": "2021-04-10",
+            "home": "Mechelen",
+            "away": "Waregem",
+            "score": "4-2"
+          },
+          {
+            "date": "2020-11-22",
+            "home": "Waregem",
+            "away": "Mechelen",
+            "score": "1-2"
+          },
+          {
+            "date": "2019-11-23",
+            "home": "Mechelen",
+            "away": "Waregem",
+            "score": "0-2"
+          },
+          {
+            "date": "2019-07-27",
+            "home": "Waregem",
+            "away": "Mechelen",
+            "score": "0-2"
           }
         ]
       },
@@ -4514,7 +5318,7 @@
         "desc": "Βροχή",
         "temp_c": 9,
         "rain_pct": 60,
-        "wind_kmh": 23
+        "wind_kmh": 25
       },
       "news": [],
       "all_odds": {
@@ -4569,17 +5373,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 5,
-        "home_wins": 0,
-        "draws": 1,
-        "away_wins": 4,
-        "over25_count": 4,
-        "gg_count": 3,
-        "ht_over05_count": 5,
-        "ht_total": 5,
+        "total": 26,
+        "home_wins": 3,
+        "draws": 7,
+        "away_wins": 16,
+        "over25_count": 17,
+        "gg_count": 16,
+        "ht_over05_count": 22,
+        "ht_total": 26,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 2,
+          "wins": 0,
+          "draws": 0,
+          "losses": 2
+        },
         "suggestions": {
           "double_chance": "X2",
-          "double_chance_hits": "5/5",
+          "double_chance_hits": "23/26",
           "ht_over05": "ΝΑΙ",
           "over25": "ΝΑΙ"
         },
@@ -4613,6 +5424,36 @@
             "home": "Arsenal",
             "away": "Crystal Palace",
             "score": "5-0"
+          },
+          {
+            "date": "2023-08-21",
+            "home": "Crystal Palace",
+            "away": "Arsenal",
+            "score": "0-1"
+          },
+          {
+            "date": "2023-03-19",
+            "home": "Arsenal",
+            "away": "Crystal Palace",
+            "score": "4-1"
+          },
+          {
+            "date": "2022-08-05",
+            "home": "Crystal Palace",
+            "away": "Arsenal",
+            "score": "0-2"
+          },
+          {
+            "date": "2022-04-04",
+            "home": "Crystal Palace",
+            "away": "Arsenal",
+            "score": "3-0"
+          },
+          {
+            "date": "2021-10-18",
+            "home": "Arsenal",
+            "away": "Crystal Palace",
+            "score": "2-2"
           }
         ]
       },
@@ -4742,7 +5583,91 @@
       ],
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
-      "h2h": null,
+      "h2h": {
+        "total": 32,
+        "home_wins": 8,
+        "draws": 6,
+        "away_wins": 18,
+        "over25_count": 17,
+        "gg_count": 18,
+        "ht_over05_count": 21,
+        "ht_total": 32,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 2,
+          "wins": 1,
+          "draws": 1,
+          "losses": 0
+        },
+        "suggestions": {
+          "double_chance": "12",
+          "double_chance_hits": "26/32",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
+        "last_matches": [
+          {
+            "date": "2023-02-12",
+            "home": "Maritimo",
+            "away": "Sp Braga",
+            "score": "1-2"
+          },
+          {
+            "date": "2022-08-21",
+            "home": "Sp Braga",
+            "away": "Maritimo",
+            "score": "5-0"
+          },
+          {
+            "date": "2022-01-15",
+            "home": "Sp Braga",
+            "away": "Maritimo",
+            "score": "0-1"
+          },
+          {
+            "date": "2021-08-07",
+            "home": "Maritimo",
+            "away": "Sp Braga",
+            "score": "0-2"
+          },
+          {
+            "date": "2021-04-29",
+            "home": "Maritimo",
+            "away": "Sp Braga",
+            "score": "1-0"
+          },
+          {
+            "date": "2021-01-07",
+            "home": "Sp Braga",
+            "away": "Maritimo",
+            "score": "2-1"
+          },
+          {
+            "date": "2020-03-01",
+            "home": "Maritimo",
+            "away": "Sp Braga",
+            "score": "1-2"
+          },
+          {
+            "date": "2019-09-23",
+            "home": "Sp Braga",
+            "away": "Maritimo",
+            "score": "2-2"
+          },
+          {
+            "date": "2019-05-04",
+            "home": "Maritimo",
+            "away": "Sp Braga",
+            "score": "1-0"
+          },
+          {
+            "date": "2019-01-02",
+            "home": "Sp Braga",
+            "away": "Maritimo",
+            "score": "2-0"
+          }
+        ]
+      },
       "form": {
         "home": {
           "last5": [
@@ -4796,9 +5721,9 @@
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 14,
+        "temp_c": 16,
         "rain_pct": 3,
-        "wind_kmh": 18
+        "wind_kmh": 12
       },
       "news": [],
       "all_odds": {
@@ -4853,19 +5778,26 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 5,
+        "total": 14,
         "home_wins": 0,
-        "draws": 4,
-        "away_wins": 1,
-        "over25_count": 3,
-        "gg_count": 5,
-        "ht_over05_count": 1,
-        "ht_total": 5,
+        "draws": 7,
+        "away_wins": 7,
+        "over25_count": 7,
+        "gg_count": 10,
+        "ht_over05_count": 8,
+        "ht_total": 14,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1
+        },
         "suggestions": {
           "double_chance": "X2",
-          "double_chance_hits": "5/5",
+          "double_chance_hits": "14/14",
           "ht_over05": "ΟΧΙ",
-          "over25": "ΝΑΙ"
+          "over25": "ΟΧΙ"
         },
         "last_matches": [
           {
@@ -4897,6 +5829,36 @@
             "home": "Gil Vicente",
             "away": "Arouca",
             "score": "2-2"
+          },
+          {
+            "date": "2023-12-16",
+            "home": "Arouca",
+            "away": "Gil Vicente",
+            "score": "3-0"
+          },
+          {
+            "date": "2023-02-05",
+            "home": "Gil Vicente",
+            "away": "Arouca",
+            "score": "1-1"
+          },
+          {
+            "date": "2022-08-15",
+            "home": "Arouca",
+            "away": "Gil Vicente",
+            "score": "1-0"
+          },
+          {
+            "date": "2022-04-02",
+            "home": "Arouca",
+            "away": "Gil Vicente",
+            "score": "2-1"
+          },
+          {
+            "date": "2021-11-05",
+            "home": "Gil Vicente",
+            "away": "Arouca",
+            "score": "1-1"
           }
         ]
       },
@@ -4956,9 +5918,9 @@
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 14,
+        "temp_c": 16,
         "rain_pct": 3,
-        "wind_kmh": 18
+        "wind_kmh": 12
       },
       "news": [],
       "all_odds": {
@@ -5013,17 +5975,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 4,
-        "home_wins": 3,
-        "draws": 0,
-        "away_wins": 1,
-        "over25_count": 1,
-        "gg_count": 0,
-        "ht_over05_count": 3,
-        "ht_total": 4,
+        "total": 28,
+        "home_wins": 22,
+        "draws": 2,
+        "away_wins": 4,
+        "over25_count": 15,
+        "gg_count": 7,
+        "ht_over05_count": 23,
+        "ht_total": 28,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 0
+        },
         "suggestions": {
           "double_chance": "12",
-          "double_chance_hits": "4/4",
+          "double_chance_hits": "26/28",
           "ht_over05": "ΝΑΙ",
           "over25": "ΟΧΙ"
         },
@@ -5051,6 +6020,42 @@
             "home": "Nacional",
             "away": "Porto",
             "score": "2-0"
+          },
+          {
+            "date": "2021-04-18",
+            "home": "Nacional",
+            "away": "Porto",
+            "score": "0-1"
+          },
+          {
+            "date": "2020-12-20",
+            "home": "Porto",
+            "away": "Nacional",
+            "score": "2-0"
+          },
+          {
+            "date": "2019-05-12",
+            "home": "Nacional",
+            "away": "Porto",
+            "score": "0-4"
+          },
+          {
+            "date": "2019-01-07",
+            "home": "Porto",
+            "away": "Nacional",
+            "score": "3-1"
+          },
+          {
+            "date": "2017-03-04",
+            "home": "Porto",
+            "away": "Nacional",
+            "score": "7-0"
+          },
+          {
+            "date": "2016-10-01",
+            "home": "Nacional",
+            "away": "Porto",
+            "score": "0-4"
           }
         ]
       },
@@ -5108,9 +6113,9 @@
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 14,
+        "temp_c": 16,
         "rain_pct": 0,
-        "wind_kmh": 9
+        "wind_kmh": 12
       },
       "news": [],
       "all_odds": {
@@ -5165,17 +6170,18 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 5,
-        "home_wins": 1,
+        "total": 8,
+        "home_wins": 2,
         "draws": 2,
-        "away_wins": 2,
+        "away_wins": 4,
         "over25_count": 2,
         "gg_count": 4,
-        "ht_over05_count": 4,
-        "ht_total": 5,
+        "ht_over05_count": 6,
+        "ht_total": 8,
+        "same_month_home": null,
         "suggestions": {
           "double_chance": "X2",
-          "double_chance_hits": "4/5",
+          "double_chance_hits": "6/8",
           "ht_over05": "ΝΑΙ",
           "over25": "ΟΧΙ"
         },
@@ -5209,6 +6215,24 @@
             "home": "Famalicao",
             "away": "Casa Pia",
             "score": "1-2"
+          },
+          {
+            "date": "2024-01-13",
+            "home": "Casa Pia",
+            "away": "Famalicao",
+            "score": "0-2"
+          },
+          {
+            "date": "2023-03-13",
+            "home": "Famalicao",
+            "away": "Casa Pia",
+            "score": "1-0"
+          },
+          {
+            "date": "2022-09-18",
+            "home": "Casa Pia",
+            "away": "Famalicao",
+            "score": "1-0"
           }
         ]
       },
@@ -5268,7 +6292,7 @@
         "desc": "Νεφελώδης",
         "temp_c": 14,
         "rain_pct": 3,
-        "wind_kmh": 7
+        "wind_kmh": 6
       },
       "news": [],
       "all_odds": {
@@ -5323,17 +6347,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
       "h2h": {
-        "total": 5,
-        "home_wins": 1,
-        "draws": 2,
-        "away_wins": 2,
-        "over25_count": 5,
-        "gg_count": 5,
-        "ht_over05_count": 5,
-        "ht_total": 5,
+        "total": 18,
+        "home_wins": 9,
+        "draws": 3,
+        "away_wins": 6,
+        "over25_count": 11,
+        "gg_count": 11,
+        "ht_over05_count": 15,
+        "ht_total": 18,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 2,
+          "wins": 2,
+          "draws": 0,
+          "losses": 0
+        },
         "suggestions": {
-          "double_chance": "X2",
-          "double_chance_hits": "4/5",
+          "double_chance": "12",
+          "double_chance_hits": "15/18",
           "ht_over05": "ΝΑΙ",
           "over25": "ΝΑΙ"
         },
@@ -5367,6 +6398,36 @@
             "home": "Tottenham",
             "away": "Brighton",
             "score": "2-1"
+          },
+          {
+            "date": "2023-12-28",
+            "home": "Brighton",
+            "away": "Tottenham",
+            "score": "4-2"
+          },
+          {
+            "date": "2023-04-08",
+            "home": "Tottenham",
+            "away": "Brighton",
+            "score": "2-1"
+          },
+          {
+            "date": "2022-10-08",
+            "home": "Brighton",
+            "away": "Tottenham",
+            "score": "0-1"
+          },
+          {
+            "date": "2022-04-16",
+            "home": "Tottenham",
+            "away": "Brighton",
+            "score": "0-1"
+          },
+          {
+            "date": "2022-03-16",
+            "home": "Brighton",
+            "away": "Tottenham",
+            "score": "0-2"
           }
         ]
       },
@@ -5498,17 +6559,24 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 1,
+        "total": 11,
         "home_wins": 1,
-        "draws": 0,
-        "away_wins": 0,
-        "over25_count": 0,
-        "gg_count": 0,
-        "ht_over05_count": 1,
-        "ht_total": 1,
+        "draws": 2,
+        "away_wins": 8,
+        "over25_count": 6,
+        "gg_count": 4,
+        "ht_over05_count": 8,
+        "ht_total": 11,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 2,
+          "wins": 0,
+          "draws": 0,
+          "losses": 2
+        },
         "suggestions": {
-          "double_chance": "1X",
-          "double_chance_hits": "1/1",
+          "double_chance": "X2",
+          "double_chance_hits": "10/11",
           "ht_over05": "ΝΑΙ",
           "over25": "ΟΧΙ"
         },
@@ -5518,6 +6586,60 @@
             "home": "Hull",
             "away": "Man United",
             "score": "2-0"
+          },
+          {
+            "date": "2017-02-01",
+            "home": "Man United",
+            "away": "Hull",
+            "score": "0-0"
+          },
+          {
+            "date": "2016-08-27",
+            "home": "Hull",
+            "away": "Man United",
+            "score": "0-1"
+          },
+          {
+            "date": "2015-05-24",
+            "home": "Hull",
+            "away": "Man United",
+            "score": "0-0"
+          },
+          {
+            "date": "2014-11-29",
+            "home": "Man United",
+            "away": "Hull",
+            "score": "3-0"
+          },
+          {
+            "date": "2014-05-06",
+            "home": "Man United",
+            "away": "Hull",
+            "score": "3-1"
+          },
+          {
+            "date": "2013-12-26",
+            "home": "Hull",
+            "away": "Man United",
+            "score": "2-3"
+          },
+          {
+            "date": "2010-01-23",
+            "home": "Man United",
+            "away": "Hull",
+            "score": "4-0"
+          },
+          {
+            "date": "2009-12-27",
+            "home": "Hull",
+            "away": "Man United",
+            "score": "1-3"
+          },
+          {
+            "date": "2009-05-24",
+            "home": "Hull",
+            "away": "Man United",
+            "score": "0-1"
           }
         ]
       },
@@ -5575,8 +6697,10 @@
         ],
         "away": [
           "Ethan Ampadu",
-          "Mateo Joseph",
           "Noah Okafor",
+          "Anton Stach",
+          "Gabriel Gudmundsson",
+          "Mateo Joseph",
           "Brenden Aaronson"
         ]
       },
@@ -5640,18 +6764,25 @@
       "confidence": "Value",
       "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
-        "total": 5,
-        "home_wins": 0,
-        "draws": 2,
-        "away_wins": 3,
-        "over25_count": 1,
-        "gg_count": 2,
-        "ht_over05_count": 2,
-        "ht_total": 5,
+        "total": 38,
+        "home_wins": 10,
+        "draws": 8,
+        "away_wins": 20,
+        "over25_count": 16,
+        "gg_count": 18,
+        "ht_over05_count": 26,
+        "ht_total": 38,
+        "same_month_home": {
+          "month_name": "Δεκέμβριο",
+          "total": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1
+        },
         "suggestions": {
-          "double_chance": "X2",
-          "double_chance_hits": "5/5",
-          "ht_over05": "ΟΧΙ",
+          "double_chance": "12",
+          "double_chance_hits": "30/38",
+          "ht_over05": "ΝΑΙ",
           "over25": "ΟΧΙ"
         },
         "last_matches": [
@@ -5684,6 +6815,36 @@
             "home": "Man City",
             "away": "Everton",
             "score": "2-0"
+          },
+          {
+            "date": "2023-12-27",
+            "home": "Everton",
+            "away": "Man City",
+            "score": "1-3"
+          },
+          {
+            "date": "2023-05-14",
+            "home": "Everton",
+            "away": "Man City",
+            "score": "0-3"
+          },
+          {
+            "date": "2022-12-31",
+            "home": "Man City",
+            "away": "Everton",
+            "score": "1-1"
+          },
+          {
+            "date": "2022-02-26",
+            "home": "Everton",
+            "away": "Man City",
+            "score": "0-1"
+          },
+          {
+            "date": "2021-11-21",
+            "home": "Man City",
+            "away": "Everton",
+            "score": "3-0"
           }
         ]
       },
@@ -5848,7 +7009,7 @@
         "desc": "Νεφελώδης",
         "temp_c": 14,
         "rain_pct": 3,
-        "wind_kmh": 7
+        "wind_kmh": 6
       },
       "news": [
         {
