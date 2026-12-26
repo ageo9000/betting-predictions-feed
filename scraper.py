@@ -889,10 +889,10 @@ def extract_pick_from_block(block_text: str, home_terms, away_terms):
     if score_m:
         h_g, a_g = int(score_m.group(1)), int(score_m.group(2))
         return "Τελικό Αποτέλεσμα", ("1" if h_g > a_g else ("2" if a_g > h_g else "X"))
-    # Διπλή ευκαιρία (1X / X2) -> αντιστοίχιση στο φαβορί
-    if re.search(r"\b1x\b", low):
+    # Διπλή ευκαιρία (1X / X2 / 10 / 02 για Vitibet) -> αντιστοίχιση στο φαβορί
+    if re.search(r"\b(1x|10)\b", low):
         return "Τελικό Αποτέλεσμα", "1"
-    if re.search(r"\bx2\b", low):
+    if re.search(r"\b(x2|02)\b", low):
         return "Τελικό Αποτέλεσμα", "2"
     # Μεμονωμένο 1, X, 2 οπουδήποτε μετά το μέσο της γραμμής
     tail = low[len(low) // 2:]
@@ -902,17 +902,20 @@ def extract_pick_from_block(block_text: str, home_terms, away_terms):
     return None, None
 
 
-def fetch_blocks(url: str, selectors: str):
+def fetch_blocks(url: str, selectors: str = "tr, li, article, a, div"):
     try:
         resp = cffi_requests.get(url, impersonate="chrome124", timeout=25)
-        print(f"[DEBUG] {url} -> Status: {resp.status_code}, Chars: {len(resp.text)}")
         resp.raise_for_status()
         soup = BeautifulSoup(resp.text, "lxml")
-        return [
-            " ".join(el.get_text(" ", strip=True).split())
-            for el in soup.select(selectors)
-            if 15 <= len(" ".join(el.get_text(" ", strip=True).split())) <= 450
-        ]
+        blocks = []
+        seen = set()
+        for el in soup.select(selectors):
+            txt = " ".join(el.get_text(" ", strip=True).split())
+            if 15 <= len(txt) <= 320 and txt not in seen:
+                seen.add(txt)
+                blocks.append(txt)
+        print(f"[DEBUG] {url} -> Status: {resp.status_code}, Blocks: {len(blocks)}")
+        return blocks
     except Exception as e:
         print(f"[WARN] Failed to fetch {url}: {e}")
         return []
@@ -920,22 +923,13 @@ def fetch_blocks(url: str, selectors: str):
 
 def match_sites_against_games(games, history_by_league, standings_by_league, xg_by_league, injuries_by_league, rss_articles, weather_cache):
     site_blocks = {
-        "FreeSuperTips": fetch_blocks(
-            "https://www.freesupertips.com/free-football-betting-tips/",
-            "article, .match-card, .tip-card, li, div[class*='match'], div[class*='tip']"
-        ),
-        "Vitibet": fetch_blocks(
-            "https://www.vitibet.com/index.php?clanek=quicktips&sekce=fotbal&lang=en",
-            "table tr"
-        ),
+        "FreeSuperTips": fetch_blocks("https://www.freesupertips.com/free-football-betting-tips/"),
+        "Vitibet": fetch_blocks("https://www.vitibet.com/index.php?clanek=quicktips&sekce=fotbal&lang=en", "table tr"),
         "BetClan": (
-            fetch_blocks("https://www.betclan.com/todays-football-predictions/", "tr, .match-row, .prediction-item, div[class*='match']")
-            + fetch_blocks("https://www.betclan.com/tomorrows-football-predictions/", "tr, .match-row, .prediction-item, div[class*='match']")
+            fetch_blocks("https://www.betclan.com/todays-football-predictions/")
+            + fetch_blocks("https://www.betclan.com/tomorrows-football-predictions/")
         ),
-        "Statarea": fetch_blocks(
-            "https://www.statarea.com/predictions",
-            ".match, .cmatch, tr, div[class*='match']"
-        ),
+        "Statarea": fetch_blocks("https://www.statarea.com/predictions"),
     }
 
     site_hit_counts = {name: 0 for name in site_blocks}
