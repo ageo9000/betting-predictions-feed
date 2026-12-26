@@ -911,7 +911,7 @@ def fetch_blocks(url: str, selectors: str = "tr, li, article, a, div"):
         seen = set()
         for el in soup.select(selectors):
             txt = " ".join(el.get_text(" ", strip=True).split())
-            if 15 <= len(txt) <= 320 and txt not in seen:
+            if 15 <= len(txt) <= 500 and txt not in seen:
                 seen.add(txt)
                 blocks.append(txt)
         print(f"[DEBUG] {url} -> Status: {resp.status_code}, Blocks: {len(blocks)}")
@@ -924,12 +924,16 @@ def fetch_blocks(url: str, selectors: str = "tr, li, article, a, div"):
 def match_sites_against_games(games, history_by_league, standings_by_league, xg_by_league, injuries_by_league, rss_articles, weather_cache):
     site_blocks = {
         "FreeSuperTips": fetch_blocks("https://www.freesupertips.com/free-football-betting-tips/"),
-        "Vitibet": fetch_blocks("https://www.vitibet.com/index.php?clanek=quicktips&sekce=fotbal&lang=en", "table tr"),
+        "Statarea": fetch_blocks("https://www.statarea.com/predictions"),
+        "Vitibet": fetch_blocks("https://www.vitibet.com/index.php?clanek=quicktips&sekce=fotbal&lang=en"),
         "BetClan": (
             fetch_blocks("https://www.betclan.com/todays-football-predictions/")
             + fetch_blocks("https://www.betclan.com/tomorrows-football-predictions/")
         ),
-        "Statarea": fetch_blocks("https://www.statarea.com/predictions"),
+        "WinDrawWin": (
+            fetch_blocks("https://www.windrawwin.com/predictions/today/")
+            + fetch_blocks("https://www.windrawwin.com/predictions/tomorrow/")
+        ),
     }
 
     site_hit_counts = {name: 0 for name in site_blocks}
