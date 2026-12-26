@@ -788,6 +788,7 @@ def compute_h2h(league: str, home_team: str, away_team: str, match_date: str, hi
     home_wins = draws = away_wins = over25_count = gg_count = 0
     ht_over05_count = ht_total = 0
     sm_wins = sm_draws = sm_losses = 0
+    sm_over25 = sm_ht_over05 = sm_ht_total = 0
     last_matches = []
 
     for m, h_is_home in h2h_list:
@@ -816,6 +817,12 @@ def compute_h2h(league: str, home_team: str, away_team: str, match_date: str, hi
                 sm_draws += 1
             else:
                 sm_losses += 1
+            if hg + ag >= 3:
+                sm_over25 += 1
+            if m.get("hthg") is not None and m.get("htag") is not None:
+                sm_ht_total += 1
+                if m["hthg"] + m["htag"] >= 1:
+                    sm_ht_over05 += 1
 
         last_matches.append({"date": m["date"], "home": m["home"], "away": m["away"], "score": f"{hg}-{ag}"})
 
@@ -832,6 +839,9 @@ def compute_h2h(league: str, home_team: str, away_team: str, match_date: str, hi
         "wins": sm_wins,
         "draws": sm_draws,
         "losses": sm_losses,
+        "over25_count": sm_over25,
+        "ht_over05_count": sm_ht_over05,
+        "ht_total": sm_ht_total,
     } if sm_total > 0 else None
 
     return {
@@ -856,25 +866,37 @@ def compute_h2h(league: str, home_team: str, away_team: str, match_date: str, hi
 
 def extract_pick_from_block(block_text: str, home_terms, away_terms):
     low = block_text.lower()
-    if "over 2.5" in low or "o2.5" in low or "over 2,5" in low:
+    if any(k in low for k in ("over 2.5", "o2.5", "over 2,5", "ov 2.5", "+2.5")):
         return "Over/Under 2.5", "Over 2.5"
-    if "under 2.5" in low or "u2.5" in low or "under 2,5" in low:
+    if any(k in low for k in ("under 2.5", "u2.5", "under 2,5", "un 2.5", "-2.5")):
         return "Over/Under 2.5", "Under 2.5"
-    if "btts" in low or "both teams to score" in low or " gg " in f" {low} ":
+    if any(k in low for k in ("btts", "both teams to score", " gg ", "bts")):
         return "Goal/Goal", "GG"
+    if "home win" in low or "home to win" in low:
+        return "Τελικό Αποτέλεσμα", "1"
+    if "away win" in low or "away to win" in low:
+        return "Τελικό Αποτέλεσμα", "2"
     for t in home_terms:
         if f"{t} to win" in low or f"{t} win" in low:
             return "Τελικό Αποτέλεσμα", "1"
     for t in away_terms:
         if f"{t} to win" in low or f"{t} win" in low:
             return "Τελικό Αποτέλεσμα", "2"
-    if "draw" in low or " x " in f" {low} ":
+    if "draw" in low:
         return "Τελικό Αποτέλεσμα", "X"
+    # Σκορ πρόβλεψης (π.χ. 2-1 ή 2 : 1)
     score_m = re.search(r"\b([0-5])\s*[-:]\s*([0-5])\b", low)
     if score_m:
         h_g, a_g = int(score_m.group(1)), int(score_m.group(2))
         return "Τελικό Αποτέλεσμα", ("1" if h_g > a_g else ("2" if a_g > h_g else "X"))
-    m = re.search(r"\b(1|2|x)\b\s*$", low.strip())
+    # Διπλή ευκαιρία (1X / X2) -> αντιστοίχιση στο φαβορί
+    if re.search(r"\b1x\b", low):
+        return "Τελικό Αποτέλεσμα", "1"
+    if re.search(r"\bx2\b", low):
+        return "Τελικό Αποτέλεσμα", "2"
+    # Μεμονωμένο 1, X, 2 οπουδήποτε μετά το μέσο της γραμμής
+    tail = low[len(low) // 2:]
+    m = re.search(r"(?:^|\s)(1|2|x)(?:\s|$)", tail)
     if m:
         return "Τελικό Αποτέλεσμα", m.group(1).upper()
     return None, None
@@ -916,6 +938,7 @@ def match_sites_against_games(games, history_by_league, standings_by_league, xg_
         ),
     }
 
+    site_hit_counts = {name: 0 for name in site_blocks}
     final_predictions = []
     for g in games:
         home_terms = get_team_search_terms(g["home_team"])
@@ -929,6 +952,7 @@ def match_sites_against_games(games, history_by_league, standings_by_league, xg_
                     market, pick = extract_pick_from_block(blk, home_terms, away_terms)
                     if market and pick:
                         picks_map.setdefault((market, pick), []).append(site_name)
+                        site_hit_counts[site_name] += 1
                         break
 
         om_market, om_pick = g["odds_model_pick"]
@@ -1014,6 +1038,7 @@ def match_sites_against_games(games, history_by_league, standings_by_league, xg_
             },
         })
 
+    print(f"[INFO] Site matches: {site_hit_counts}")
     final_predictions.sort(key=lambda x: (-len(x["sources"]), x["match_date"], x["kickoff_time"]))
     return final_predictions
 
