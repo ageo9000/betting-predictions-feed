@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:42:46.082700+00:00",
+  "updated_at": "2026-12-26T06:26:47.444305+00:00",
   "odds_updated_at": "2026-12-25T06:42:46.082700+00:00",
   "standings": {
     "Primeira Liga": [
@@ -220,6 +220,152 @@
         "rank": 18
       }
     ],
+    "Scottish Premiership": [
+      {
+        "team": "Rangers",
+        "played": 18,
+        "won": 14,
+        "drawn": 3,
+        "lost": 1,
+        "gf": 37,
+        "ga": 15,
+        "pts": 45,
+        "gd": 22,
+        "rank": 1
+      },
+      {
+        "team": "Celtic",
+        "played": 18,
+        "won": 14,
+        "drawn": 1,
+        "lost": 3,
+        "gf": 44,
+        "ga": 16,
+        "pts": 43,
+        "gd": 28,
+        "rank": 2
+      },
+      {
+        "team": "Hearts",
+        "played": 18,
+        "won": 11,
+        "drawn": 2,
+        "lost": 5,
+        "gf": 50,
+        "ga": 28,
+        "pts": 35,
+        "gd": 22,
+        "rank": 3
+      },
+      {
+        "team": "Falkirk",
+        "played": 19,
+        "won": 7,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 26,
+        "ga": 21,
+        "pts": 27,
+        "gd": 5,
+        "rank": 4
+      },
+      {
+        "team": "Dundee United",
+        "played": 18,
+        "won": 7,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 26,
+        "ga": 30,
+        "pts": 26,
+        "gd": -4,
+        "rank": 5
+      },
+      {
+        "team": "St Johnstone",
+        "played": 18,
+        "won": 5,
+        "drawn": 6,
+        "lost": 7,
+        "gf": 29,
+        "ga": 35,
+        "pts": 21,
+        "gd": -6,
+        "rank": 6
+      },
+      {
+        "team": "St Mirren",
+        "played": 19,
+        "won": 6,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 22,
+        "ga": 38,
+        "pts": 21,
+        "gd": -16,
+        "rank": 7
+      },
+      {
+        "team": "Motherwell",
+        "played": 19,
+        "won": 5,
+        "drawn": 5,
+        "lost": 9,
+        "gf": 22,
+        "ga": 28,
+        "pts": 20,
+        "gd": -6,
+        "rank": 8
+      },
+      {
+        "team": "Dundee",
+        "played": 19,
+        "won": 6,
+        "drawn": 2,
+        "lost": 11,
+        "gf": 22,
+        "ga": 35,
+        "pts": 20,
+        "gd": -13,
+        "rank": 9
+      },
+      {
+        "team": "Hibernian",
+        "played": 18,
+        "won": 5,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 22,
+        "ga": 30,
+        "pts": 18,
+        "gd": -8,
+        "rank": 10
+      },
+      {
+        "team": "Aberdeen",
+        "played": 19,
+        "won": 5,
+        "drawn": 3,
+        "lost": 11,
+        "gf": 22,
+        "ga": 32,
+        "pts": 18,
+        "gd": -10,
+        "rank": 11
+      },
+      {
+        "team": "Kilmarnock",
+        "played": 19,
+        "won": 5,
+        "drawn": 3,
+        "lost": 11,
+        "gf": 24,
+        "ga": 38,
+        "pts": 18,
+        "gd": -14,
+        "rank": 12
+      }
+    ],
     "Belgian Pro League": [
       {
         "team": "St. Gilloise",
@@ -436,152 +582,6 @@
         "pts": 6,
         "gd": -24,
         "rank": 18
-      }
-    ],
-    "Scottish Premiership": [
-      {
-        "team": "Rangers",
-        "played": 18,
-        "won": 14,
-        "drawn": 3,
-        "lost": 1,
-        "gf": 37,
-        "ga": 15,
-        "pts": 45,
-        "gd": 22,
-        "rank": 1
-      },
-      {
-        "team": "Celtic",
-        "played": 18,
-        "won": 14,
-        "drawn": 1,
-        "lost": 3,
-        "gf": 44,
-        "ga": 16,
-        "pts": 43,
-        "gd": 28,
-        "rank": 2
-      },
-      {
-        "team": "Hearts",
-        "played": 18,
-        "won": 11,
-        "drawn": 2,
-        "lost": 5,
-        "gf": 50,
-        "ga": 28,
-        "pts": 35,
-        "gd": 22,
-        "rank": 3
-      },
-      {
-        "team": "Falkirk",
-        "played": 19,
-        "won": 7,
-        "drawn": 6,
-        "lost": 6,
-        "gf": 26,
-        "ga": 21,
-        "pts": 27,
-        "gd": 5,
-        "rank": 4
-      },
-      {
-        "team": "Dundee United",
-        "played": 18,
-        "won": 7,
-        "drawn": 5,
-        "lost": 6,
-        "gf": 26,
-        "ga": 30,
-        "pts": 26,
-        "gd": -4,
-        "rank": 5
-      },
-      {
-        "team": "St Johnstone",
-        "played": 18,
-        "won": 5,
-        "drawn": 6,
-        "lost": 7,
-        "gf": 29,
-        "ga": 35,
-        "pts": 21,
-        "gd": -6,
-        "rank": 6
-      },
-      {
-        "team": "St Mirren",
-        "played": 19,
-        "won": 6,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 22,
-        "ga": 38,
-        "pts": 21,
-        "gd": -16,
-        "rank": 7
-      },
-      {
-        "team": "Motherwell",
-        "played": 19,
-        "won": 5,
-        "drawn": 5,
-        "lost": 9,
-        "gf": 22,
-        "ga": 28,
-        "pts": 20,
-        "gd": -6,
-        "rank": 8
-      },
-      {
-        "team": "Dundee",
-        "played": 19,
-        "won": 6,
-        "drawn": 2,
-        "lost": 11,
-        "gf": 22,
-        "ga": 35,
-        "pts": 20,
-        "gd": -13,
-        "rank": 9
-      },
-      {
-        "team": "Hibernian",
-        "played": 18,
-        "won": 5,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 22,
-        "ga": 30,
-        "pts": 18,
-        "gd": -8,
-        "rank": 10
-      },
-      {
-        "team": "Aberdeen",
-        "played": 19,
-        "won": 5,
-        "drawn": 3,
-        "lost": 11,
-        "gf": 22,
-        "ga": 32,
-        "pts": 18,
-        "gd": -10,
-        "rank": 11
-      },
-      {
-        "team": "Kilmarnock",
-        "played": 19,
-        "won": 5,
-        "drawn": 3,
-        "lost": 11,
-        "gf": 24,
-        "ga": 38,
-        "pts": 18,
-        "gd": -14,
-        "rank": 12
       }
     ],
     "Premier League": [
@@ -979,9 +979,6 @@
         ],
         "away": [
           "Ethan Ampadu",
-          "Noah Okafor",
-          "Anton Stach",
-          "Gabriel Gudmundsson",
           "Mateo Joseph",
           "Brenden Aaronson"
         ]
@@ -991,9 +988,15 @@
         "desc": "Βροχή",
         "temp_c": 12,
         "rain_pct": 100,
-        "wind_kmh": 27
+        "wind_kmh": 28
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Aston Villa latest: Buendia pens new Villa deal",
+          "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "source": "Sky Sports"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "1": 2.17,
@@ -1176,8 +1179,8 @@
         "icon": "🌧️",
         "desc": "Βροχή",
         "temp_c": 12,
-        "rain_pct": 51,
-        "wind_kmh": 29
+        "rain_pct": 53,
+        "wind_kmh": 30
       },
       "news": [],
       "all_odds": {
@@ -1365,8 +1368,6 @@
           "Savio"
         ],
         "away": [
-          "Julian Araujo",
-          "Alex Scott",
           "Juanlu Sanchez",
           "Romain Faivre",
           "Alex Toth"
@@ -1376,7 +1377,7 @@
         "icon": "🌧️",
         "desc": "Βροχή",
         "temp_c": 13,
-        "rain_pct": 91,
+        "rain_pct": 100,
         "wind_kmh": 28
       },
       "news": [
@@ -1384,11 +1385,6 @@
           "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
-        },
-        {
-          "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
-          "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-          "source": "Sky Sports"
         }
       ],
       "all_odds": {
@@ -1427,7 +1423,7 @@
       }
     },
     {
-      "id": "2026-12-26-ipswich-town-brentford-2",
+      "id": "2026-12-26-ipswich-town-brentford-x",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Premier League",
@@ -1436,12 +1432,12 @@
       "home_rank": 19,
       "away_rank": 6,
       "market": "Τελικό Αποτέλεσμα",
-      "pick": "2",
+      "pick": "X",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 2,
         "home_wins": 0,
@@ -1516,8 +1512,6 @@
       "xg": null,
       "injuries": {
         "home": [
-          "Leif Davis",
-          "J. Philogene-Bidace",
           "Darnell Furlong",
           "Exequiel Palacios"
         ],
@@ -1536,7 +1530,7 @@
         "icon": "🌧️",
         "desc": "Βροχή",
         "temp_c": 13,
-        "rain_pct": 91,
+        "rain_pct": 100,
         "wind_kmh": 28
       },
       "news": [
@@ -1569,11 +1563,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.66,
+          "odds": 4.17,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.67,
+          "odds": 4.17,
           "url": null
         },
         "stoiximan": {
@@ -1587,7 +1581,7 @@
       }
     },
     {
-      "id": "2026-12-26-fulham-brighton-and-hove-albion-over-25",
+      "id": "2026-12-26-fulham-brighton-and-hove-albion-x",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Premier League",
@@ -1595,13 +1589,13 @@
       "away_team": "Brighton and Hove Albion",
       "home_rank": 17,
       "away_rank": 3,
-      "market": "Over/Under 2.5",
-      "pick": "Over 2.5",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "X",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 12,
         "home_wins": 6,
@@ -1732,7 +1726,6 @@
         "home": [
           "Shea Charles",
           "Antonee Robinson",
-          "Emile Smith Rowe",
           "Joshua King",
           "Ryan Sessegnon",
           "Oscar Bobb",
@@ -1751,7 +1744,7 @@
         "icon": "🌧️",
         "desc": "Βροχή",
         "temp_c": 13,
-        "rain_pct": 91,
+        "rain_pct": 100,
         "wind_kmh": 28
       },
       "news": [],
@@ -1773,11 +1766,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.83,
+          "odds": 3.62,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.79,
+          "odds": 3.66,
           "url": null
         },
         "stoiximan": {
@@ -1791,7 +1784,7 @@
       }
     },
     {
-      "id": "2026-12-26-everton-sunderland-1",
+      "id": "2026-12-26-everton-sunderland-x",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Premier League",
@@ -1800,12 +1793,12 @@
       "home_rank": 14,
       "away_rank": 16,
       "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "pick": "X",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 22,
         "home_wins": 12,
@@ -1938,14 +1931,10 @@
           "Christian Noergaard"
         ],
         "away": [
-          "Omar Alderete",
           "Brian Brobbey",
           "Granit Xhaka",
-          "Daniel Ballard",
-          "Chris Rigg",
-          "Enzo Le Fee",
-          "Wilson Isidor",
-          "Chemsdine Talbi"
+          "Chemsdine Talbi",
+          "Alan Browne"
         ]
       },
       "weather": {
@@ -1953,20 +1942,9 @@
         "desc": "Βροχή",
         "temp_c": 14,
         "rain_pct": 100,
-        "wind_kmh": 28
+        "wind_kmh": 32
       },
-      "news": [
-        {
-          "title": "Sunderland's Brobbey suffers 'significant' injury setback",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        }
-      ],
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 1.88,
@@ -1985,11 +1963,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.88,
+          "odds": 3.39,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.86,
+          "odds": 3.44,
           "url": null
         },
         "stoiximan": {
@@ -2149,8 +2127,8 @@
         "icon": "🌧️",
         "desc": "Βροχή",
         "temp_c": 12,
-        "rain_pct": 51,
-        "wind_kmh": 29
+        "rain_pct": 53,
+        "wind_kmh": 30
       },
       "news": [],
       "all_odds": {
@@ -2189,7 +2167,7 @@
       }
     },
     {
-      "id": "2026-12-26-st-johnstone-aberdeen-over-25",
+      "id": "2026-12-26-st-johnstone-aberdeen-x",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Scottish Premiership",
@@ -2197,13 +2175,13 @@
       "away_team": "Aberdeen",
       "home_rank": 6,
       "away_rank": 11,
-      "market": "Over/Under 2.5",
-      "pick": "Over 2.5",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "X",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 58,
         "home_wins": 16,
@@ -2336,7 +2314,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 22
+        "wind_kmh": 30
       },
       "news": [],
       "all_odds": {
@@ -2357,11 +2335,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.7,
+          "odds": 3.4,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.68,
+          "odds": 3.4,
           "url": null
         },
         "stoiximan": {
@@ -2375,7 +2353,7 @@
       }
     },
     {
-      "id": "2026-12-26-celtic-motherwell-1",
+      "id": "2026-12-26-celtic-motherwell-x",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Scottish Premiership",
@@ -2384,12 +2362,12 @@
       "home_rank": 2,
       "away_rank": 8,
       "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "pick": "X",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 67,
         "home_wins": 52,
@@ -2522,15 +2500,9 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 22
+        "wind_kmh": 30
       },
-      "news": [
-        {
-          "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        }
-      ],
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 1.17,
@@ -2549,11 +2521,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.17,
+          "odds": 7.1,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.17,
+          "odds": 7.2,
           "url": null
         },
         "stoiximan": {
@@ -2567,7 +2539,7 @@
       }
     },
     {
-      "id": "2026-12-26-dundee-fc-st-mirren-over-25",
+      "id": "2026-12-26-dundee-fc-st-mirren-x",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Scottish Premiership",
@@ -2575,13 +2547,13 @@
       "away_team": "St Mirren",
       "home_rank": 5,
       "away_rank": 7,
-      "market": "Over/Under 2.5",
-      "pick": "Over 2.5",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "X",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 71,
         "home_wins": 30,
@@ -2714,7 +2686,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 22
+        "wind_kmh": 30
       },
       "news": [],
       "all_odds": {
@@ -2735,11 +2707,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.75,
+          "odds": 3.4,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.73,
+          "odds": 3.35,
           "url": null
         },
         "stoiximan": {
@@ -2753,7 +2725,7 @@
       }
     },
     {
-      "id": "2026-12-26-falkirk-f-c-dundee-united-over-25",
+      "id": "2026-12-26-falkirk-f-c-dundee-united-x",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Scottish Premiership",
@@ -2761,13 +2733,13 @@
       "away_team": "Dundee United",
       "home_rank": 4,
       "away_rank": 5,
-      "market": "Over/Under 2.5",
-      "pick": "Over 2.5",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "X",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 18,
         "home_wins": 4,
@@ -2900,7 +2872,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 22
+        "wind_kmh": 30
       },
       "news": [],
       "all_odds": {
@@ -2921,11 +2893,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.52,
+          "odds": 3.45,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.51,
+          "odds": 3.51,
           "url": null
         },
         "stoiximan": {
@@ -3085,8 +3057,8 @@
         "icon": "🌧️",
         "desc": "Βροχή",
         "temp_c": 12,
-        "rain_pct": 51,
-        "wind_kmh": 29
+        "rain_pct": 53,
+        "wind_kmh": 30
       },
       "news": [],
       "all_odds": {
@@ -3269,21 +3241,17 @@
       "injuries": {
         "home": [
           "Lewie Coyle",
-          "Brooke Norton-Cuffy",
           "Elliot Stroud",
           "Matt Targett",
-          "Ryan Giles",
           "Oli McBurnie",
           "Hidemasa Morita",
-          "Tim Iroegbunam"
+          "Tim Iroegbunam",
+          "Eliot Matazo"
         ],
         "away": [
-          "Victor Munoz",
           "Ryan Gravenberch",
           "Conor Bradley",
           "Hugo Ekitike",
-          "Dominik Szoboszlai",
-          "Virgil van Dijk",
           "Wataru Endo",
           "Vitezslav Jaros"
         ]
@@ -3292,7 +3260,7 @@
         "icon": "🌧️",
         "desc": "Βροχή",
         "temp_c": 13,
-        "rain_pct": 91,
+        "rain_pct": 100,
         "wind_kmh": 28
       },
       "news": [
@@ -3300,11 +3268,6 @@
           "title": "Liverpool favour Fajardo as new technical director",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
-        },
-        {
-          "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
-          "url": "https://www.skysports.com/football/news/12040/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-          "source": "Sky Sports"
         }
       ],
       "all_odds": {
@@ -3343,7 +3306,7 @@
       }
     },
     {
-      "id": "2026-12-26-kilmarnock-rangers-2",
+      "id": "2026-12-26-kilmarnock-rangers-x",
       "match_date": "2026-12-26",
       "kickoff_time": "17:45",
       "league": "Scottish Premiership",
@@ -3352,12 +3315,12 @@
       "home_rank": 12,
       "away_rank": 1,
       "market": "Τελικό Αποτέλεσμα",
-      "pick": "2",
+      "pick": "X",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 47,
         "home_wins": 9,
@@ -3490,7 +3453,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 22
+        "wind_kmh": 30
       },
       "news": [
         {
@@ -3517,11 +3480,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.26,
+          "odds": 5.7,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.27,
+          "odds": 5.61,
           "url": null
         },
         "stoiximan": {
@@ -3597,8 +3560,8 @@
         "icon": "🌧️",
         "desc": "Βροχή",
         "temp_c": 12,
-        "rain_pct": 51,
-        "wind_kmh": 29
+        "rain_pct": 53,
+        "wind_kmh": 30
       },
       "news": [],
       "all_odds": {
@@ -3777,8 +3740,8 @@
         "icon": "🌧️",
         "desc": "Βροχή",
         "temp_c": 12,
-        "rain_pct": 51,
-        "wind_kmh": 29
+        "rain_pct": 53,
+        "wind_kmh": 30
       },
       "news": [],
       "all_odds": {
@@ -3962,9 +3925,6 @@
         "home": [
           "Yoane Wissa",
           "Ewen Jaouen",
-          "Sven Botman",
-          "Amar Dedic",
-          "Daniel Burn",
           "Valentino Livramento"
         ],
         "away": [
@@ -3976,20 +3936,9 @@
         "desc": "Βροχή",
         "temp_c": 14,
         "rain_pct": 100,
-        "wind_kmh": 30
+        "wind_kmh": 31
       },
-      "news": [
-        {
-          "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
-          "url": "https://www.skysports.com/football/news/12040/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
-          "source": "Sky Sports"
-        }
-      ],
+      "news": [],
       "all_odds": {
         "betsson": {
           "2": 1.85,
@@ -4173,7 +4122,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 28
+        "wind_kmh": 29
       },
       "news": [],
       "all_odds": {
@@ -4357,9 +4306,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 8,
-        "rain_pct": 70,
-        "wind_kmh": 24
+        "temp_c": 9,
+        "rain_pct": 45,
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -4477,9 +4426,9 @@
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 8,
-        "rain_pct": 18,
-        "wind_kmh": 15
+        "temp_c": 11,
+        "rain_pct": 8,
+        "wind_kmh": 20
       },
       "news": [
         {
@@ -4590,9 +4539,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 8,
-        "rain_pct": 70,
-        "wind_kmh": 24
+        "temp_c": 9,
+        "rain_pct": 45,
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -4746,7 +4695,7 @@
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 17,
+        "temp_c": 16,
         "rain_pct": 0,
         "wind_kmh": 21
       },
@@ -4939,9 +4888,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 10,
-        "rain_pct": 94,
-        "wind_kmh": 21
+        "temp_c": 11,
+        "rain_pct": 100,
+        "wind_kmh": 25
       },
       "news": [
         {
@@ -5136,9 +5085,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 8,
-        "rain_pct": 70,
-        "wind_kmh": 24
+        "temp_c": 9,
+        "rain_pct": 45,
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -5316,9 +5265,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 8,
-        "rain_pct": 70,
-        "wind_kmh": 24
+        "temp_c": 9,
+        "rain_pct": 45,
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -5516,19 +5465,14 @@
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 8,
-        "rain_pct": 18,
-        "wind_kmh": 15
+        "temp_c": 11,
+        "rain_pct": 8,
+        "wind_kmh": 20
       },
       "news": [
         {
           "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
           "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -5721,9 +5665,9 @@
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 16,
+        "temp_c": 17,
         "rain_pct": 0,
-        "wind_kmh": 14
+        "wind_kmh": 13
       },
       "news": [],
       "all_odds": {
@@ -5918,9 +5862,9 @@
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 16,
+        "temp_c": 17,
         "rain_pct": 0,
-        "wind_kmh": 14
+        "wind_kmh": 13
       },
       "news": [],
       "all_odds": {
@@ -6113,9 +6057,9 @@
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 16,
+        "temp_c": 18,
         "rain_pct": 0,
-        "wind_kmh": 11
+        "wind_kmh": 10
       },
       "news": [],
       "all_odds": {
@@ -6290,9 +6234,9 @@
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 17,
+        "temp_c": 16,
         "rain_pct": 0,
-        "wind_kmh": 6
+        "wind_kmh": 8
       },
       "news": [],
       "all_odds": {
@@ -6491,20 +6435,15 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 10,
-        "rain_pct": 25,
-        "wind_kmh": 21
+        "temp_c": 11,
+        "rain_pct": 53,
+        "wind_kmh": 24
       },
       "news": [
         {
           "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
-        },
-        {
-          "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
-          "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-          "source": "Sky Sports"
         }
       ],
       "all_odds": {
@@ -6687,19 +6626,15 @@
       "injuries": {
         "home": [
           "Lewie Coyle",
-          "Brooke Norton-Cuffy",
           "Elliot Stroud",
           "Matt Targett",
-          "Ryan Giles",
           "Oli McBurnie",
           "Hidemasa Morita",
-          "Tim Iroegbunam"
+          "Tim Iroegbunam",
+          "Eliot Matazo"
         ],
         "away": [
           "Ethan Ampadu",
-          "Noah Okafor",
-          "Anton Stach",
-          "Gabriel Gudmundsson",
           "Mateo Joseph",
           "Brenden Aaronson"
         ]
@@ -6707,9 +6642,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 10,
-        "rain_pct": 25,
-        "wind_kmh": 21
+        "temp_c": 11,
+        "rain_pct": 53,
+        "wind_kmh": 24
       },
       "news": [],
       "all_odds": {
@@ -6901,22 +6836,11 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 8,
+        "temp_c": 10,
         "rain_pct": 76,
-        "wind_kmh": 29
+        "wind_kmh": 28
       },
-      "news": [
-        {
-          "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
-          "url": "https://www.skysports.com/football/news/12040/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
-          "source": "Sky Sports"
-        }
-      ],
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 4.84,
@@ -7007,9 +6931,9 @@
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 17,
+        "temp_c": 16,
         "rain_pct": 0,
-        "wind_kmh": 6
+        "wind_kmh": 8
       },
       "news": [
         {
@@ -7199,7 +7123,6 @@
         "home": [
           "Shea Charles",
           "Antonee Robinson",
-          "Emile Smith Rowe",
           "Joshua King",
           "Ryan Sessegnon",
           "Oscar Bobb",
@@ -7212,19 +7135,14 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 7,
-        "rain_pct": 21,
-        "wind_kmh": 17
+        "temp_c": 10,
+        "rain_pct": 69,
+        "wind_kmh": 23
       },
       "news": [
         {
           "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
           "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -7417,8 +7335,6 @@
           "Ismaila Sarr"
         ],
         "away": [
-          "Julian Araujo",
-          "Alex Scott",
           "Juanlu Sanchez",
           "Romain Faivre",
           "Alex Toth"
@@ -7427,9 +7343,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 7,
-        "rain_pct": 21,
-        "wind_kmh": 17
+        "temp_c": 10,
+        "rain_pct": 69,
+        "wind_kmh": 23
       },
       "news": [],
       "all_odds": {
@@ -7547,9 +7463,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 7,
-        "rain_pct": 21,
-        "wind_kmh": 17
+        "temp_c": 10,
+        "rain_pct": 69,
+        "wind_kmh": 23
       },
       "news": [],
       "all_odds": {
@@ -7740,22 +7656,18 @@
           "Manuel Ugarte"
         ],
         "away": [
-          "Omar Alderete",
           "Brian Brobbey",
           "Granit Xhaka",
-          "Daniel Ballard",
-          "Chris Rigg",
-          "Enzo Le Fee",
-          "Wilson Isidor",
-          "Chemsdine Talbi"
+          "Chemsdine Talbi",
+          "Alan Browne"
         ]
       },
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 4,
-        "rain_pct": 70,
-        "wind_kmh": 15
+        "temp_c": 8,
+        "rain_pct": 92,
+        "wind_kmh": 19
       },
       "news": [
         {
@@ -7764,8 +7676,8 @@
           "source": "BBC Sport"
         },
         {
-          "title": "Sunderland's Brobbey suffers 'significant' injury setback",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
+          "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -7938,9 +7850,6 @@
         "home": [
           "Yoane Wissa",
           "Ewen Jaouen",
-          "Sven Botman",
-          "Amar Dedic",
-          "Daniel Burn",
           "Valentino Livramento"
         ],
         "away": [
@@ -7954,11 +7863,11 @@
         ]
       },
       "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 5,
-        "rain_pct": 17,
-        "wind_kmh": 29
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 6,
+        "rain_pct": 24,
+        "wind_kmh": 30
       },
       "news": [],
       "all_odds": {
@@ -8142,9 +8051,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 5,
+        "temp_c": 4,
         "rain_pct": 88,
-        "wind_kmh": 23
+        "wind_kmh": 20
       },
       "news": [],
       "all_odds": {
@@ -8328,17 +8237,11 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 5,
+        "temp_c": 4,
         "rain_pct": 88,
-        "wind_kmh": 23
+        "wind_kmh": 20
       },
-      "news": [
-        {
-          "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        }
-      ],
+      "news": [],
       "all_odds": {
         "betsson": {
           "2": 1.45,
@@ -8520,9 +8423,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 5,
+        "temp_c": 4,
         "rain_pct": 88,
-        "wind_kmh": 23
+        "wind_kmh": 20
       },
       "news": [
         {
@@ -8712,9 +8615,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 5,
+        "temp_c": 4,
         "rain_pct": 88,
-        "wind_kmh": 23
+        "wind_kmh": 20
       },
       "news": [],
       "all_odds": {
@@ -8898,9 +8801,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 5,
+        "temp_c": 4,
         "rain_pct": 88,
-        "wind_kmh": 23
+        "wind_kmh": 20
       },
       "news": [],
       "all_odds": {
@@ -9084,9 +8987,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 5,
+        "temp_c": 4,
         "rain_pct": 88,
-        "wind_kmh": 23
+        "wind_kmh": 20
       },
       "news": [],
       "all_odds": {
@@ -9274,12 +9177,9 @@
           "Amadou Onana"
         ],
         "away": [
-          "Victor Munoz",
           "Ryan Gravenberch",
           "Conor Bradley",
           "Hugo Ekitike",
-          "Dominik Szoboszlai",
-          "Virgil van Dijk",
           "Wataru Endo",
           "Vitezslav Jaros"
         ]
@@ -9287,9 +9187,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 5,
-        "rain_pct": 25,
-        "wind_kmh": 20
+        "temp_c": 8,
+        "rain_pct": 61,
+        "wind_kmh": 23
       },
       "news": [
         {
@@ -9298,8 +9198,8 @@
           "source": "BBC Sport"
         },
         {
-          "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
-          "url": "https://www.skysports.com/football/news/12040/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
+          "title": "Aston Villa latest: Buendia pens new Villa deal",
+          "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
           "source": "Sky Sports"
         }
       ],
@@ -9434,8 +9334,6 @@
       "xg": null,
       "injuries": {
         "home": [
-          "Leif Davis",
-          "J. Philogene-Bidace",
           "Darnell Furlong",
           "Exequiel Palacios"
         ],
@@ -9453,9 +9351,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 7,
-        "rain_pct": 21,
-        "wind_kmh": 17
+        "temp_c": 10,
+        "rain_pct": 69,
+        "wind_kmh": 23
       },
       "news": [
         {
@@ -9612,11 +9510,11 @@
         ]
       },
       "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
+        "icon": "🌫️",
+        "desc": "Ομίχλη",
         "temp_c": 16,
-        "rain_pct": 5,
-        "wind_kmh": 18
+        "rain_pct": 8,
+        "wind_kmh": 12
       },
       "news": [],
       "all_odds": {
