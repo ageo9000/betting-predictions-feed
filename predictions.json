@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:20:49.074014+00:00",
+  "updated_at": "2026-12-26T08:28:55.611369+00:00",
   "odds_updated_at": "2026-12-25T06:42:46.082700+00:00",
   "standings": {
     "Primeira Liga": [
@@ -217,6 +217,224 @@
         "ga": 26,
         "pts": 6,
         "gd": -17,
+        "rank": 18
+      }
+    ],
+    "Belgian Pro League": [
+      {
+        "team": "St. Gilloise",
+        "played": 15,
+        "won": 12,
+        "drawn": 3,
+        "lost": 0,
+        "gf": 40,
+        "ga": 10,
+        "pts": 39,
+        "gd": 30,
+        "rank": 1
+      },
+      {
+        "team": "Club Brugge",
+        "played": 15,
+        "won": 11,
+        "drawn": 2,
+        "lost": 2,
+        "gf": 37,
+        "ga": 16,
+        "pts": 35,
+        "gd": 21,
+        "rank": 2
+      },
+      {
+        "team": "Anderlecht",
+        "played": 15,
+        "won": 10,
+        "drawn": 2,
+        "lost": 3,
+        "gf": 21,
+        "ga": 12,
+        "pts": 32,
+        "gd": 9,
+        "rank": 3
+      },
+      {
+        "team": "Gent",
+        "played": 15,
+        "won": 9,
+        "drawn": 2,
+        "lost": 4,
+        "gf": 25,
+        "ga": 15,
+        "pts": 29,
+        "gd": 10,
+        "rank": 4
+      },
+      {
+        "team": "Charleroi",
+        "played": 15,
+        "won": 9,
+        "drawn": 2,
+        "lost": 4,
+        "gf": 30,
+        "ga": 21,
+        "pts": 29,
+        "gd": 9,
+        "rank": 5
+      },
+      {
+        "team": "Genk",
+        "played": 15,
+        "won": 6,
+        "drawn": 4,
+        "lost": 5,
+        "gf": 27,
+        "ga": 22,
+        "pts": 22,
+        "gd": 5,
+        "rank": 6
+      },
+      {
+        "team": "Standard",
+        "played": 15,
+        "won": 6,
+        "drawn": 3,
+        "lost": 6,
+        "gf": 25,
+        "ga": 24,
+        "pts": 21,
+        "gd": 1,
+        "rank": 7
+      },
+      {
+        "team": "Waregem",
+        "played": 15,
+        "won": 5,
+        "drawn": 4,
+        "lost": 6,
+        "gf": 23,
+        "ga": 27,
+        "pts": 19,
+        "gd": -4,
+        "rank": 8
+      },
+      {
+        "team": "Lommel SK",
+        "played": 15,
+        "won": 4,
+        "drawn": 6,
+        "lost": 5,
+        "gf": 20,
+        "ga": 20,
+        "pts": 18,
+        "gd": 0,
+        "rank": 9
+      },
+      {
+        "team": "Beveren",
+        "played": 15,
+        "won": 5,
+        "drawn": 3,
+        "lost": 7,
+        "gf": 18,
+        "ga": 24,
+        "pts": 18,
+        "gd": -6,
+        "rank": 10
+      },
+      {
+        "team": "St Truiden",
+        "played": 15,
+        "won": 4,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 34,
+        "ga": 30,
+        "pts": 17,
+        "gd": 4,
+        "rank": 11
+      },
+      {
+        "team": "Westerlo",
+        "played": 15,
+        "won": 5,
+        "drawn": 2,
+        "lost": 8,
+        "gf": 30,
+        "ga": 37,
+        "pts": 17,
+        "gd": -7,
+        "rank": 12
+      },
+      {
+        "team": "Oud-Heverlee Leuven",
+        "played": 15,
+        "won": 4,
+        "drawn": 4,
+        "lost": 7,
+        "gf": 16,
+        "ga": 21,
+        "pts": 16,
+        "gd": -5,
+        "rank": 13
+      },
+      {
+        "team": "Antwerp",
+        "played": 15,
+        "won": 4,
+        "drawn": 4,
+        "lost": 7,
+        "gf": 23,
+        "ga": 29,
+        "pts": 16,
+        "gd": -6,
+        "rank": 14
+      },
+      {
+        "team": "Cercle Brugge",
+        "played": 15,
+        "won": 4,
+        "drawn": 4,
+        "lost": 7,
+        "gf": 21,
+        "ga": 29,
+        "pts": 16,
+        "gd": -8,
+        "rank": 15
+      },
+      {
+        "team": "Mechelen",
+        "played": 15,
+        "won": 3,
+        "drawn": 4,
+        "lost": 8,
+        "gf": 16,
+        "ga": 33,
+        "pts": 13,
+        "gd": -17,
+        "rank": 16
+      },
+      {
+        "team": "RAAL La Louviere",
+        "played": 15,
+        "won": 3,
+        "drawn": 3,
+        "lost": 9,
+        "gf": 20,
+        "ga": 32,
+        "pts": 12,
+        "gd": -12,
+        "rank": 17
+      },
+      {
+        "team": "Kortrijk",
+        "played": 15,
+        "won": 1,
+        "drawn": 3,
+        "lost": 11,
+        "gf": 8,
+        "ga": 32,
+        "pts": 6,
+        "gd": -24,
         "rank": 18
       }
     ],
@@ -607,224 +825,6 @@
         "gd": -14,
         "rank": 12
       }
-    ],
-    "Belgian Pro League": [
-      {
-        "team": "St. Gilloise",
-        "played": 15,
-        "won": 12,
-        "drawn": 3,
-        "lost": 0,
-        "gf": 40,
-        "ga": 10,
-        "pts": 39,
-        "gd": 30,
-        "rank": 1
-      },
-      {
-        "team": "Club Brugge",
-        "played": 15,
-        "won": 11,
-        "drawn": 2,
-        "lost": 2,
-        "gf": 37,
-        "ga": 16,
-        "pts": 35,
-        "gd": 21,
-        "rank": 2
-      },
-      {
-        "team": "Anderlecht",
-        "played": 15,
-        "won": 10,
-        "drawn": 2,
-        "lost": 3,
-        "gf": 21,
-        "ga": 12,
-        "pts": 32,
-        "gd": 9,
-        "rank": 3
-      },
-      {
-        "team": "Gent",
-        "played": 15,
-        "won": 9,
-        "drawn": 2,
-        "lost": 4,
-        "gf": 25,
-        "ga": 15,
-        "pts": 29,
-        "gd": 10,
-        "rank": 4
-      },
-      {
-        "team": "Charleroi",
-        "played": 15,
-        "won": 9,
-        "drawn": 2,
-        "lost": 4,
-        "gf": 30,
-        "ga": 21,
-        "pts": 29,
-        "gd": 9,
-        "rank": 5
-      },
-      {
-        "team": "Genk",
-        "played": 15,
-        "won": 6,
-        "drawn": 4,
-        "lost": 5,
-        "gf": 27,
-        "ga": 22,
-        "pts": 22,
-        "gd": 5,
-        "rank": 6
-      },
-      {
-        "team": "Standard",
-        "played": 15,
-        "won": 6,
-        "drawn": 3,
-        "lost": 6,
-        "gf": 25,
-        "ga": 24,
-        "pts": 21,
-        "gd": 1,
-        "rank": 7
-      },
-      {
-        "team": "Waregem",
-        "played": 15,
-        "won": 5,
-        "drawn": 4,
-        "lost": 6,
-        "gf": 23,
-        "ga": 27,
-        "pts": 19,
-        "gd": -4,
-        "rank": 8
-      },
-      {
-        "team": "Lommel SK",
-        "played": 15,
-        "won": 4,
-        "drawn": 6,
-        "lost": 5,
-        "gf": 20,
-        "ga": 20,
-        "pts": 18,
-        "gd": 0,
-        "rank": 9
-      },
-      {
-        "team": "Beveren",
-        "played": 15,
-        "won": 5,
-        "drawn": 3,
-        "lost": 7,
-        "gf": 18,
-        "ga": 24,
-        "pts": 18,
-        "gd": -6,
-        "rank": 10
-      },
-      {
-        "team": "St Truiden",
-        "played": 15,
-        "won": 4,
-        "drawn": 5,
-        "lost": 6,
-        "gf": 34,
-        "ga": 30,
-        "pts": 17,
-        "gd": 4,
-        "rank": 11
-      },
-      {
-        "team": "Westerlo",
-        "played": 15,
-        "won": 5,
-        "drawn": 2,
-        "lost": 8,
-        "gf": 30,
-        "ga": 37,
-        "pts": 17,
-        "gd": -7,
-        "rank": 12
-      },
-      {
-        "team": "Oud-Heverlee Leuven",
-        "played": 15,
-        "won": 4,
-        "drawn": 4,
-        "lost": 7,
-        "gf": 16,
-        "ga": 21,
-        "pts": 16,
-        "gd": -5,
-        "rank": 13
-      },
-      {
-        "team": "Antwerp",
-        "played": 15,
-        "won": 4,
-        "drawn": 4,
-        "lost": 7,
-        "gf": 23,
-        "ga": 29,
-        "pts": 16,
-        "gd": -6,
-        "rank": 14
-      },
-      {
-        "team": "Cercle Brugge",
-        "played": 15,
-        "won": 4,
-        "drawn": 4,
-        "lost": 7,
-        "gf": 21,
-        "ga": 29,
-        "pts": 16,
-        "gd": -8,
-        "rank": 15
-      },
-      {
-        "team": "Mechelen",
-        "played": 15,
-        "won": 3,
-        "drawn": 4,
-        "lost": 8,
-        "gf": 16,
-        "ga": 33,
-        "pts": 13,
-        "gd": -17,
-        "rank": 16
-      },
-      {
-        "team": "RAAL La Louviere",
-        "played": 15,
-        "won": 3,
-        "drawn": 3,
-        "lost": 9,
-        "gf": 20,
-        "ga": 32,
-        "pts": 12,
-        "gd": -12,
-        "rank": 17
-      },
-      {
-        "team": "Kortrijk",
-        "played": 15,
-        "won": 1,
-        "drawn": 3,
-        "lost": 11,
-        "gf": 8,
-        "ga": 32,
-        "pts": 6,
-        "gd": -24,
-        "rank": 18
-      }
     ]
   },
   "predictions": [
@@ -858,7 +858,10 @@
           "total": 5,
           "wins": 1,
           "draws": 2,
-          "losses": 2
+          "losses": 2,
+          "over25_count": 2,
+          "ht_over05_count": 4,
+          "ht_total": 5
         },
         "suggestions": {
           "double_chance": "X2",
@@ -1062,7 +1065,10 @@
           "total": 2,
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 2,
+          "ht_over05_count": 2,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "1X",
@@ -1248,7 +1254,10 @@
           "total": 2,
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 2,
+          "ht_over05_count": 2,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "12",
@@ -1378,7 +1387,7 @@
         "desc": "Βροχή",
         "temp_c": 13,
         "rain_pct": 100,
-        "wind_kmh": 28
+        "wind_kmh": 29
       },
       "news": [
         {
@@ -1423,7 +1432,7 @@
       }
     },
     {
-      "id": "2026-12-26-ipswich-town-brentford-x",
+      "id": "2026-12-26-ipswich-town-brentford-gg",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Premier League",
@@ -1431,13 +1440,13 @@
       "away_team": "Brentford",
       "home_rank": 19,
       "away_rank": 6,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "X",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
         "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": {
         "total": 2,
         "home_wins": 0,
@@ -1531,7 +1540,7 @@
         "desc": "Βροχή",
         "temp_c": 13,
         "rain_pct": 100,
-        "wind_kmh": 28
+        "wind_kmh": 29
       },
       "news": [
         {
@@ -1558,11 +1567,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 4.17,
+          "odds": null,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 4.17,
+          "odds": null,
           "url": null
         },
         "stoiximan": {
@@ -1576,7 +1585,7 @@
       }
     },
     {
-      "id": "2026-12-26-fulham-brighton-and-hove-albion-x",
+      "id": "2026-12-26-fulham-brighton-and-hove-albion-gg",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Premier League",
@@ -1584,13 +1593,13 @@
       "away_team": "Brighton and Hove Albion",
       "home_rank": 17,
       "away_rank": 3,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "X",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
         "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": {
         "total": 12,
         "home_wins": 6,
@@ -1605,7 +1614,10 @@
           "total": 2,
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 1,
+          "ht_over05_count": 1,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "1X",
@@ -1740,7 +1752,7 @@
         "desc": "Βροχή",
         "temp_c": 13,
         "rain_pct": 100,
-        "wind_kmh": 28
+        "wind_kmh": 29
       },
       "news": [],
       "all_odds": {
@@ -1761,11 +1773,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 3.62,
+          "odds": null,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 3.66,
+          "odds": null,
           "url": null
         },
         "stoiximan": {
@@ -1779,7 +1791,7 @@
       }
     },
     {
-      "id": "2026-12-26-everton-sunderland-x",
+      "id": "2026-12-26-everton-sunderland-gg",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Premier League",
@@ -1787,13 +1799,13 @@
       "away_team": "Sunderland",
       "home_rank": 14,
       "away_rank": 16,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "X",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
         "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": {
         "total": 22,
         "home_wins": 12,
@@ -1808,7 +1820,10 @@
           "total": 2,
           "wins": 1,
           "draws": 0,
-          "losses": 1
+          "losses": 1,
+          "over25_count": 1,
+          "ht_over05_count": 2,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "1X",
@@ -1937,7 +1952,7 @@
         "desc": "Βροχή",
         "temp_c": 14,
         "rain_pct": 100,
-        "wind_kmh": 31
+        "wind_kmh": 27
       },
       "news": [],
       "all_odds": {
@@ -1958,11 +1973,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 3.39,
+          "odds": null,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 3.44,
+          "odds": null,
           "url": null
         },
         "stoiximan": {
@@ -2005,7 +2020,10 @@
           "total": 2,
           "wins": 1,
           "draws": 0,
-          "losses": 1
+          "losses": 1,
+          "over25_count": 0,
+          "ht_over05_count": 1,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "12",
@@ -2162,7 +2180,7 @@
       }
     },
     {
-      "id": "2026-12-26-st-johnstone-aberdeen-x",
+      "id": "2026-12-26-st-johnstone-aberdeen-1",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Scottish Premiership",
@@ -2171,7 +2189,7 @@
       "home_rank": 6,
       "away_rank": 11,
       "market": "Τελικό Αποτέλεσμα",
-      "pick": "X",
+      "pick": "1",
       "sources": [
         "Statarea"
       ],
@@ -2191,7 +2209,10 @@
           "total": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 4
+          "losses": 4,
+          "over25_count": 2,
+          "ht_over05_count": 3,
+          "ht_total": 4
         },
         "suggestions": {
           "double_chance": "X2",
@@ -2309,7 +2330,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 26
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -2330,11 +2351,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 3.4,
+          "odds": 2.32,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 3.4,
+          "odds": 2.35,
           "url": null
         },
         "stoiximan": {
@@ -2348,7 +2369,7 @@
       }
     },
     {
-      "id": "2026-12-26-celtic-motherwell-x",
+      "id": "2026-12-26-celtic-motherwell-gg",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Scottish Premiership",
@@ -2356,13 +2377,13 @@
       "away_team": "Motherwell",
       "home_rank": 2,
       "away_rank": 8,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "X",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
         "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": {
         "total": 67,
         "home_wins": 52,
@@ -2377,7 +2398,10 @@
           "total": 6,
           "wins": 5,
           "draws": 0,
-          "losses": 1
+          "losses": 1,
+          "over25_count": 4,
+          "ht_over05_count": 5,
+          "ht_total": 6
         },
         "suggestions": {
           "double_chance": "1X",
@@ -2495,7 +2519,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 26
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -2516,11 +2540,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 7.1,
+          "odds": null,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 7.2,
+          "odds": null,
           "url": null
         },
         "stoiximan": {
@@ -2534,7 +2558,7 @@
       }
     },
     {
-      "id": "2026-12-26-dundee-fc-st-mirren-x",
+      "id": "2026-12-26-dundee-fc-st-mirren-2",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Scottish Premiership",
@@ -2543,7 +2567,7 @@
       "home_rank": 5,
       "away_rank": 7,
       "market": "Τελικό Αποτέλεσμα",
-      "pick": "X",
+      "pick": "2",
       "sources": [
         "Statarea"
       ],
@@ -2563,7 +2587,10 @@
           "total": 4,
           "wins": 1,
           "draws": 0,
-          "losses": 3
+          "losses": 3,
+          "over25_count": 3,
+          "ht_over05_count": 4,
+          "ht_total": 4
         },
         "suggestions": {
           "double_chance": "12",
@@ -2681,7 +2708,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 26
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -2702,11 +2729,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 3.4,
+          "odds": 2.55,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 3.35,
+          "odds": 2.56,
           "url": null
         },
         "stoiximan": {
@@ -2720,7 +2747,7 @@
       }
     },
     {
-      "id": "2026-12-26-falkirk-f-c-dundee-united-x",
+      "id": "2026-12-26-falkirk-f-c-dundee-united-1",
       "match_date": "2026-12-26",
       "kickoff_time": "15:00",
       "league": "Scottish Premiership",
@@ -2729,7 +2756,7 @@
       "home_rank": 4,
       "away_rank": 5,
       "market": "Τελικό Αποτέλεσμα",
-      "pick": "X",
+      "pick": "1",
       "sources": [
         "Statarea"
       ],
@@ -2749,7 +2776,10 @@
           "total": 1,
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 1,
+          "ht_over05_count": 1,
+          "ht_total": 1
         },
         "suggestions": {
           "double_chance": "X2",
@@ -2867,7 +2897,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 26
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -2888,11 +2918,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 3.45,
+          "odds": 2.55,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 3.51,
+          "odds": 2.56,
           "url": null
         },
         "stoiximan": {
@@ -2935,7 +2965,10 @@
           "total": 1,
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 1,
+          "ht_over05_count": 1,
+          "ht_total": 1
         },
         "suggestions": {
           "double_chance": "X2",
@@ -3121,7 +3154,10 @@
           "total": 1,
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 1,
+          "ht_over05_count": 1,
+          "ht_total": 1
         },
         "suggestions": {
           "double_chance": "X2",
@@ -3256,7 +3292,7 @@
         "desc": "Βροχή",
         "temp_c": 13,
         "rain_pct": 100,
-        "wind_kmh": 28
+        "wind_kmh": 29
       },
       "news": [
         {
@@ -3306,7 +3342,7 @@
       }
     },
     {
-      "id": "2026-12-26-kilmarnock-rangers-x",
+      "id": "2026-12-26-kilmarnock-rangers-gg",
       "match_date": "2026-12-26",
       "kickoff_time": "17:45",
       "league": "Scottish Premiership",
@@ -3314,13 +3350,13 @@
       "away_team": "Rangers",
       "home_rank": 12,
       "away_rank": 1,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "X",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
         "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": {
         "total": 47,
         "home_wins": 9,
@@ -3335,7 +3371,10 @@
           "total": 2,
           "wins": 1,
           "draws": 0,
-          "losses": 1
+          "losses": 1,
+          "over25_count": 2,
+          "ht_over05_count": 2,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "12",
@@ -3453,7 +3492,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 26
+        "wind_kmh": 22
       },
       "news": [
         {
@@ -3480,11 +3519,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 5.7,
+          "odds": null,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 5.61,
+          "odds": null,
           "url": null
         },
         "stoiximan": {
@@ -3809,7 +3848,10 @@
           "total": 4,
           "wins": 0,
           "draws": 0,
-          "losses": 4
+          "losses": 4,
+          "over25_count": 3,
+          "ht_over05_count": 4,
+          "ht_total": 4
         },
         "suggestions": {
           "double_chance": "X2",
@@ -4004,7 +4046,10 @@
           "total": 3,
           "wins": 0,
           "draws": 1,
-          "losses": 2
+          "losses": 2,
+          "over25_count": 1,
+          "ht_over05_count": 2,
+          "ht_total": 3
         },
         "suggestions": {
           "double_chance": "1X",
@@ -4190,7 +4235,10 @@
           "total": 2,
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 1,
+          "ht_over05_count": 0,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "12",
@@ -4765,7 +4813,10 @@
           "total": 2,
           "wins": 1,
           "draws": 0,
-          "losses": 1
+          "losses": 1,
+          "over25_count": 2,
+          "ht_over05_count": 2,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "12",
@@ -4969,7 +5020,10 @@
           "total": 1,
           "wins": 0,
           "draws": 0,
-          "losses": 1
+          "losses": 1,
+          "over25_count": 0,
+          "ht_over05_count": 1,
+          "ht_total": 1
         },
         "suggestions": {
           "double_chance": "X2",
@@ -5335,7 +5389,10 @@
           "total": 2,
           "wins": 0,
           "draws": 0,
-          "losses": 2
+          "losses": 2,
+          "over25_count": 2,
+          "ht_over05_count": 2,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "X2",
@@ -5541,7 +5598,10 @@
           "total": 2,
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 1,
+          "ht_over05_count": 1,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "12",
@@ -5735,7 +5795,10 @@
           "total": 1,
           "wins": 0,
           "draws": 0,
-          "losses": 1
+          "losses": 1,
+          "over25_count": 1,
+          "ht_over05_count": 1,
+          "ht_total": 1
         },
         "suggestions": {
           "double_chance": "X2",
@@ -5932,7 +5995,10 @@
           "total": 1,
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 0,
+          "ht_over05_count": 1,
+          "ht_total": 1
         },
         "suggestions": {
           "double_chance": "12",
@@ -6304,7 +6370,10 @@
           "total": 2,
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 1,
+          "ht_over05_count": 2,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "12",
@@ -6511,7 +6580,10 @@
           "total": 2,
           "wins": 0,
           "draws": 0,
-          "losses": 2
+          "losses": 2,
+          "over25_count": 2,
+          "ht_over05_count": 2,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "X2",
@@ -6712,7 +6784,10 @@
           "total": 1,
           "wins": 0,
           "draws": 0,
-          "losses": 1
+          "losses": 1,
+          "over25_count": 1,
+          "ht_over05_count": 1,
+          "ht_total": 1
         },
         "suggestions": {
           "double_chance": "12",
@@ -7001,7 +7076,10 @@
           "total": 2,
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 1,
+          "ht_over05_count": 2,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "X2",
@@ -7205,7 +7283,10 @@
           "total": 3,
           "wins": 1,
           "draws": 1,
-          "losses": 1
+          "losses": 1,
+          "over25_count": 1,
+          "ht_over05_count": 2,
+          "ht_total": 3
         },
         "suggestions": {
           "double_chance": "1X",
@@ -7527,7 +7608,10 @@
           "total": 4,
           "wins": 4,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 2,
+          "ht_over05_count": 3,
+          "ht_total": 4
         },
         "suggestions": {
           "double_chance": "1X",
@@ -7740,7 +7824,10 @@
           "total": 1,
           "wins": 0,
           "draws": 0,
-          "losses": 1
+          "losses": 1,
+          "over25_count": 1,
+          "ht_over05_count": 1,
+          "ht_total": 1
         },
         "suggestions": {
           "double_chance": "1X",
@@ -7929,7 +8016,10 @@
           "total": 1,
           "wins": 0,
           "draws": 0,
-          "losses": 1
+          "losses": 1,
+          "over25_count": 0,
+          "ht_over05_count": 0,
+          "ht_total": 1
         },
         "suggestions": {
           "double_chance": "12",
@@ -8115,7 +8205,10 @@
           "total": 10,
           "wins": 2,
           "draws": 1,
-          "losses": 7
+          "losses": 7,
+          "over25_count": 5,
+          "ht_over05_count": 7,
+          "ht_total": 10
         },
         "suggestions": {
           "double_chance": "X2",
@@ -8301,7 +8394,10 @@
           "total": 6,
           "wins": 6,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 4,
+          "ht_over05_count": 4,
+          "ht_total": 6
         },
         "suggestions": {
           "double_chance": "1X",
@@ -8493,7 +8589,10 @@
           "total": 2,
           "wins": 0,
           "draws": 0,
-          "losses": 2
+          "losses": 2,
+          "over25_count": 1,
+          "ht_over05_count": 1,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "X2",
@@ -8679,7 +8778,10 @@
           "total": 5,
           "wins": 0,
           "draws": 4,
-          "losses": 1
+          "losses": 1,
+          "over25_count": 3,
+          "ht_over05_count": 3,
+          "ht_total": 5
         },
         "suggestions": {
           "double_chance": "12",
@@ -8865,7 +8967,10 @@
           "total": 2,
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 1,
+          "ht_over05_count": 2,
+          "ht_total": 2
         },
         "suggestions": {
           "double_chance": "1X",
@@ -9051,7 +9156,10 @@
           "total": 3,
           "wins": 0,
           "draws": 0,
-          "losses": 3
+          "losses": 3,
+          "over25_count": 1,
+          "ht_over05_count": 2,
+          "ht_total": 3
         },
         "suggestions": {
           "double_chance": "X2",
@@ -9262,7 +9370,10 @@
           "total": 1,
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 0,
+          "ht_over05_count": 1,
+          "ht_total": 1
         },
         "suggestions": {
           "double_chance": "1X",
@@ -9426,7 +9537,10 @@
           "total": 1,
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "over25_count": 1,
+          "ht_over05_count": 1,
+          "ht_total": 1
         },
         "suggestions": {
           "double_chance": "1X",
