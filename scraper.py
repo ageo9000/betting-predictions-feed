@@ -926,13 +926,10 @@ def match_sites_against_games(games, history_by_league, standings_by_league, xg_
         "FreeSuperTips": fetch_blocks("https://www.freesupertips.com/free-football-betting-tips/"),
         "Statarea": fetch_blocks("https://www.statarea.com/predictions"),
         "Vitibet": fetch_blocks("https://www.vitibet.com/index.php?clanek=quicktips&sekce=fotbal&lang=en"),
+        "Zulubet": fetch_blocks("https://www.zulubet.com/"),
         "BetClan": (
             fetch_blocks("https://www.betclan.com/todays-football-predictions/")
             + fetch_blocks("https://www.betclan.com/tomorrows-football-predictions/")
-        ),
-        "WinDrawWin": (
-            fetch_blocks("https://www.windrawwin.com/predictions/today/")
-            + fetch_blocks("https://www.windrawwin.com/predictions/tomorrow/")
         ),
     }
 
