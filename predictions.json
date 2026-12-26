@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:42:48.503813+00:00",
+  "updated_at": "2026-12-26T08:59:26.124329+00:00",
   "odds_updated_at": "2026-12-25T06:42:46.082700+00:00",
   "standings": {
     "Primeira Liga": [
@@ -218,6 +218,152 @@
         "pts": 6,
         "gd": -17,
         "rank": 18
+      }
+    ],
+    "Scottish Premiership": [
+      {
+        "team": "Rangers",
+        "played": 18,
+        "won": 14,
+        "drawn": 3,
+        "lost": 1,
+        "gf": 37,
+        "ga": 15,
+        "pts": 45,
+        "gd": 22,
+        "rank": 1
+      },
+      {
+        "team": "Celtic",
+        "played": 18,
+        "won": 14,
+        "drawn": 1,
+        "lost": 3,
+        "gf": 44,
+        "ga": 16,
+        "pts": 43,
+        "gd": 28,
+        "rank": 2
+      },
+      {
+        "team": "Hearts",
+        "played": 18,
+        "won": 11,
+        "drawn": 2,
+        "lost": 5,
+        "gf": 50,
+        "ga": 28,
+        "pts": 35,
+        "gd": 22,
+        "rank": 3
+      },
+      {
+        "team": "Falkirk",
+        "played": 19,
+        "won": 7,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 26,
+        "ga": 21,
+        "pts": 27,
+        "gd": 5,
+        "rank": 4
+      },
+      {
+        "team": "Dundee United",
+        "played": 18,
+        "won": 7,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 26,
+        "ga": 30,
+        "pts": 26,
+        "gd": -4,
+        "rank": 5
+      },
+      {
+        "team": "St Johnstone",
+        "played": 18,
+        "won": 5,
+        "drawn": 6,
+        "lost": 7,
+        "gf": 29,
+        "ga": 35,
+        "pts": 21,
+        "gd": -6,
+        "rank": 6
+      },
+      {
+        "team": "St Mirren",
+        "played": 19,
+        "won": 6,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 22,
+        "ga": 38,
+        "pts": 21,
+        "gd": -16,
+        "rank": 7
+      },
+      {
+        "team": "Motherwell",
+        "played": 19,
+        "won": 5,
+        "drawn": 5,
+        "lost": 9,
+        "gf": 22,
+        "ga": 28,
+        "pts": 20,
+        "gd": -6,
+        "rank": 8
+      },
+      {
+        "team": "Dundee",
+        "played": 19,
+        "won": 6,
+        "drawn": 2,
+        "lost": 11,
+        "gf": 22,
+        "ga": 35,
+        "pts": 20,
+        "gd": -13,
+        "rank": 9
+      },
+      {
+        "team": "Hibernian",
+        "played": 18,
+        "won": 5,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 22,
+        "ga": 30,
+        "pts": 18,
+        "gd": -8,
+        "rank": 10
+      },
+      {
+        "team": "Aberdeen",
+        "played": 19,
+        "won": 5,
+        "drawn": 3,
+        "lost": 11,
+        "gf": 22,
+        "ga": 32,
+        "pts": 18,
+        "gd": -10,
+        "rank": 11
+      },
+      {
+        "team": "Kilmarnock",
+        "played": 19,
+        "won": 5,
+        "drawn": 3,
+        "lost": 11,
+        "gf": 24,
+        "ga": 38,
+        "pts": 18,
+        "gd": -14,
+        "rank": 12
       }
     ],
     "Belgian Pro League": [
@@ -678,152 +824,6 @@
         "pts": 11,
         "gd": -14,
         "rank": 20
-      }
-    ],
-    "Scottish Premiership": [
-      {
-        "team": "Rangers",
-        "played": 18,
-        "won": 14,
-        "drawn": 3,
-        "lost": 1,
-        "gf": 37,
-        "ga": 15,
-        "pts": 45,
-        "gd": 22,
-        "rank": 1
-      },
-      {
-        "team": "Celtic",
-        "played": 18,
-        "won": 14,
-        "drawn": 1,
-        "lost": 3,
-        "gf": 44,
-        "ga": 16,
-        "pts": 43,
-        "gd": 28,
-        "rank": 2
-      },
-      {
-        "team": "Hearts",
-        "played": 18,
-        "won": 11,
-        "drawn": 2,
-        "lost": 5,
-        "gf": 50,
-        "ga": 28,
-        "pts": 35,
-        "gd": 22,
-        "rank": 3
-      },
-      {
-        "team": "Falkirk",
-        "played": 19,
-        "won": 7,
-        "drawn": 6,
-        "lost": 6,
-        "gf": 26,
-        "ga": 21,
-        "pts": 27,
-        "gd": 5,
-        "rank": 4
-      },
-      {
-        "team": "Dundee United",
-        "played": 18,
-        "won": 7,
-        "drawn": 5,
-        "lost": 6,
-        "gf": 26,
-        "ga": 30,
-        "pts": 26,
-        "gd": -4,
-        "rank": 5
-      },
-      {
-        "team": "St Johnstone",
-        "played": 18,
-        "won": 5,
-        "drawn": 6,
-        "lost": 7,
-        "gf": 29,
-        "ga": 35,
-        "pts": 21,
-        "gd": -6,
-        "rank": 6
-      },
-      {
-        "team": "St Mirren",
-        "played": 19,
-        "won": 6,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 22,
-        "ga": 38,
-        "pts": 21,
-        "gd": -16,
-        "rank": 7
-      },
-      {
-        "team": "Motherwell",
-        "played": 19,
-        "won": 5,
-        "drawn": 5,
-        "lost": 9,
-        "gf": 22,
-        "ga": 28,
-        "pts": 20,
-        "gd": -6,
-        "rank": 8
-      },
-      {
-        "team": "Dundee",
-        "played": 19,
-        "won": 6,
-        "drawn": 2,
-        "lost": 11,
-        "gf": 22,
-        "ga": 35,
-        "pts": 20,
-        "gd": -13,
-        "rank": 9
-      },
-      {
-        "team": "Hibernian",
-        "played": 18,
-        "won": 5,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 22,
-        "ga": 30,
-        "pts": 18,
-        "gd": -8,
-        "rank": 10
-      },
-      {
-        "team": "Aberdeen",
-        "played": 19,
-        "won": 5,
-        "drawn": 3,
-        "lost": 11,
-        "gf": 22,
-        "ga": 32,
-        "pts": 18,
-        "gd": -10,
-        "rank": 11
-      },
-      {
-        "team": "Kilmarnock",
-        "played": 19,
-        "won": 5,
-        "drawn": 3,
-        "lost": 11,
-        "gf": 24,
-        "ga": 38,
-        "pts": 18,
-        "gd": -14,
-        "rank": 12
       }
     ]
   },
