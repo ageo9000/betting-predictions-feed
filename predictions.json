@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T06:26:47.444305+00:00",
+  "updated_at": "2026-12-26T08:20:49.074014+00:00",
   "odds_updated_at": "2026-12-25T06:42:46.082700+00:00",
   "standings": {
     "Primeira Liga": [
@@ -218,6 +218,248 @@
         "pts": 6,
         "gd": -17,
         "rank": 18
+      }
+    ],
+    "Premier League": [
+      {
+        "team": "Arsenal",
+        "played": 16,
+        "won": 11,
+        "drawn": 4,
+        "lost": 1,
+        "gf": 28,
+        "ga": 14,
+        "pts": 37,
+        "gd": 14,
+        "rank": 1
+      },
+      {
+        "team": "Man City",
+        "played": 16,
+        "won": 9,
+        "drawn": 4,
+        "lost": 3,
+        "gf": 32,
+        "ga": 21,
+        "pts": 31,
+        "gd": 11,
+        "rank": 2
+      },
+      {
+        "team": "Brighton",
+        "played": 16,
+        "won": 9,
+        "drawn": 3,
+        "lost": 4,
+        "gf": 32,
+        "ga": 11,
+        "pts": 30,
+        "gd": 21,
+        "rank": 3
+      },
+      {
+        "team": "Liverpool",
+        "played": 16,
+        "won": 8,
+        "drawn": 5,
+        "lost": 3,
+        "gf": 23,
+        "ga": 16,
+        "pts": 29,
+        "gd": 7,
+        "rank": 4
+      },
+      {
+        "team": "Leeds",
+        "played": 16,
+        "won": 7,
+        "drawn": 6,
+        "lost": 3,
+        "gf": 22,
+        "ga": 12,
+        "pts": 27,
+        "gd": 10,
+        "rank": 5
+      },
+      {
+        "team": "Brentford",
+        "played": 16,
+        "won": 6,
+        "drawn": 7,
+        "lost": 3,
+        "gf": 29,
+        "ga": 17,
+        "pts": 25,
+        "gd": 12,
+        "rank": 6
+      },
+      {
+        "team": "Aston Villa",
+        "played": 16,
+        "won": 6,
+        "drawn": 7,
+        "lost": 3,
+        "gf": 29,
+        "ga": 23,
+        "pts": 25,
+        "gd": 6,
+        "rank": 7
+      },
+      {
+        "team": "Newcastle",
+        "played": 16,
+        "won": 7,
+        "drawn": 4,
+        "lost": 5,
+        "gf": 25,
+        "ga": 21,
+        "pts": 25,
+        "gd": 4,
+        "rank": 8
+      },
+      {
+        "team": "Hull",
+        "played": 16,
+        "won": 6,
+        "drawn": 6,
+        "lost": 4,
+        "gf": 22,
+        "ga": 16,
+        "pts": 24,
+        "gd": 6,
+        "rank": 9
+      },
+      {
+        "team": "Chelsea",
+        "played": 16,
+        "won": 7,
+        "drawn": 2,
+        "lost": 7,
+        "gf": 30,
+        "ga": 29,
+        "pts": 23,
+        "gd": 1,
+        "rank": 10
+      },
+      {
+        "team": "Bournemouth",
+        "played": 16,
+        "won": 6,
+        "drawn": 5,
+        "lost": 5,
+        "gf": 22,
+        "ga": 22,
+        "pts": 23,
+        "gd": 0,
+        "rank": 11
+      },
+      {
+        "team": "Tottenham",
+        "played": 16,
+        "won": 5,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 17,
+        "ga": 17,
+        "pts": 20,
+        "gd": 0,
+        "rank": 12
+      },
+      {
+        "team": "Nott'm Forest",
+        "played": 16,
+        "won": 4,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 17,
+        "ga": 21,
+        "pts": 18,
+        "gd": -4,
+        "rank": 13
+      },
+      {
+        "team": "Everton",
+        "played": 16,
+        "won": 4,
+        "drawn": 6,
+        "lost": 6,
+        "gf": 18,
+        "ga": 23,
+        "pts": 18,
+        "gd": -5,
+        "rank": 14
+      },
+      {
+        "team": "Coventry",
+        "played": 16,
+        "won": 5,
+        "drawn": 1,
+        "lost": 10,
+        "gf": 17,
+        "ga": 34,
+        "pts": 16,
+        "gd": -17,
+        "rank": 15
+      },
+      {
+        "team": "Sunderland",
+        "played": 16,
+        "won": 3,
+        "drawn": 5,
+        "lost": 8,
+        "gf": 14,
+        "ga": 25,
+        "pts": 14,
+        "gd": -11,
+        "rank": 16
+      },
+      {
+        "team": "Fulham",
+        "played": 16,
+        "won": 2,
+        "drawn": 7,
+        "lost": 7,
+        "gf": 15,
+        "ga": 23,
+        "pts": 13,
+        "gd": -8,
+        "rank": 17
+      },
+      {
+        "team": "Crystal Palace",
+        "played": 16,
+        "won": 3,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 22,
+        "ga": 38,
+        "pts": 12,
+        "gd": -16,
+        "rank": 18
+      },
+      {
+        "team": "Ipswich",
+        "played": 16,
+        "won": 3,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 18,
+        "ga": 35,
+        "pts": 12,
+        "gd": -17,
+        "rank": 19
+      },
+      {
+        "team": "Man United",
+        "played": 16,
+        "won": 2,
+        "drawn": 5,
+        "lost": 9,
+        "gf": 21,
+        "ga": 35,
+        "pts": 11,
+        "gd": -14,
+        "rank": 20
       }
     ],
     "Scottish Premiership": [
@@ -583,248 +825,6 @@
         "gd": -24,
         "rank": 18
       }
-    ],
-    "Premier League": [
-      {
-        "team": "Arsenal",
-        "played": 16,
-        "won": 11,
-        "drawn": 4,
-        "lost": 1,
-        "gf": 28,
-        "ga": 14,
-        "pts": 37,
-        "gd": 14,
-        "rank": 1
-      },
-      {
-        "team": "Man City",
-        "played": 16,
-        "won": 9,
-        "drawn": 4,
-        "lost": 3,
-        "gf": 32,
-        "ga": 21,
-        "pts": 31,
-        "gd": 11,
-        "rank": 2
-      },
-      {
-        "team": "Brighton",
-        "played": 16,
-        "won": 9,
-        "drawn": 3,
-        "lost": 4,
-        "gf": 32,
-        "ga": 11,
-        "pts": 30,
-        "gd": 21,
-        "rank": 3
-      },
-      {
-        "team": "Liverpool",
-        "played": 16,
-        "won": 8,
-        "drawn": 5,
-        "lost": 3,
-        "gf": 23,
-        "ga": 16,
-        "pts": 29,
-        "gd": 7,
-        "rank": 4
-      },
-      {
-        "team": "Leeds",
-        "played": 16,
-        "won": 7,
-        "drawn": 6,
-        "lost": 3,
-        "gf": 22,
-        "ga": 12,
-        "pts": 27,
-        "gd": 10,
-        "rank": 5
-      },
-      {
-        "team": "Brentford",
-        "played": 16,
-        "won": 6,
-        "drawn": 7,
-        "lost": 3,
-        "gf": 29,
-        "ga": 17,
-        "pts": 25,
-        "gd": 12,
-        "rank": 6
-      },
-      {
-        "team": "Aston Villa",
-        "played": 16,
-        "won": 6,
-        "drawn": 7,
-        "lost": 3,
-        "gf": 29,
-        "ga": 23,
-        "pts": 25,
-        "gd": 6,
-        "rank": 7
-      },
-      {
-        "team": "Newcastle",
-        "played": 16,
-        "won": 7,
-        "drawn": 4,
-        "lost": 5,
-        "gf": 25,
-        "ga": 21,
-        "pts": 25,
-        "gd": 4,
-        "rank": 8
-      },
-      {
-        "team": "Hull",
-        "played": 16,
-        "won": 6,
-        "drawn": 6,
-        "lost": 4,
-        "gf": 22,
-        "ga": 16,
-        "pts": 24,
-        "gd": 6,
-        "rank": 9
-      },
-      {
-        "team": "Chelsea",
-        "played": 16,
-        "won": 7,
-        "drawn": 2,
-        "lost": 7,
-        "gf": 30,
-        "ga": 29,
-        "pts": 23,
-        "gd": 1,
-        "rank": 10
-      },
-      {
-        "team": "Bournemouth",
-        "played": 16,
-        "won": 6,
-        "drawn": 5,
-        "lost": 5,
-        "gf": 22,
-        "ga": 22,
-        "pts": 23,
-        "gd": 0,
-        "rank": 11
-      },
-      {
-        "team": "Tottenham",
-        "played": 16,
-        "won": 5,
-        "drawn": 5,
-        "lost": 6,
-        "gf": 17,
-        "ga": 17,
-        "pts": 20,
-        "gd": 0,
-        "rank": 12
-      },
-      {
-        "team": "Nott'm Forest",
-        "played": 16,
-        "won": 4,
-        "drawn": 6,
-        "lost": 6,
-        "gf": 17,
-        "ga": 21,
-        "pts": 18,
-        "gd": -4,
-        "rank": 13
-      },
-      {
-        "team": "Everton",
-        "played": 16,
-        "won": 4,
-        "drawn": 6,
-        "lost": 6,
-        "gf": 18,
-        "ga": 23,
-        "pts": 18,
-        "gd": -5,
-        "rank": 14
-      },
-      {
-        "team": "Coventry",
-        "played": 16,
-        "won": 5,
-        "drawn": 1,
-        "lost": 10,
-        "gf": 17,
-        "ga": 34,
-        "pts": 16,
-        "gd": -17,
-        "rank": 15
-      },
-      {
-        "team": "Sunderland",
-        "played": 16,
-        "won": 3,
-        "drawn": 5,
-        "lost": 8,
-        "gf": 14,
-        "ga": 25,
-        "pts": 14,
-        "gd": -11,
-        "rank": 16
-      },
-      {
-        "team": "Fulham",
-        "played": 16,
-        "won": 2,
-        "drawn": 7,
-        "lost": 7,
-        "gf": 15,
-        "ga": 23,
-        "pts": 13,
-        "gd": -8,
-        "rank": 17
-      },
-      {
-        "team": "Crystal Palace",
-        "played": 16,
-        "won": 3,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 22,
-        "ga": 38,
-        "pts": 12,
-        "gd": -16,
-        "rank": 18
-      },
-      {
-        "team": "Ipswich",
-        "played": 16,
-        "won": 3,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 18,
-        "ga": 35,
-        "pts": 12,
-        "gd": -17,
-        "rank": 19
-      },
-      {
-        "team": "Man United",
-        "played": 16,
-        "won": 2,
-        "drawn": 5,
-        "lost": 9,
-        "gf": 21,
-        "ga": 35,
-        "pts": 11,
-        "gd": -14,
-        "rank": 20
-      }
     ]
   },
   "predictions": [
@@ -988,7 +988,7 @@
         "desc": "Βροχή",
         "temp_c": 12,
         "rain_pct": 100,
-        "wind_kmh": 28
+        "wind_kmh": 27
       },
       "news": [
         {
@@ -1538,11 +1538,6 @@
           "title": "Barry to remain with England as Ipswich move off",
           "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
-        },
-        {
-          "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
-          "url": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
-          "source": "Sky Sports"
         }
       ],
       "all_odds": {
@@ -1942,7 +1937,7 @@
         "desc": "Βροχή",
         "temp_c": 14,
         "rain_pct": 100,
-        "wind_kmh": 32
+        "wind_kmh": 31
       },
       "news": [],
       "all_odds": {
@@ -2314,7 +2309,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 30
+        "wind_kmh": 26
       },
       "news": [],
       "all_odds": {
@@ -2500,7 +2495,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 30
+        "wind_kmh": 26
       },
       "news": [],
       "all_odds": {
@@ -2686,7 +2681,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 30
+        "wind_kmh": 26
       },
       "news": [],
       "all_odds": {
@@ -2872,7 +2867,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 30
+        "wind_kmh": 26
       },
       "news": [],
       "all_odds": {
@@ -3265,6 +3260,11 @@
       },
       "news": [
         {
+          "title": "The reasons behind Liverpool's curious running stats",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
           "title": "Liverpool favour Fajardo as new technical director",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
@@ -3453,7 +3453,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 100,
-        "wind_kmh": 30
+        "wind_kmh": 26
       },
       "news": [
         {
@@ -4120,9 +4120,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 10,
+        "temp_c": 11,
         "rain_pct": 100,
-        "wind_kmh": 29
+        "wind_kmh": 31
       },
       "news": [],
       "all_odds": {
@@ -4304,11 +4304,11 @@
       "xg": null,
       "injuries": null,
       "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
         "temp_c": 9,
         "rain_pct": 45,
-        "wind_kmh": 22
+        "wind_kmh": 23
       },
       "news": [],
       "all_odds": {
@@ -4428,7 +4428,7 @@
         "desc": "Νεφελώδης",
         "temp_c": 11,
         "rain_pct": 8,
-        "wind_kmh": 20
+        "wind_kmh": 19
       },
       "news": [
         {
@@ -4537,11 +4537,11 @@
       "xg": null,
       "injuries": null,
       "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
         "temp_c": 9,
         "rain_pct": 45,
-        "wind_kmh": 22
+        "wind_kmh": 23
       },
       "news": [],
       "all_odds": {
@@ -4890,7 +4890,7 @@
         "desc": "Βροχή",
         "temp_c": 11,
         "rain_pct": 100,
-        "wind_kmh": 25
+        "wind_kmh": 24
       },
       "news": [
         {
@@ -5083,11 +5083,11 @@
       "xg": null,
       "injuries": null,
       "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
         "temp_c": 9,
         "rain_pct": 45,
-        "wind_kmh": 22
+        "wind_kmh": 23
       },
       "news": [],
       "all_odds": {
@@ -5263,11 +5263,11 @@
       "xg": null,
       "injuries": null,
       "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
         "temp_c": 9,
         "rain_pct": 45,
-        "wind_kmh": 22
+        "wind_kmh": 23
       },
       "news": [],
       "all_odds": {
@@ -5467,7 +5467,7 @@
         "desc": "Νεφελώδης",
         "temp_c": 11,
         "rain_pct": 8,
-        "wind_kmh": 20
+        "wind_kmh": 19
       },
       "news": [
         {
@@ -6433,11 +6433,11 @@
         ]
       },
       "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 11,
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 10,
         "rain_pct": 53,
-        "wind_kmh": 24
+        "wind_kmh": 20
       },
       "news": [
         {
@@ -6640,11 +6640,11 @@
         ]
       },
       "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 11,
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 10,
         "rain_pct": 53,
-        "wind_kmh": 24
+        "wind_kmh": 20
       },
       "news": [],
       "all_odds": {
@@ -6838,7 +6838,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 76,
-        "wind_kmh": 28
+        "wind_kmh": 27
       },
       "news": [],
       "all_odds": {
@@ -6935,13 +6935,7 @@
         "rain_pct": 0,
         "wind_kmh": 8
       },
-      "news": [
-        {
-          "title": "Who was 2026's biggest sporting superstar?",
-          "url": "https://www.skysports.com/football/story-telling/12040/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
-          "source": "Sky Sports"
-        }
-      ],
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 1.72,
@@ -7137,7 +7131,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 69,
-        "wind_kmh": 23
+        "wind_kmh": 28
       },
       "news": [
         {
@@ -7345,7 +7339,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 69,
-        "wind_kmh": 23
+        "wind_kmh": 28
       },
       "news": [],
       "all_odds": {
@@ -7465,7 +7459,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 69,
-        "wind_kmh": 23
+        "wind_kmh": 28
       },
       "news": [],
       "all_odds": {
@@ -7667,7 +7661,7 @@
         "desc": "Βροχή",
         "temp_c": 8,
         "rain_pct": 92,
-        "wind_kmh": 19
+        "wind_kmh": 15
       },
       "news": [
         {
@@ -7863,11 +7857,11 @@
         ]
       },
       "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 6,
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 7,
         "rain_pct": 24,
-        "wind_kmh": 30
+        "wind_kmh": 15
       },
       "news": [],
       "all_odds": {
@@ -8051,9 +8045,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 4,
+        "temp_c": 6,
         "rain_pct": 88,
-        "wind_kmh": 20
+        "wind_kmh": 17
       },
       "news": [],
       "all_odds": {
@@ -8237,9 +8231,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 4,
+        "temp_c": 6,
         "rain_pct": 88,
-        "wind_kmh": 20
+        "wind_kmh": 17
       },
       "news": [],
       "all_odds": {
@@ -8423,9 +8417,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 4,
+        "temp_c": 6,
         "rain_pct": 88,
-        "wind_kmh": 20
+        "wind_kmh": 17
       },
       "news": [
         {
@@ -8615,9 +8609,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 4,
+        "temp_c": 6,
         "rain_pct": 88,
-        "wind_kmh": 20
+        "wind_kmh": 17
       },
       "news": [],
       "all_odds": {
@@ -8801,9 +8795,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 4,
+        "temp_c": 6,
         "rain_pct": 88,
-        "wind_kmh": 20
+        "wind_kmh": 17
       },
       "news": [],
       "all_odds": {
@@ -8987,9 +8981,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 4,
+        "temp_c": 6,
         "rain_pct": 88,
-        "wind_kmh": 20
+        "wind_kmh": 17
       },
       "news": [],
       "all_odds": {
@@ -9187,20 +9181,20 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 8,
+        "temp_c": 9,
         "rain_pct": 61,
-        "wind_kmh": 23
+        "wind_kmh": 20
       },
       "news": [
+        {
+          "title": "The reasons behind Liverpool's curious running stats",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
         {
           "title": "Liverpool favour Fajardo as new technical director",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
-        },
-        {
-          "title": "Aston Villa latest: Buendia pens new Villa deal",
-          "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-          "source": "Sky Sports"
         }
       ],
       "all_odds": {
@@ -9353,7 +9347,7 @@
         "desc": "Βροχή",
         "temp_c": 10,
         "rain_pct": 69,
-        "wind_kmh": 23
+        "wind_kmh": 28
       },
       "news": [
         {
