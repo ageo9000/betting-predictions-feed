@@ -53,13 +53,16 @@ FOOTBALL_DATA_LEAGUES = {
     "Brasileirão": ("new", "BRA"),
 }
 
-# --- SoccerStats (Αποτελέσματα τρέχουσας σεζόν για 6η-7η Κατηγορία Αγγλίας) ---
-SOCCERSTATS_NON_LEAGUE = {
-    "National League North": ["england6"],
-    "National League South": ["england7"],
-    "Isthmian Premier": ["england8"],
-    "Northern Premier": ["england9"],
-    "Southern League Premier": ["england10", "england11"],
+# --- FootballWebPages (Αποτελέσματα τρέχουσας σεζόν για 6η-7η Κατηγορία Αγγλίας) ---
+FWP_NON_LEAGUE = {
+    "National League North": ["national-league-north"],
+    "National League South": ["national-league-south"],
+    "Isthmian Premier": ["isthmian-football-league-premier-division"],
+    "Northern Premier": ["northern-premier-league-premier-division"],
+    "Southern League Premier": [
+        "southern-football-league-premier-central",
+        "southern-football-league-premier-south",
+    ],
 }
 
 SPORTSGAMBLER_INJURY_URLS = {
@@ -683,76 +686,82 @@ def fetch_weather_cache(games):
     return weather_cache
 
 
-# --- 4. ΙΣΤΟΡΙΚΟ 20ΕΤΙΑΣ (FOOTBALL-DATA.CO.UK + SOCCERSTATS NON-LEAGUE) ---
-def fetch_soccerstats_league_matches(league_codes):
-    """Τραβάει αποτελέσματα τρέχουσας σεζόν από soccerstats.com για Non-League Αγγλίας."""
+# --- 4. ΙΣΤΟΡΙΚΟ 20ΕΤΙΑΣ (FOOTBALL-DATA.CO.UK + FOOTBALLWEBPAGES NON-LEAGUE) ---
+def get_season_month_slugs():
+    """Επιστρέφει τους μήνες της τρέχουσας σεζόν από Αύγουστο μέχρι τον τρέχοντα μήνα."""
+    all_months = [
+        (8, "august"), (9, "september"), (10, "october"), (11, "november"),
+        (12, "december"), (1, "january"), (2, "february"), (3, "march"),
+        (4, "april"), (5, "may"),
+    ]
+    cur_m = datetime.now(timezone.utc).month
+    slugs = []
+    for m_num, m_name in all_months:
+        slugs.append(m_name)
+        if m_num == cur_m:
+            break
+    return slugs
+
+
+def fetch_fwp_league_matches(league_slugs):
+    """Τραβάει αποτελέσματα τρέχουσας σεζόν από footballwebpages.co.uk για Non-League Αγγλίας."""
     matches = []
-    now = datetime.now(timezone.utc)
-    season_start_year = now.year if now.month >= 7 else now.year - 1
+    seen = set()
+    months = get_season_month_slugs()
 
-    for code in league_codes:
-        url = f"https://www.soccerstats.com/results.asp?league={code}&pmtype=bydate"
-        try:
-            resp = cffi_requests.get(url, impersonate="chrome124", timeout=20)
-            print(f"[DEBUG] SoccerStats {code} -> Status: {resp.status_code}")
-            if resp.status_code != 200:
-                continue
-            soup = BeautifulSoup(resp.text, "lxml")
-            for tr in soup.select("tr"):
-                tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
-                if len(tds) < 4:
+    for slug in league_slugs:
+        slug_count = 0
+        for mon in months:
+            url = f"https://www.footballwebpages.co.uk/{slug}/fixtures-results/{mon}"
+            try:
+                resp = cffi_requests.get(url, impersonate="chrome124", timeout=20)
+                if resp.status_code != 200:
+                    print(f"[DEBUG] FWP {slug}/{mon} -> Status: {resp.status_code}")
                     continue
-                score_idx = next(
-                    (i for i, cell in enumerate(tds) if re.fullmatch(r"\d+\s*-\s*\d+", cell)),
-                    None,
-                )
-                if score_idx is None or score_idx < 1 or score_idx + 1 >= len(tds):
-                    continue
+                soup = BeautifulSoup(resp.text, "lxml")
+                for tr in soup.select("tr"):
+                    tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
+                    if len(tds) < 5 or tds[1].upper() != "FT":
+                        continue
 
-                home = tds[score_idx - 1].strip()
-                away = tds[score_idx + 1].strip()
-                if not home or not away or len(home) < 2 or len(away) < 2:
-                    continue
+                    dt = parse_csv_date(tds[0])
+                    if not dt:
+                        continue
 
-                hg_str, ag_str = re.split(r"\s*-\s*", tds[score_idx])
-                hg, ag = int(hg_str), int(ag_str)
+                    home = away = ""
+                    hg = ag = None
+                    if len(tds) >= 6 and tds[3].isdigit() and tds[4].isdigit():
+                        home, hg, ag, away = tds[2], int(tds[3]), int(tds[4]), tds[5]
+                    elif re.fullmatch(r"\d+\s*-\s*\d+", tds[3]):
+                        hg_s, ag_s = re.split(r"\s*-\s*", tds[3])
+                        home, hg, ag, away = tds[2], int(hg_s), int(ag_s), tds[4]
+                    else:
+                        continue
 
-                hthg = htag = None
-                row_text = " ".join(tds)
-                ht_m = re.search(r"\((\d+)\s*-\s*(\d+)\)", row_text)
-                if ht_m:
-                    hthg, htag = int(ht_m.group(1)), int(ht_m.group(2))
+                    key = (dt.strftime("%Y-%m-%d"), home, away)
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    slug_count += 1
 
-                dt = now
-                date_m = re.search(r"(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)", row_text, re.I)
-                if date_m:
-                    day_num = int(date_m.group(1))
-                    mon_str = date_m.group(2).title()
-                    try:
-                        tmp_dt = datetime.strptime(f"{day_num} {mon_str} {season_start_year}", "%d %b %Y")
-                        if tmp_dt.month < 7:
-                            tmp_dt = tmp_dt.replace(year=season_start_year + 1)
-                        dt = tmp_dt
-                    except ValueError:
-                        pass
-
-                matches.append({
-                    "dt": dt,
-                    "date": dt.strftime("%Y-%m-%d"),
-                    "home": home,
-                    "away": away,
-                    "hg": hg,
-                    "ag": ag,
-                    "hthg": hthg,
-                    "htag": htag,
-                    "hc": None,
-                    "ac": None,
-                    "hy": None,
-                    "ay": None,
-                    "is_current": True,
-                })
-        except Exception as e:
-            print(f"[WARN] SoccerStats error for {code}: {e}")
+                    matches.append({
+                        "dt": dt,
+                        "date": dt.strftime("%Y-%m-%d"),
+                        "home": home,
+                        "away": away,
+                        "hg": hg,
+                        "ag": ag,
+                        "hthg": None,
+                        "htag": None,
+                        "hc": None,
+                        "ac": None,
+                        "hy": None,
+                        "ay": None,
+                        "is_current": True,
+                    })
+            except Exception as e:
+                print(f"[WARN] FWP error for {slug}/{mon}: {e}")
+        print(f"[DEBUG] FWP {slug} -> {slug_count} matches")
 
     matches.sort(key=lambda m: m["dt"], reverse=True)
     return matches
@@ -768,12 +777,12 @@ def load_league_history(leagues_needed):
     for league in leagues_needed:
         cfg = FOOTBALL_DATA_LEAGUES.get(league)
         if not cfg:
-            ss_codes = SOCCERSTATS_NON_LEAGUE.get(league)
-            if ss_codes:
-                ss_matches = fetch_soccerstats_league_matches(ss_codes)
-                if ss_matches:
-                    history_by_league[league] = ss_matches
-                    print(f"[INFO] SoccerStats history loaded for {league}: {len(ss_matches)} matches")
+            fwp_slugs = FWP_NON_LEAGUE.get(league)
+            if fwp_slugs:
+                fwp_matches = fetch_fwp_league_matches(fwp_slugs)
+                if fwp_matches:
+                    history_by_league[league] = fwp_matches
+                    print(f"[INFO] FWP history loaded for {league}: {len(fwp_matches)} matches")
             continue
 
         kind, code = cfg
