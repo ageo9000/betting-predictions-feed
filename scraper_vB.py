@@ -53,18 +53,6 @@ FOOTBALL_DATA_LEAGUES = {
     "Brasileirão": ("new", "BRA"),
 }
 
-# --- FootballWebPages (Αποτελέσματα τρέχουσας σεζόν για 6η-7η Κατηγορία Αγγλίας) ---
-FWP_NON_LEAGUE = {
-    "National League North": ["national-league-north"],
-    "National League South": ["national-league-south"],
-    "Isthmian Premier": ["isthmian-football-league-premier-division"],
-    "Northern Premier": ["northern-premier-league-premier-division"],
-    "Southern League Premier": [
-        "southern-football-league-premier-central",
-        "southern-football-league-premier-south",
-    ],
-}
-
 SPORTSGAMBLER_INJURY_URLS = {
     "Championship": "https://www.sportsgambler.com/injuries/football/england-championship/",
     "2. Bundesliga": "https://www.sportsgambler.com/injuries/football/germany-2-bundesliga/",
@@ -686,87 +674,7 @@ def fetch_weather_cache(games):
     return weather_cache
 
 
-# --- 4. ΙΣΤΟΡΙΚΟ 20ΕΤΙΑΣ (FOOTBALL-DATA.CO.UK + FOOTBALLWEBPAGES NON-LEAGUE) ---
-def get_season_month_slugs():
-    """Επιστρέφει τους μήνες της τρέχουσας σεζόν από Αύγουστο μέχρι τον τρέχοντα μήνα."""
-    all_months = [
-        (8, "august"), (9, "september"), (10, "october"), (11, "november"),
-        (12, "december"), (1, "january"), (2, "february"), (3, "march"),
-        (4, "april"), (5, "may"),
-    ]
-    cur_m = datetime.now(timezone.utc).month
-    slugs = []
-    for m_num, m_name in all_months:
-        slugs.append(m_name)
-        if m_num == cur_m:
-            break
-    return slugs
-
-
-def fetch_fwp_league_matches(league_slugs):
-    """Τραβάει αποτελέσματα τρέχουσας σεζόν από footballwebpages.co.uk για Non-League Αγγλίας."""
-    matches = []
-    seen = set()
-    months = get_season_month_slugs()
-
-    for slug in league_slugs:
-        slug_count = 0
-        for mon in months:
-            url = f"https://www.footballwebpages.co.uk/{slug}/fixtures-results/{mon}"
-            try:
-                resp = cffi_requests.get(url, impersonate="chrome124", timeout=20)
-                if resp.status_code != 200:
-                    print(f"[DEBUG] FWP {slug}/{mon} -> Status: {resp.status_code}")
-                    continue
-                soup = BeautifulSoup(resp.text, "lxml")
-                for tr in soup.select("tr"):
-                    tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
-                    if len(tds) < 5 or tds[1].upper() != "FT":
-                        continue
-
-                    dt = parse_csv_date(tds[0])
-                    if not dt:
-                        continue
-
-                    home = away = ""
-                    hg = ag = None
-                    if len(tds) >= 6 and tds[3].isdigit() and tds[4].isdigit():
-                        home, hg, ag, away = tds[2], int(tds[3]), int(tds[4]), tds[5]
-                    elif re.fullmatch(r"\d+\s*-\s*\d+", tds[3]):
-                        hg_s, ag_s = re.split(r"\s*-\s*", tds[3])
-                        home, hg, ag, away = tds[2], int(hg_s), int(ag_s), tds[4]
-                    else:
-                        continue
-
-                    key = (dt.strftime("%Y-%m-%d"), home, away)
-                    if key in seen:
-                        continue
-                    seen.add(key)
-                    slug_count += 1
-
-                    matches.append({
-                        "dt": dt,
-                        "date": dt.strftime("%Y-%m-%d"),
-                        "home": home,
-                        "away": away,
-                        "hg": hg,
-                        "ag": ag,
-                        "hthg": None,
-                        "htag": None,
-                        "hc": None,
-                        "ac": None,
-                        "hy": None,
-                        "ay": None,
-                        "is_current": True,
-                    })
-            except Exception as e:
-                print(f"[WARN] FWP error for {slug}/{mon}: {e}")
-        print(f"[DEBUG] FWP {slug} -> {slug_count} matches")
-
-    matches.sort(key=lambda m: m["dt"], reverse=True)
-    return matches
-
-
+# --- 4. ΙΣΤΟΡΙΚΟ 20ΕΤΙΑΣ (FOOTBALL-DATA.CO.UK ΜΕ CSV CACHE) ---
 def load_league_history(leagues_needed):
     history_by_league = {}
     seasons = get_recent_seasons(20)
@@ -777,12 +685,6 @@ def load_league_history(leagues_needed):
     for league in leagues_needed:
         cfg = FOOTBALL_DATA_LEAGUES.get(league)
         if not cfg:
-            fwp_slugs = FWP_NON_LEAGUE.get(league)
-            if fwp_slugs:
-                fwp_matches = fetch_fwp_league_matches(fwp_slugs)
-                if fwp_matches:
-                    history_by_league[league] = fwp_matches
-                    print(f"[INFO] FWP history loaded for {league}: {len(fwp_matches)} matches")
             continue
 
         kind, code = cfg
