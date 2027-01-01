@@ -1,246 +1,706 @@
 {
-  "updated_at": "2026-12-31T06:43:47.572556+00:00",
+  "updated_at": "2027-01-01T06:46:23.190341+00:00",
   "odds_updated_at": "2026-12-31T06:43:47.572556+00:00",
   "standings": {
+    "Ligue 1": [
+      {
+        "team": "Paris SG",
+        "played": 14,
+        "won": 11,
+        "drawn": 2,
+        "lost": 1,
+        "gf": 31,
+        "ga": 12,
+        "pts": 35,
+        "gd": 19,
+        "rank": 1
+      },
+      {
+        "team": "Marseille",
+        "played": 14,
+        "won": 9,
+        "drawn": 0,
+        "lost": 5,
+        "gf": 29,
+        "ga": 18,
+        "pts": 27,
+        "gd": 11,
+        "rank": 2
+      },
+      {
+        "team": "Paris FC",
+        "played": 14,
+        "won": 7,
+        "drawn": 3,
+        "lost": 4,
+        "gf": 21,
+        "ga": 13,
+        "pts": 24,
+        "gd": 8,
+        "rank": 3
+      },
+      {
+        "team": "Lyon",
+        "played": 14,
+        "won": 7,
+        "drawn": 2,
+        "lost": 5,
+        "gf": 20,
+        "ga": 15,
+        "pts": 23,
+        "gd": 5,
+        "rank": 4
+      },
+      {
+        "team": "Monaco",
+        "played": 14,
+        "won": 6,
+        "drawn": 5,
+        "lost": 3,
+        "gf": 21,
+        "ga": 18,
+        "pts": 23,
+        "gd": 3,
+        "rank": 5
+      },
+      {
+        "team": "Rennes",
+        "played": 14,
+        "won": 7,
+        "drawn": 2,
+        "lost": 5,
+        "gf": 32,
+        "ga": 30,
+        "pts": 23,
+        "gd": 2,
+        "rank": 6
+      },
+      {
+        "team": "Lille",
+        "played": 14,
+        "won": 6,
+        "drawn": 4,
+        "lost": 4,
+        "gf": 16,
+        "ga": 13,
+        "pts": 22,
+        "gd": 3,
+        "rank": 7
+      },
+      {
+        "team": "Lorient",
+        "played": 14,
+        "won": 6,
+        "drawn": 4,
+        "lost": 4,
+        "gf": 14,
+        "ga": 11,
+        "pts": 22,
+        "gd": 3,
+        "rank": 8
+      },
+      {
+        "team": "Brest",
+        "played": 14,
+        "won": 6,
+        "drawn": 3,
+        "lost": 5,
+        "gf": 23,
+        "ga": 17,
+        "pts": 21,
+        "gd": 6,
+        "rank": 9
+      },
+      {
+        "team": "Lens",
+        "played": 14,
+        "won": 6,
+        "drawn": 2,
+        "lost": 6,
+        "gf": 25,
+        "ga": 20,
+        "pts": 20,
+        "gd": 5,
+        "rank": 10
+      },
+      {
+        "team": "Nice",
+        "played": 14,
+        "won": 6,
+        "drawn": 2,
+        "lost": 6,
+        "gf": 22,
+        "ga": 19,
+        "pts": 20,
+        "gd": 3,
+        "rank": 11
+      },
+      {
+        "team": "Toulouse",
+        "played": 14,
+        "won": 4,
+        "drawn": 6,
+        "lost": 4,
+        "gf": 20,
+        "ga": 20,
+        "pts": 18,
+        "gd": 0,
+        "rank": 12
+      },
+      {
+        "team": "Le Mans",
+        "played": 14,
+        "won": 3,
+        "drawn": 6,
+        "lost": 5,
+        "gf": 17,
+        "ga": 24,
+        "pts": 15,
+        "gd": -7,
+        "rank": 13
+      },
+      {
+        "team": "Troyes",
+        "played": 14,
+        "won": 4,
+        "drawn": 2,
+        "lost": 8,
+        "gf": 13,
+        "ga": 24,
+        "pts": 14,
+        "gd": -11,
+        "rank": 14
+      },
+      {
+        "team": "Strasbourg",
+        "played": 14,
+        "won": 4,
+        "drawn": 1,
+        "lost": 9,
+        "gf": 21,
+        "ga": 27,
+        "pts": 13,
+        "gd": -6,
+        "rank": 15
+      },
+      {
+        "team": "Auxerre",
+        "played": 14,
+        "won": 3,
+        "drawn": 4,
+        "lost": 7,
+        "gf": 16,
+        "ga": 29,
+        "pts": 13,
+        "gd": -13,
+        "rank": 16
+      },
+      {
+        "team": "Angers",
+        "played": 14,
+        "won": 3,
+        "drawn": 2,
+        "lost": 9,
+        "gf": 13,
+        "ga": 30,
+        "pts": 11,
+        "gd": -17,
+        "rank": 17
+      },
+      {
+        "team": "Le Havre",
+        "played": 14,
+        "won": 2,
+        "drawn": 2,
+        "lost": 10,
+        "gf": 14,
+        "ga": 28,
+        "pts": 8,
+        "gd": -14,
+        "rank": 18
+      }
+    ],
+    "Serie A": [
+      {
+        "team": "Lazio",
+        "played": 16,
+        "won": 13,
+        "drawn": 3,
+        "lost": 0,
+        "gf": 40,
+        "ga": 15,
+        "pts": 42,
+        "gd": 25,
+        "rank": 1
+      },
+      {
+        "team": "Inter",
+        "played": 16,
+        "won": 11,
+        "drawn": 4,
+        "lost": 1,
+        "gf": 48,
+        "ga": 25,
+        "pts": 37,
+        "gd": 23,
+        "rank": 2
+      },
+      {
+        "team": "Milan",
+        "played": 16,
+        "won": 10,
+        "drawn": 5,
+        "lost": 1,
+        "gf": 32,
+        "ga": 16,
+        "pts": 35,
+        "gd": 16,
+        "rank": 3
+      },
+      {
+        "team": "Roma",
+        "played": 16,
+        "won": 10,
+        "drawn": 3,
+        "lost": 3,
+        "gf": 41,
+        "ga": 17,
+        "pts": 33,
+        "gd": 24,
+        "rank": 4
+      },
+      {
+        "team": "Como",
+        "played": 16,
+        "won": 10,
+        "drawn": 3,
+        "lost": 3,
+        "gf": 26,
+        "ga": 14,
+        "pts": 33,
+        "gd": 12,
+        "rank": 5
+      },
+      {
+        "team": "Juventus",
+        "played": 16,
+        "won": 8,
+        "drawn": 3,
+        "lost": 5,
+        "gf": 27,
+        "ga": 17,
+        "pts": 27,
+        "gd": 10,
+        "rank": 6
+      },
+      {
+        "team": "Frosinone",
+        "played": 16,
+        "won": 8,
+        "drawn": 3,
+        "lost": 5,
+        "gf": 37,
+        "ga": 32,
+        "pts": 27,
+        "gd": 5,
+        "rank": 7
+      },
+      {
+        "team": "Bologna",
+        "played": 16,
+        "won": 7,
+        "drawn": 4,
+        "lost": 5,
+        "gf": 22,
+        "ga": 18,
+        "pts": 25,
+        "gd": 4,
+        "rank": 8
+      },
+      {
+        "team": "Atalanta",
+        "played": 16,
+        "won": 6,
+        "drawn": 5,
+        "lost": 5,
+        "gf": 30,
+        "ga": 29,
+        "pts": 23,
+        "gd": 1,
+        "rank": 9
+      },
+      {
+        "team": "Napoli",
+        "played": 16,
+        "won": 5,
+        "drawn": 6,
+        "lost": 5,
+        "gf": 22,
+        "ga": 18,
+        "pts": 21,
+        "gd": 4,
+        "rank": 10
+      },
+      {
+        "team": "Torino",
+        "played": 16,
+        "won": 5,
+        "drawn": 4,
+        "lost": 7,
+        "gf": 22,
+        "ga": 25,
+        "pts": 19,
+        "gd": -3,
+        "rank": 11
+      },
+      {
+        "team": "Monza",
+        "played": 16,
+        "won": 6,
+        "drawn": 1,
+        "lost": 9,
+        "gf": 26,
+        "ga": 31,
+        "pts": 19,
+        "gd": -5,
+        "rank": 12
+      },
+      {
+        "team": "Cagliari",
+        "played": 16,
+        "won": 5,
+        "drawn": 2,
+        "lost": 9,
+        "gf": 11,
+        "ga": 22,
+        "pts": 17,
+        "gd": -11,
+        "rank": 13
+      },
+      {
+        "team": "Genoa",
+        "played": 16,
+        "won": 5,
+        "drawn": 2,
+        "lost": 9,
+        "gf": 15,
+        "ga": 27,
+        "pts": 17,
+        "gd": -12,
+        "rank": 14
+      },
+      {
+        "team": "Sassuolo",
+        "played": 16,
+        "won": 4,
+        "drawn": 3,
+        "lost": 9,
+        "gf": 22,
+        "ga": 34,
+        "pts": 15,
+        "gd": -12,
+        "rank": 15
+      },
+      {
+        "team": "Lecce",
+        "played": 16,
+        "won": 4,
+        "drawn": 1,
+        "lost": 11,
+        "gf": 15,
+        "ga": 33,
+        "pts": 13,
+        "gd": -18,
+        "rank": 16
+      },
+      {
+        "team": "Fiorentina",
+        "played": 16,
+        "won": 3,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 21,
+        "ga": 34,
+        "pts": 12,
+        "gd": -13,
+        "rank": 17
+      },
+      {
+        "team": "Udinese",
+        "played": 16,
+        "won": 3,
+        "drawn": 3,
+        "lost": 10,
+        "gf": 18,
+        "ga": 33,
+        "pts": 12,
+        "gd": -15,
+        "rank": 18
+      },
+      {
+        "team": "Venezia",
+        "played": 16,
+        "won": 3,
+        "drawn": 2,
+        "lost": 11,
+        "gf": 11,
+        "ga": 28,
+        "pts": 11,
+        "gd": -17,
+        "rank": 19
+      },
+      {
+        "team": "Parma",
+        "played": 16,
+        "won": 3,
+        "drawn": 2,
+        "lost": 11,
+        "gf": 12,
+        "ga": 30,
+        "pts": 11,
+        "gd": -18,
+        "rank": 20
+      }
+    ],
     "Premier League": [
       {
         "team": "Arsenal",
-        "played": 17,
-        "won": 11,
+        "played": 18,
+        "won": 12,
         "drawn": 5,
         "lost": 1,
-        "gf": 29,
-        "ga": 15,
-        "pts": 38,
-        "gd": 14,
+        "gf": 31,
+        "ga": 16,
+        "pts": 41,
+        "gd": 15,
         "rank": 1
       },
       {
         "team": "Man City",
-        "played": 17,
+        "played": 18,
         "won": 10,
-        "drawn": 4,
+        "drawn": 5,
         "lost": 3,
         "gf": 34,
         "ga": 22,
-        "pts": 34,
+        "pts": 35,
         "gd": 12,
         "rank": 2
       },
       {
         "team": "Brighton",
-        "played": 17,
+        "played": 18,
         "won": 10,
-        "drawn": 3,
+        "drawn": 4,
         "lost": 4,
-        "gf": 36,
-        "ga": 11,
-        "pts": 33,
+        "gf": 37,
+        "ga": 12,
+        "pts": 34,
         "gd": 25,
         "rank": 3
       },
       {
         "team": "Liverpool",
-        "played": 17,
-        "won": 8,
+        "played": 18,
+        "won": 9,
         "drawn": 6,
         "lost": 3,
-        "gf": 24,
-        "ga": 17,
-        "pts": 30,
-        "gd": 7,
+        "gf": 29,
+        "ga": 19,
+        "pts": 33,
+        "gd": 10,
         "rank": 4
       },
       {
-        "team": "Aston Villa",
-        "played": 17,
-        "won": 7,
-        "drawn": 7,
-        "lost": 3,
-        "gf": 31,
-        "ga": 23,
-        "pts": 28,
-        "gd": 8,
+        "team": "Leeds",
+        "played": 18,
+        "won": 8,
+        "drawn": 6,
+        "lost": 4,
+        "gf": 27,
+        "ga": 14,
+        "pts": 30,
+        "gd": 13,
         "rank": 5
       },
       {
-        "team": "Leeds",
-        "played": 17,
+        "team": "Brentford",
+        "played": 18,
         "won": 7,
-        "drawn": 6,
-        "lost": 4,
-        "gf": 22,
-        "ga": 14,
-        "pts": 27,
-        "gd": 8,
+        "drawn": 8,
+        "lost": 3,
+        "gf": 32,
+        "ga": 18,
+        "pts": 29,
+        "gd": 14,
         "rank": 6
       },
       {
-        "team": "Brentford",
-        "played": 17,
-        "won": 6,
-        "drawn": 8,
-        "lost": 3,
-        "gf": 29,
-        "ga": 17,
-        "pts": 26,
-        "gd": 12,
+        "team": "Chelsea",
+        "played": 18,
+        "won": 9,
+        "drawn": 2,
+        "lost": 7,
+        "gf": 37,
+        "ga": 30,
+        "pts": 29,
+        "gd": 7,
         "rank": 7
       },
       {
-        "team": "Chelsea",
-        "played": 17,
-        "won": 8,
-        "drawn": 2,
-        "lost": 7,
+        "team": "Aston Villa",
+        "played": 18,
+        "won": 7,
+        "drawn": 7,
+        "lost": 4,
         "gf": 33,
-        "ga": 30,
-        "pts": 26,
-        "gd": 3,
+        "ga": 28,
+        "pts": 28,
+        "gd": 5,
         "rank": 8
       },
       {
-        "team": "Hull",
-        "played": 17,
-        "won": 6,
-        "drawn": 7,
-        "lost": 4,
-        "gf": 23,
-        "ga": 17,
-        "pts": 25,
-        "gd": 6,
+        "team": "Newcastle",
+        "played": 18,
+        "won": 7,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 28,
+        "ga": 25,
+        "pts": 26,
+        "gd": 3,
         "rank": 9
       },
       {
-        "team": "Newcastle",
-        "played": 17,
+        "team": "Bournemouth",
+        "played": 18,
         "won": 7,
-        "drawn": 4,
+        "drawn": 5,
         "lost": 6,
-        "gf": 26,
+        "gf": 24,
         "ga": 23,
-        "pts": 25,
-        "gd": 3,
+        "pts": 26,
+        "gd": 1,
         "rank": 10
       },
       {
-        "team": "Tottenham",
-        "played": 17,
+        "team": "Hull",
+        "played": 18,
         "won": 6,
-        "drawn": 5,
-        "lost": 6,
-        "gf": 18,
-        "ga": 17,
-        "pts": 23,
+        "drawn": 7,
+        "lost": 5,
+        "gf": 23,
+        "ga": 22,
+        "pts": 25,
         "gd": 1,
         "rank": 11
       },
       {
-        "team": "Bournemouth",
-        "played": 17,
+        "team": "Tottenham",
+        "played": 18,
         "won": 6,
-        "drawn": 5,
+        "drawn": 6,
         "lost": 6,
-        "gf": 22,
-        "ga": 23,
-        "pts": 23,
-        "gd": -1,
+        "gf": 19,
+        "ga": 18,
+        "pts": 24,
+        "gd": 1,
         "rank": 12
       },
       {
         "team": "Nott'm Forest",
-        "played": 17,
+        "played": 18,
         "won": 4,
-        "drawn": 6,
+        "drawn": 7,
         "lost": 7,
-        "gf": 17,
-        "ga": 23,
-        "pts": 18,
+        "gf": 19,
+        "ga": 25,
+        "pts": 19,
         "gd": -6,
         "rank": 13
       },
       {
         "team": "Everton",
-        "played": 17,
+        "played": 18,
         "won": 4,
-        "drawn": 6,
+        "drawn": 7,
         "lost": 7,
         "gf": 18,
         "ga": 25,
-        "pts": 18,
+        "pts": 19,
         "gd": -7,
         "rank": 14
       },
       {
-        "team": "Sunderland",
-        "played": 17,
+        "team": "Man United",
+        "played": 18,
         "won": 4,
         "drawn": 5,
-        "lost": 8,
-        "gf": 16,
-        "ga": 25,
+        "lost": 9,
+        "gf": 25,
+        "ga": 35,
         "pts": 17,
-        "gd": -9,
+        "gd": -10,
         "rank": 15
       },
       {
-        "team": "Coventry",
-        "played": 17,
-        "won": 5,
-        "drawn": 1,
-        "lost": 11,
-        "gf": 18,
-        "ga": 37,
-        "pts": 16,
-        "gd": -19,
+        "team": "Sunderland",
+        "played": 18,
+        "won": 4,
+        "drawn": 5,
+        "lost": 9,
+        "gf": 16,
+        "ga": 27,
+        "pts": 17,
+        "gd": -11,
         "rank": 16
       },
       {
-        "team": "Man United",
-        "played": 17,
-        "won": 3,
-        "drawn": 5,
-        "lost": 9,
-        "gf": 23,
-        "ga": 35,
-        "pts": 14,
-        "gd": -12,
+        "team": "Coventry",
+        "played": 18,
+        "won": 5,
+        "drawn": 1,
+        "lost": 12,
+        "gf": 19,
+        "ga": 40,
+        "pts": 16,
+        "gd": -21,
         "rank": 17
       },
       {
         "team": "Fulham",
-        "played": 17,
+        "played": 18,
         "won": 2,
         "drawn": 7,
-        "lost": 8,
-        "gf": 15,
-        "ga": 27,
+        "lost": 9,
+        "gf": 16,
+        "ga": 29,
         "pts": 13,
-        "gd": -12,
+        "gd": -13,
         "rank": 18
       },
       {
         "team": "Crystal Palace",
-        "played": 17,
+        "played": 18,
         "won": 3,
         "drawn": 4,
-        "lost": 10,
+        "lost": 11,
         "gf": 23,
-        "ga": 39,
+        "ga": 41,
         "pts": 13,
-        "gd": -16,
+        "gd": -18,
         "rank": 19
       },
       {
         "team": "Ipswich",
-        "played": 17,
+        "played": 18,
         "won": 3,
         "drawn": 4,
-        "lost": 10,
+        "lost": 11,
         "gf": 18,
-        "ga": 35,
+        "ga": 39,
         "pts": 13,
-        "gd": -17,
+        "gd": -21,
         "rank": 20
       }
     ],
@@ -486,464 +946,150 @@
         "rank": 20
       }
     ],
-    "Serie A": [
+    "Scottish Premiership": [
       {
-        "team": "Lazio",
-        "played": 16,
-        "won": 13,
+        "team": "Rangers",
+        "played": 20,
+        "won": 16,
         "drawn": 3,
-        "lost": 0,
-        "gf": 40,
-        "ga": 15,
-        "pts": 42,
-        "gd": 25,
-        "rank": 1
-      },
-      {
-        "team": "Inter",
-        "played": 16,
-        "won": 11,
-        "drawn": 4,
         "lost": 1,
-        "gf": 48,
-        "ga": 25,
-        "pts": 37,
-        "gd": 23,
-        "rank": 2
-      },
-      {
-        "team": "Milan",
-        "played": 16,
-        "won": 10,
-        "drawn": 5,
-        "lost": 1,
-        "gf": 32,
+        "gf": 44,
         "ga": 16,
-        "pts": 35,
-        "gd": 16,
-        "rank": 3
-      },
-      {
-        "team": "Roma",
-        "played": 16,
-        "won": 10,
-        "drawn": 3,
-        "lost": 3,
-        "gf": 41,
-        "ga": 17,
-        "pts": 33,
-        "gd": 24,
-        "rank": 4
-      },
-      {
-        "team": "Como",
-        "played": 16,
-        "won": 10,
-        "drawn": 3,
-        "lost": 3,
-        "gf": 26,
-        "ga": 14,
-        "pts": 33,
-        "gd": 12,
-        "rank": 5
-      },
-      {
-        "team": "Juventus",
-        "played": 16,
-        "won": 8,
-        "drawn": 3,
-        "lost": 5,
-        "gf": 27,
-        "ga": 17,
-        "pts": 27,
-        "gd": 10,
-        "rank": 6
-      },
-      {
-        "team": "Frosinone",
-        "played": 16,
-        "won": 8,
-        "drawn": 3,
-        "lost": 5,
-        "gf": 37,
-        "ga": 32,
-        "pts": 27,
-        "gd": 5,
-        "rank": 7
-      },
-      {
-        "team": "Bologna",
-        "played": 16,
-        "won": 7,
-        "drawn": 4,
-        "lost": 5,
-        "gf": 22,
-        "ga": 18,
-        "pts": 25,
-        "gd": 4,
-        "rank": 8
-      },
-      {
-        "team": "Atalanta",
-        "played": 16,
-        "won": 6,
-        "drawn": 5,
-        "lost": 5,
-        "gf": 30,
-        "ga": 29,
-        "pts": 23,
-        "gd": 1,
-        "rank": 9
-      },
-      {
-        "team": "Napoli",
-        "played": 16,
-        "won": 5,
-        "drawn": 6,
-        "lost": 5,
-        "gf": 22,
-        "ga": 18,
-        "pts": 21,
-        "gd": 4,
-        "rank": 10
-      },
-      {
-        "team": "Torino",
-        "played": 16,
-        "won": 5,
-        "drawn": 4,
-        "lost": 7,
-        "gf": 22,
-        "ga": 25,
-        "pts": 19,
-        "gd": -3,
-        "rank": 11
-      },
-      {
-        "team": "Monza",
-        "played": 16,
-        "won": 6,
-        "drawn": 1,
-        "lost": 9,
-        "gf": 26,
-        "ga": 31,
-        "pts": 19,
-        "gd": -5,
-        "rank": 12
-      },
-      {
-        "team": "Cagliari",
-        "played": 16,
-        "won": 5,
-        "drawn": 2,
-        "lost": 9,
-        "gf": 11,
-        "ga": 22,
-        "pts": 17,
-        "gd": -11,
-        "rank": 13
-      },
-      {
-        "team": "Genoa",
-        "played": 16,
-        "won": 5,
-        "drawn": 2,
-        "lost": 9,
-        "gf": 15,
-        "ga": 27,
-        "pts": 17,
-        "gd": -12,
-        "rank": 14
-      },
-      {
-        "team": "Sassuolo",
-        "played": 16,
-        "won": 4,
-        "drawn": 3,
-        "lost": 9,
-        "gf": 22,
-        "ga": 34,
-        "pts": 15,
-        "gd": -12,
-        "rank": 15
-      },
-      {
-        "team": "Lecce",
-        "played": 16,
-        "won": 4,
-        "drawn": 1,
-        "lost": 11,
-        "gf": 15,
-        "ga": 33,
-        "pts": 13,
-        "gd": -18,
-        "rank": 16
-      },
-      {
-        "team": "Fiorentina",
-        "played": 16,
-        "won": 3,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 21,
-        "ga": 34,
-        "pts": 12,
-        "gd": -13,
-        "rank": 17
-      },
-      {
-        "team": "Udinese",
-        "played": 16,
-        "won": 3,
-        "drawn": 3,
-        "lost": 10,
-        "gf": 18,
-        "ga": 33,
-        "pts": 12,
-        "gd": -15,
-        "rank": 18
-      },
-      {
-        "team": "Venezia",
-        "played": 16,
-        "won": 3,
-        "drawn": 2,
-        "lost": 11,
-        "gf": 11,
-        "ga": 28,
-        "pts": 11,
-        "gd": -17,
-        "rank": 19
-      },
-      {
-        "team": "Parma",
-        "played": 16,
-        "won": 3,
-        "drawn": 2,
-        "lost": 11,
-        "gf": 12,
-        "ga": 30,
-        "pts": 11,
-        "gd": -18,
-        "rank": 20
-      }
-    ],
-    "Ligue 1": [
-      {
-        "team": "Paris SG",
-        "played": 14,
-        "won": 11,
-        "drawn": 2,
-        "lost": 1,
-        "gf": 31,
-        "ga": 12,
-        "pts": 35,
-        "gd": 19,
+        "pts": 51,
+        "gd": 28,
         "rank": 1
       },
       {
-        "team": "Marseille",
-        "played": 14,
-        "won": 9,
-        "drawn": 0,
-        "lost": 5,
-        "gf": 29,
+        "team": "Celtic",
+        "played": 20,
+        "won": 15,
+        "drawn": 2,
+        "lost": 3,
+        "gf": 47,
         "ga": 18,
-        "pts": 27,
-        "gd": 11,
+        "pts": 47,
+        "gd": 29,
         "rank": 2
       },
       {
-        "team": "Paris FC",
-        "played": 14,
-        "won": 7,
+        "team": "Hearts",
+        "played": 20,
+        "won": 12,
         "drawn": 3,
-        "lost": 4,
-        "gf": 21,
-        "ga": 13,
-        "pts": 24,
-        "gd": 8,
+        "lost": 5,
+        "gf": 51,
+        "ga": 28,
+        "pts": 39,
+        "gd": 23,
         "rank": 3
       },
       {
-        "team": "Lyon",
-        "played": 14,
-        "won": 7,
-        "drawn": 2,
-        "lost": 5,
-        "gf": 20,
-        "ga": 15,
-        "pts": 23,
-        "gd": 5,
+        "team": "Dundee United",
+        "played": 20,
+        "won": 8,
+        "drawn": 5,
+        "lost": 7,
+        "gf": 28,
+        "ga": 32,
+        "pts": 29,
+        "gd": -4,
         "rank": 4
       },
       {
-        "team": "Monaco",
-        "played": 14,
-        "won": 6,
-        "drawn": 5,
-        "lost": 3,
-        "gf": 21,
-        "ga": 18,
-        "pts": 23,
+        "team": "Falkirk",
+        "played": 21,
+        "won": 7,
+        "drawn": 6,
+        "lost": 8,
+        "gf": 27,
+        "ga": 24,
+        "pts": 27,
         "gd": 3,
         "rank": 5
       },
       {
-        "team": "Rennes",
-        "played": 14,
+        "team": "Dundee",
+        "played": 21,
         "won": 7,
         "drawn": 2,
-        "lost": 5,
-        "gf": 32,
-        "ga": 30,
+        "lost": 12,
+        "gf": 25,
+        "ga": 40,
         "pts": 23,
-        "gd": 2,
+        "gd": -15,
         "rank": 6
       },
       {
-        "team": "Lille",
-        "played": 14,
-        "won": 6,
-        "drawn": 4,
-        "lost": 4,
-        "gf": 16,
-        "ga": 13,
+        "team": "Motherwell",
+        "played": 21,
+        "won": 5,
+        "drawn": 7,
+        "lost": 9,
+        "gf": 24,
+        "ga": 30,
         "pts": 22,
-        "gd": 3,
+        "gd": -6,
         "rank": 7
       },
       {
-        "team": "Lorient",
-        "played": 14,
-        "won": 6,
-        "drawn": 4,
-        "lost": 4,
-        "gf": 14,
-        "ga": 11,
+        "team": "St Johnstone",
+        "played": 20,
+        "won": 5,
+        "drawn": 7,
+        "lost": 8,
+        "gf": 31,
+        "ga": 38,
         "pts": 22,
-        "gd": 3,
+        "gd": -7,
         "rank": 8
       },
       {
-        "team": "Brest",
-        "played": 14,
+        "team": "Aberdeen",
+        "played": 21,
         "won": 6,
-        "drawn": 3,
-        "lost": 5,
-        "gf": 23,
-        "ga": 17,
-        "pts": 21,
-        "gd": 6,
+        "drawn": 4,
+        "lost": 11,
+        "gf": 26,
+        "ga": 35,
+        "pts": 22,
+        "gd": -9,
         "rank": 9
       },
       {
-        "team": "Lens",
-        "played": 14,
+        "team": "Hibernian",
+        "played": 20,
         "won": 6,
-        "drawn": 2,
-        "lost": 6,
-        "gf": 25,
-        "ga": 20,
-        "pts": 20,
-        "gd": 5,
+        "drawn": 3,
+        "lost": 11,
+        "gf": 23,
+        "ga": 31,
+        "pts": 21,
+        "gd": -8,
         "rank": 10
       },
       {
-        "team": "Nice",
-        "played": 14,
+        "team": "Kilmarnock",
+        "played": 21,
         "won": 6,
-        "drawn": 2,
-        "lost": 6,
-        "gf": 22,
-        "ga": 19,
-        "pts": 20,
-        "gd": 3,
+        "drawn": 3,
+        "lost": 12,
+        "gf": 27,
+        "ga": 43,
+        "pts": 21,
+        "gd": -16,
         "rank": 11
       },
       {
-        "team": "Toulouse",
-        "played": 14,
-        "won": 4,
-        "drawn": 6,
-        "lost": 4,
-        "gf": 20,
-        "ga": 20,
-        "pts": 18,
-        "gd": 0,
+        "team": "St Mirren",
+        "played": 21,
+        "won": 6,
+        "drawn": 3,
+        "lost": 12,
+        "gf": 24,
+        "ga": 42,
+        "pts": 21,
+        "gd": -18,
         "rank": 12
-      },
-      {
-        "team": "Le Mans",
-        "played": 14,
-        "won": 3,
-        "drawn": 6,
-        "lost": 5,
-        "gf": 17,
-        "ga": 24,
-        "pts": 15,
-        "gd": -7,
-        "rank": 13
-      },
-      {
-        "team": "Troyes",
-        "played": 14,
-        "won": 4,
-        "drawn": 2,
-        "lost": 8,
-        "gf": 13,
-        "ga": 24,
-        "pts": 14,
-        "gd": -11,
-        "rank": 14
-      },
-      {
-        "team": "Strasbourg",
-        "played": 14,
-        "won": 4,
-        "drawn": 1,
-        "lost": 9,
-        "gf": 21,
-        "ga": 27,
-        "pts": 13,
-        "gd": -6,
-        "rank": 15
-      },
-      {
-        "team": "Auxerre",
-        "played": 14,
-        "won": 3,
-        "drawn": 4,
-        "lost": 7,
-        "gf": 16,
-        "ga": 29,
-        "pts": 13,
-        "gd": -13,
-        "rank": 16
-      },
-      {
-        "team": "Angers",
-        "played": 14,
-        "won": 3,
-        "drawn": 2,
-        "lost": 9,
-        "gf": 13,
-        "ga": 30,
-        "pts": 11,
-        "gd": -17,
-        "rank": 17
-      },
-      {
-        "team": "Le Havre",
-        "played": 14,
-        "won": 2,
-        "drawn": 2,
-        "lost": 10,
-        "gf": 14,
-        "ga": 28,
-        "pts": 8,
-        "gd": -14,
-        "rank": 18
       }
     ],
     "Primeira Liga": [
@@ -961,26 +1107,26 @@
       },
       {
         "team": "Benfica",
-        "played": 15,
-        "won": 13,
+        "played": 16,
+        "won": 14,
         "drawn": 1,
         "lost": 1,
-        "gf": 46,
-        "ga": 14,
-        "pts": 40,
-        "gd": 32,
+        "gf": 49,
+        "ga": 15,
+        "pts": 43,
+        "gd": 34,
         "rank": 2
       },
       {
         "team": "Sp Lisbon",
-        "played": 15,
+        "played": 16,
         "won": 10,
         "drawn": 3,
-        "lost": 2,
-        "gf": 34,
-        "ga": 16,
+        "lost": 3,
+        "gf": 35,
+        "ga": 19,
         "pts": 33,
-        "gd": 18,
+        "gd": 16,
         "rank": 3
       },
       {
@@ -1045,25 +1191,25 @@
       },
       {
         "team": "Alverca",
-        "played": 15,
+        "played": 16,
         "won": 5,
-        "drawn": 3,
+        "drawn": 4,
         "lost": 7,
-        "gf": 21,
-        "ga": 21,
-        "pts": 18,
+        "gf": 22,
+        "ga": 22,
+        "pts": 19,
         "gd": 0,
         "rank": 9
       },
       {
         "team": "Famalicao",
-        "played": 15,
+        "played": 16,
         "won": 4,
-        "drawn": 5,
+        "drawn": 6,
         "lost": 6,
-        "gf": 23,
-        "ga": 25,
-        "pts": 17,
+        "gf": 25,
+        "ga": 27,
+        "pts": 18,
         "gd": -2,
         "rank": 10
       },
@@ -1116,6 +1262,18 @@
         "rank": 14
       },
       {
+        "team": "Casa Pia",
+        "played": 16,
+        "won": 2,
+        "drawn": 6,
+        "lost": 8,
+        "gf": 12,
+        "ga": 27,
+        "pts": 12,
+        "gd": -15,
+        "rank": 15
+      },
+      {
         "team": "Rio Ave",
         "played": 15,
         "won": 3,
@@ -1125,18 +1283,6 @@
         "ga": 32,
         "pts": 12,
         "gd": -17,
-        "rank": 15
-      },
-      {
-        "team": "Casa Pia",
-        "played": 15,
-        "won": 2,
-        "drawn": 5,
-        "lost": 8,
-        "gf": 10,
-        "ga": 25,
-        "pts": 11,
-        "gd": -15,
         "rank": 16
       },
       {
@@ -1153,250 +1299,352 @@
       },
       {
         "team": "Estoril",
-        "played": 14,
+        "played": 15,
         "won": 1,
-        "drawn": 3,
+        "drawn": 4,
         "lost": 10,
-        "gf": 9,
-        "ga": 26,
-        "pts": 6,
+        "gf": 10,
+        "ga": 27,
+        "pts": 7,
         "gd": -17,
         "rank": 18
-      }
-    ],
-    "Scottish Premiership": [
-      {
-        "team": "Rangers",
-        "played": 19,
-        "won": 15,
-        "drawn": 3,
-        "lost": 1,
-        "gf": 41,
-        "ga": 16,
-        "pts": 48,
-        "gd": 25,
-        "rank": 1
-      },
-      {
-        "team": "Celtic",
-        "played": 19,
-        "won": 14,
-        "drawn": 2,
-        "lost": 3,
-        "gf": 45,
-        "ga": 17,
-        "pts": 44,
-        "gd": 28,
-        "rank": 2
-      },
-      {
-        "team": "Hearts",
-        "played": 19,
-        "won": 12,
-        "drawn": 2,
-        "lost": 5,
-        "gf": 51,
-        "ga": 28,
-        "pts": 38,
-        "gd": 23,
-        "rank": 3
-      },
-      {
-        "team": "Dundee United",
-        "played": 19,
-        "won": 8,
-        "drawn": 5,
-        "lost": 6,
-        "gf": 27,
-        "ga": 30,
-        "pts": 29,
-        "gd": -3,
-        "rank": 4
-      },
-      {
-        "team": "Falkirk",
-        "played": 20,
-        "won": 7,
-        "drawn": 6,
-        "lost": 7,
-        "gf": 26,
-        "ga": 22,
-        "pts": 27,
-        "gd": 4,
-        "rank": 5
-      },
-      {
-        "team": "Dundee",
-        "played": 20,
-        "won": 7,
-        "drawn": 2,
-        "lost": 11,
-        "gf": 25,
-        "ga": 37,
-        "pts": 23,
-        "gd": -12,
-        "rank": 6
-      },
-      {
-        "team": "Motherwell",
-        "played": 20,
-        "won": 5,
-        "drawn": 6,
-        "lost": 9,
-        "gf": 23,
-        "ga": 29,
-        "pts": 21,
-        "gd": -6,
-        "rank": 7
-      },
-      {
-        "team": "St Johnstone",
-        "played": 19,
-        "won": 5,
-        "drawn": 6,
-        "lost": 8,
-        "gf": 31,
-        "ga": 38,
-        "pts": 21,
-        "gd": -7,
-        "rank": 8
-      },
-      {
-        "team": "Aberdeen",
-        "played": 20,
-        "won": 6,
-        "drawn": 3,
-        "lost": 11,
-        "gf": 25,
-        "ga": 34,
-        "pts": 21,
-        "gd": -9,
-        "rank": 9
-      },
-      {
-        "team": "St Mirren",
-        "played": 20,
-        "won": 6,
-        "drawn": 3,
-        "lost": 11,
-        "gf": 24,
-        "ga": 41,
-        "pts": 21,
-        "gd": -17,
-        "rank": 10
-      },
-      {
-        "team": "Hibernian",
-        "played": 19,
-        "won": 5,
-        "drawn": 3,
-        "lost": 11,
-        "gf": 22,
-        "ga": 31,
-        "pts": 18,
-        "gd": -9,
-        "rank": 11
-      },
-      {
-        "team": "Kilmarnock",
-        "played": 20,
-        "won": 5,
-        "drawn": 3,
-        "lost": 12,
-        "gf": 25,
-        "ga": 42,
-        "pts": 18,
-        "gd": -17,
-        "rank": 12
       }
     ]
   },
   "predictions": [
     {
-      "id": "2027-01-02-espanyol-barcelona-2",
+      "id": "2027-01-02-brighton-and-hove-albion-manchester-united-1",
       "match_date": "2027-01-02",
-      "kickoff_time": "20:00",
-      "league": "La Liga",
-      "home_team": "Espanyol",
-      "away_team": "Barcelona",
-      "home_rank": null,
-      "away_rank": 1,
+      "kickoff_time": "12:30",
+      "league": "Premier League",
+      "home_team": "Brighton and Hove Albion",
+      "away_team": "Manchester United",
+      "home_rank": 3,
+      "away_rank": 15,
       "market": "Τελικό Αποτέλεσμα",
-      "pick": "2",
+      "pick": "1",
       "sources": [
         "FreeSuperTips",
         "Odds Model"
       ],
       "confidence": "Μεσαία",
       "short_analysis": "Επιλογή από 2 πηγή/ές (FreeSuperTips, Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
-      "h2h": null,
+      "h2h": {
+        "total": 18,
+        "home_wins": 8,
+        "draws": 0,
+        "away_wins": 10,
+        "over25_count": 13,
+        "gg_count": 10,
+        "ht_over05_count": 13,
+        "ht_total": 18,
+        "same_month_home": null,
+        "suggestions": {
+          "double_chance": "12",
+          "double_chance_hits": "18/18",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΝΑΙ"
+        },
+        "last_matches": [
+          {
+            "date": "2026-05-24",
+            "home": "Brighton",
+            "away": "Man United",
+            "score": "0-3"
+          },
+          {
+            "date": "2025-10-25",
+            "home": "Man United",
+            "away": "Brighton",
+            "score": "4-2"
+          },
+          {
+            "date": "2025-01-19",
+            "home": "Man United",
+            "away": "Brighton",
+            "score": "1-3"
+          },
+          {
+            "date": "2024-08-24",
+            "home": "Brighton",
+            "away": "Man United",
+            "score": "2-1"
+          },
+          {
+            "date": "2024-05-19",
+            "home": "Brighton",
+            "away": "Man United",
+            "score": "0-2"
+          },
+          {
+            "date": "2023-09-16",
+            "home": "Man United",
+            "away": "Brighton",
+            "score": "1-3"
+          },
+          {
+            "date": "2023-05-04",
+            "home": "Brighton",
+            "away": "Man United",
+            "score": "1-0"
+          },
+          {
+            "date": "2022-08-07",
+            "home": "Man United",
+            "away": "Brighton",
+            "score": "1-2"
+          },
+          {
+            "date": "2022-05-07",
+            "home": "Brighton",
+            "away": "Man United",
+            "score": "4-0"
+          },
+          {
+            "date": "2022-02-15",
+            "home": "Man United",
+            "away": "Brighton",
+            "score": "2-0"
+          }
+        ]
+      },
       "form": {
-        "home": null,
+        "home": {
+          "last5": [
+            "D",
+            "W",
+            "W",
+            "W",
+            "D"
+          ],
+          "avg_gf": 2.2,
+          "avg_ga": 0.4,
+          "over25_pct": 60,
+          "gg_pct": 40,
+          "avg_corners": 5.5,
+          "avg_cards": 2.8
+        },
         "away": {
           "last5": [
             "W",
             "W",
-            "W",
-            "W",
+            "L",
+            "L",
             "W"
           ],
-          "avg_gf": 4.0,
-          "avg_ga": 0.6,
-          "over25_pct": 100,
+          "avg_gf": 2.0,
+          "avg_ga": 1.2,
+          "over25_pct": 60,
           "gg_pct": 60,
-          "avg_corners": 5.2,
-          "avg_cards": 1.6
+          "avg_corners": 5.6,
+          "avg_cards": 2.6
         }
       },
       "stats": {
-        "avg_total_corners": null,
-        "avg_total_cards": null,
-        "home_avg_corners": null,
-        "away_avg_corners": 5.2,
-        "home_avg_cards": null,
-        "away_avg_cards": 1.6
+        "avg_total_corners": 11.1,
+        "avg_total_cards": 5.4,
+        "home_avg_corners": 5.5,
+        "away_avg_corners": 5.6,
+        "home_avg_cards": 2.8,
+        "away_avg_cards": 2.6
       },
       "xg": null,
       "injuries": {
         "home": [
-          "Pol Lozano",
-          "Edu Exposito",
-          "Kike Garcia",
-          "Alex Calatrava",
-          "Jose Salinas"
+          "Olivier Boscagli",
+          "Evan Ferguson",
+          "Kaoru Mitoma",
+          "Lewis Dunk",
+          "Zadok Yohanna",
+          "Stefanos Tzimas",
+          "M. Junior Yalcouye"
         ],
         "away": [
-          "Gerard Martin",
-          "Andreas Christensen",
-          "Lamine Yamal",
-          "Joan Garcia",
-          "Hamza Abdelkarim",
-          "Frenkie de Jong",
-          "Roony Bardghji"
+          "Andrey Santos",
+          "Matheus Cunha",
+          "Lisandro Martinez",
+          "Benjamin Sesko",
+          "Carlos Baleba",
+          "Leny Yoro",
+          "Matthijs de Ligt",
+          "Mason Mount"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 10,
-        "rain_pct": 53,
-        "wind_kmh": 24
-      },
-      "news": [],
+      "weather": null,
+      "news": [
+        {
+          "title": "Man Utd beat Sunderland to earn consecutive wins",
+          "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Man Utd have clicked under Pochettino - Mainoo",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
       "all_odds": {
         "betsson": {
-          "2": 1.15,
-          "1": 16.0,
-          "X": 8.1,
-          "Over 2.5": 1.27,
-          "Under 2.5": 3.82
+          "1": 1.8,
+          "2": 4.08,
+          "X": 3.99,
+          "Over 2.5": 1.51,
+          "Under 2.5": 2.6
         },
         "market_avg": {
-          "1": 14.54,
-          "X": 8.34,
-          "2": 1.16,
-          "Over 2.5": 1.27,
-          "Under 2.5": 3.79
+          "1": 1.81,
+          "X": 4.05,
+          "2": 3.93,
+          "Over 2.5": 1.5,
+          "Under 2.5": 2.59
+        }
+      },
+      "bookmakers": {
+        "betsson": {
+          "odds": 1.8,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.81,
+          "url": null
+        },
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Brighton+and+Hove+Albion"
+        },
+        "pamestoixima": {
+          "odds": null,
+          "url": "https://www.pamestoixima.gr/sports/football"
+        }
+      }
+    },
+    {
+      "id": "2027-01-02-arsenal-ipswich-town-1",
+      "match_date": "2027-01-02",
+      "kickoff_time": "15:00",
+      "league": "Premier League",
+      "home_team": "Arsenal",
+      "away_team": "Ipswich Town",
+      "home_rank": 1,
+      "away_rank": 20,
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "FreeSuperTips",
+        "Odds Model"
+      ],
+      "confidence": "Μεσαία",
+      "short_analysis": "Επιλογή από 2 πηγή/ές (FreeSuperTips, Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "h2h": {
+        "total": 2,
+        "home_wins": 2,
+        "draws": 0,
+        "away_wins": 0,
+        "over25_count": 1,
+        "gg_count": 0,
+        "ht_over05_count": 2,
+        "ht_total": 2,
+        "same_month_home": null,
+        "suggestions": {
+          "double_chance": "1X",
+          "double_chance_hits": "2/2",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
+        "last_matches": [
+          {
+            "date": "2025-04-20",
+            "home": "Ipswich",
+            "away": "Arsenal",
+            "score": "0-4"
+          },
+          {
+            "date": "2024-12-27",
+            "home": "Arsenal",
+            "away": "Ipswich",
+            "score": "1-0"
+          }
+        ]
+      },
+      "form": {
+        "home": {
+          "last5": [
+            "W",
+            "D",
+            "W",
+            "W",
+            "D"
+          ],
+          "avg_gf": 2.2,
+          "avg_ga": 1.2,
+          "over25_pct": 60,
+          "gg_pct": 100,
+          "avg_corners": 4.9,
+          "avg_cards": 2.2
+        },
+        "away": {
+          "last5": [
+            "L",
+            "D",
+            "L",
+            "L",
+            "L"
+          ],
+          "avg_gf": 0.2,
+          "avg_ga": 2.6,
+          "over25_pct": 80,
+          "gg_pct": 20,
+          "avg_corners": 3.3,
+          "avg_cards": 2.2
+        }
+      },
+      "stats": {
+        "avg_total_corners": 8.2,
+        "avg_total_cards": 4.4,
+        "home_avg_corners": 4.9,
+        "away_avg_corners": 3.3,
+        "home_avg_cards": 2.2,
+        "away_avg_cards": 2.2
+      },
+      "xg": null,
+      "injuries": {
+        "home": [
+          "Kepa Arrizabalaga",
+          "Bukayo Saka"
+        ],
+        "away": [
+          "Darnell Furlong",
+          "Exequiel Palacios",
+          "Sasa Lukic"
+        ]
+      },
+      "weather": null,
+      "news": [
+        {
+          "title": "Arsenal's Dowman signs first professional contract",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
+      "all_odds": {
+        "betsson": {
+          "1": 1.15,
+          "2": 16.46,
+          "X": 7.97,
+          "Over 2.5": 1.41,
+          "Under 2.5": 2.95
+        },
+        "market_avg": {
+          "1": 1.17,
+          "X": 7.75,
+          "2": 15.14,
+          "Over 2.5": 1.4,
+          "Under 2.5": 2.94
         }
       },
       "bookmakers": {
@@ -1405,12 +1653,613 @@
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.16,
+          "odds": 1.17,
           "url": null
         },
         "stoiximan": {
           "odds": null,
-          "url": "https://www.stoiximan.gr/search/?q=Espanyol"
+          "url": "https://www.stoiximan.gr/search/?q=Arsenal"
+        },
+        "pamestoixima": {
+          "odds": null,
+          "url": "https://www.pamestoixima.gr/sports/football"
+        }
+      }
+    },
+    {
+      "id": "2027-01-02-brentford-crystal-palace-1",
+      "match_date": "2027-01-02",
+      "kickoff_time": "15:00",
+      "league": "Premier League",
+      "home_team": "Brentford",
+      "away_team": "Crystal Palace",
+      "home_rank": 6,
+      "away_rank": 19,
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "FreeSuperTips",
+        "Odds Model"
+      ],
+      "confidence": "Μεσαία",
+      "short_analysis": "Επιλογή από 2 πηγή/ές (FreeSuperTips, Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "h2h": {
+        "total": 10,
+        "home_wins": 2,
+        "draws": 6,
+        "away_wins": 2,
+        "over25_count": 4,
+        "gg_count": 7,
+        "ht_over05_count": 5,
+        "ht_total": 10,
+        "same_month_home": null,
+        "suggestions": {
+          "double_chance": "1X",
+          "double_chance_hits": "8/10",
+          "ht_over05": "ΟΧΙ",
+          "over25": "ΟΧΙ"
+        },
+        "last_matches": [
+          {
+            "date": "2026-05-17",
+            "home": "Brentford",
+            "away": "Crystal Palace",
+            "score": "2-2"
+          },
+          {
+            "date": "2025-11-01",
+            "home": "Crystal Palace",
+            "away": "Brentford",
+            "score": "2-0"
+          },
+          {
+            "date": "2025-01-26",
+            "home": "Crystal Palace",
+            "away": "Brentford",
+            "score": "1-2"
+          },
+          {
+            "date": "2024-08-18",
+            "home": "Brentford",
+            "away": "Crystal Palace",
+            "score": "2-1"
+          },
+          {
+            "date": "2023-12-30",
+            "home": "Crystal Palace",
+            "away": "Brentford",
+            "score": "3-1"
+          },
+          {
+            "date": "2023-08-26",
+            "home": "Brentford",
+            "away": "Crystal Palace",
+            "score": "1-1"
+          },
+          {
+            "date": "2023-02-18",
+            "home": "Brentford",
+            "away": "Crystal Palace",
+            "score": "1-1"
+          },
+          {
+            "date": "2022-08-30",
+            "home": "Crystal Palace",
+            "away": "Brentford",
+            "score": "1-1"
+          },
+          {
+            "date": "2022-02-12",
+            "home": "Brentford",
+            "away": "Crystal Palace",
+            "score": "0-0"
+          },
+          {
+            "date": "2021-08-21",
+            "home": "Crystal Palace",
+            "away": "Brentford",
+            "score": "0-0"
+          }
+        ]
+      },
+      "form": {
+        "home": {
+          "last5": [
+            "W",
+            "D",
+            "L",
+            "W",
+            "D"
+          ],
+          "avg_gf": 1.4,
+          "avg_ga": 1.2,
+          "over25_pct": 40,
+          "gg_pct": 60,
+          "avg_corners": 4.4,
+          "avg_cards": 0.8
+        },
+        "away": {
+          "last5": [
+            "L",
+            "D",
+            "D",
+            "W",
+            "D"
+          ],
+          "avg_gf": 1.6,
+          "avg_ga": 1.8,
+          "over25_pct": 60,
+          "gg_pct": 80,
+          "avg_corners": 2.2,
+          "avg_cards": 2.5
+        }
+      },
+      "stats": {
+        "avg_total_corners": 6.6,
+        "avg_total_cards": 3.3,
+        "home_avg_corners": 4.4,
+        "away_avg_corners": 2.2,
+        "home_avg_cards": 0.8,
+        "away_avg_cards": 2.5
+      },
+      "xg": null,
+      "injuries": {
+        "home": [
+          "Aaron Hickey",
+          "Rico Henry",
+          "Mathias Jensen",
+          "Nathan Collins",
+          "Callum Wilson",
+          "Jannik Schuster",
+          "Benjamin Arthur",
+          "Jayden Meghoma"
+        ],
+        "away": [
+          "Daichi Kamada",
+          "C. Oumar Doucoure",
+          "Takehiro Tomiyasu",
+          "Ben Chilwell",
+          "Jean-Philippe Mateta",
+          "Ismaila Sarr",
+          "Quinten Timber",
+          "Chadi Riad"
+        ]
+      },
+      "weather": null,
+      "news": [
+        {
+          "title": "Brentford get back to winning ways after beating Coventry",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
+      "all_odds": {
+        "betsson": {
+          "1": 1.6,
+          "2": 5.22,
+          "X": 4.26,
+          "Over 2.5": 1.56,
+          "Under 2.5": 2.45
+        },
+        "market_avg": {
+          "1": 1.62,
+          "X": 4.23,
+          "2": 5.02,
+          "Over 2.5": 1.57,
+          "Under 2.5": 2.38
+        }
+      },
+      "bookmakers": {
+        "betsson": {
+          "odds": 1.6,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.62,
+          "url": null
+        },
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Brentford"
+        },
+        "pamestoixima": {
+          "odds": null,
+          "url": "https://www.pamestoixima.gr/sports/football"
+        }
+      }
+    },
+    {
+      "id": "2027-01-02-nottingham-forest-fulham-1",
+      "match_date": "2027-01-02",
+      "kickoff_time": "15:00",
+      "league": "Premier League",
+      "home_team": "Nottingham Forest",
+      "away_team": "Fulham",
+      "home_rank": 13,
+      "away_rank": 18,
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "FreeSuperTips",
+        "Odds Model"
+      ],
+      "confidence": "Μεσαία",
+      "short_analysis": "Επιλογή από 2 πηγή/ές (FreeSuperTips, Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "h2h": {
+        "total": 8,
+        "home_wins": 1,
+        "draws": 1,
+        "away_wins": 6,
+        "over25_count": 4,
+        "gg_count": 3,
+        "ht_over05_count": 6,
+        "ht_total": 8,
+        "same_month_home": null,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "7/8",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
+        "last_matches": [
+          {
+            "date": "2026-03-15",
+            "home": "Nott'm Forest",
+            "away": "Fulham",
+            "score": "0-0"
+          },
+          {
+            "date": "2025-12-22",
+            "home": "Fulham",
+            "away": "Nott'm Forest",
+            "score": "1-0"
+          },
+          {
+            "date": "2025-02-15",
+            "home": "Fulham",
+            "away": "Nott'm Forest",
+            "score": "2-1"
+          },
+          {
+            "date": "2024-09-28",
+            "home": "Nott'm Forest",
+            "away": "Fulham",
+            "score": "0-1"
+          },
+          {
+            "date": "2024-04-02",
+            "home": "Nott'm Forest",
+            "away": "Fulham",
+            "score": "3-1"
+          },
+          {
+            "date": "2023-12-06",
+            "home": "Fulham",
+            "away": "Nott'm Forest",
+            "score": "5-0"
+          },
+          {
+            "date": "2023-02-11",
+            "home": "Fulham",
+            "away": "Nott'm Forest",
+            "score": "2-0"
+          },
+          {
+            "date": "2022-09-16",
+            "home": "Nott'm Forest",
+            "away": "Fulham",
+            "score": "2-3"
+          }
+        ]
+      },
+      "form": {
+        "home": {
+          "last5": [
+            "D",
+            "L",
+            "W",
+            "D",
+            "D"
+          ],
+          "avg_gf": 1.2,
+          "avg_ga": 1.4,
+          "over25_pct": 60,
+          "gg_pct": 60,
+          "avg_corners": 3.6,
+          "avg_cards": 1.9
+        },
+        "away": {
+          "last5": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "D"
+          ],
+          "avg_gf": 0.6,
+          "avg_ga": 2.6,
+          "over25_pct": 80,
+          "gg_pct": 40,
+          "avg_corners": 3.9,
+          "avg_cards": 2.2
+        }
+      },
+      "stats": {
+        "avg_total_corners": 7.5,
+        "avg_total_cards": 4.1,
+        "home_avg_corners": 3.6,
+        "away_avg_corners": 3.9,
+        "home_avg_cards": 1.9,
+        "away_avg_cards": 2.2
+      },
+      "xg": null,
+      "injuries": {
+        "home": [
+          "Ousmane Diomande",
+          "Daniel Munoz",
+          "Dan Ndoye",
+          "Nicolo Savona"
+        ],
+        "away": [
+          "Joshua King",
+          "Ryan Sessegnon",
+          "Oscar Bobb",
+          "Benjamin Lecomte"
+        ]
+      },
+      "weather": null,
+      "news": [
+        {
+          "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
+      "all_odds": {
+        "betsson": {
+          "2": 4.22,
+          "1": 1.9,
+          "X": 3.48,
+          "Over 2.5": 2.0,
+          "Under 2.5": 1.83
+        },
+        "market_avg": {
+          "1": 1.89,
+          "X": 3.52,
+          "2": 4.14,
+          "Over 2.5": 1.98,
+          "Under 2.5": 1.81
+        }
+      },
+      "bookmakers": {
+        "betsson": {
+          "odds": 1.9,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.89,
+          "url": null
+        },
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Nottingham+Forest"
+        },
+        "pamestoixima": {
+          "odds": null,
+          "url": "https://www.pamestoixima.gr/sports/football"
+        }
+      }
+    },
+    {
+      "id": "2027-01-02-sunderland-hull-city-1",
+      "match_date": "2027-01-02",
+      "kickoff_time": "15:00",
+      "league": "Premier League",
+      "home_team": "Sunderland",
+      "away_team": "Hull City",
+      "home_rank": 16,
+      "away_rank": 11,
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "FreeSuperTips",
+        "Odds Model"
+      ],
+      "confidence": "Μεσαία",
+      "short_analysis": "Επιλογή από 2 πηγή/ές (FreeSuperTips, Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "h2h": {
+        "total": 10,
+        "home_wins": 6,
+        "draws": 1,
+        "away_wins": 3,
+        "over25_count": 4,
+        "gg_count": 4,
+        "ht_over05_count": 9,
+        "ht_total": 10,
+        "same_month_home": null,
+        "suggestions": {
+          "double_chance": "12",
+          "double_chance_hits": "9/10",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
+        "last_matches": [
+          {
+            "date": "2017-05-06",
+            "home": "Hull",
+            "away": "Sunderland",
+            "score": "0-2"
+          },
+          {
+            "date": "2016-11-19",
+            "home": "Sunderland",
+            "away": "Hull",
+            "score": "3-0"
+          },
+          {
+            "date": "2015-03-03",
+            "home": "Hull",
+            "away": "Sunderland",
+            "score": "1-1"
+          },
+          {
+            "date": "2014-12-26",
+            "home": "Sunderland",
+            "away": "Hull",
+            "score": "1-3"
+          },
+          {
+            "date": "2014-02-08",
+            "home": "Sunderland",
+            "away": "Hull",
+            "score": "0-2"
+          },
+          {
+            "date": "2013-11-02",
+            "home": "Hull",
+            "away": "Sunderland",
+            "score": "1-0"
+          },
+          {
+            "date": "2010-04-24",
+            "home": "Hull",
+            "away": "Sunderland",
+            "score": "0-1"
+          },
+          {
+            "date": "2009-09-12",
+            "home": "Sunderland",
+            "away": "Hull",
+            "score": "4-1"
+          },
+          {
+            "date": "2009-04-18",
+            "home": "Sunderland",
+            "away": "Hull",
+            "score": "1-0"
+          },
+          {
+            "date": "2008-12-20",
+            "home": "Hull",
+            "away": "Sunderland",
+            "score": "1-4"
+          }
+        ]
+      },
+      "form": {
+        "home": {
+          "last5": [
+            "L",
+            "W",
+            "D",
+            "D",
+            "W"
+          ],
+          "avg_gf": 1.4,
+          "avg_ga": 1.2,
+          "over25_pct": 40,
+          "gg_pct": 40,
+          "avg_corners": 3.0,
+          "avg_cards": 2.3
+        },
+        "away": {
+          "last5": [
+            "L",
+            "D",
+            "L",
+            "W",
+            "W"
+          ],
+          "avg_gf": 1.2,
+          "avg_ga": 1.6,
+          "over25_pct": 40,
+          "gg_pct": 40,
+          "avg_corners": 4.1,
+          "avg_cards": 3.1
+        }
+      },
+      "stats": {
+        "avg_total_corners": 7.1,
+        "avg_total_cards": 5.4,
+        "home_avg_corners": 3.0,
+        "away_avg_corners": 4.1,
+        "home_avg_cards": 2.3,
+        "away_avg_cards": 3.1
+      },
+      "xg": null,
+      "injuries": {
+        "home": [
+          "Nilson Angulo",
+          "Chris Rigg",
+          "Habib Diarra",
+          "Omar Alderete",
+          "Romaine Mundle",
+          "Dayann Methalie",
+          "Thomas Meunier",
+          "Brian Brobbey"
+        ],
+        "away": [
+          "Lucas Gourna-Douath",
+          "Brooke Norton-Cuffy",
+          "Nobel Mendy",
+          "Lewie Coyle",
+          "Elliot Stroud",
+          "Matt Targett",
+          "Oli McBurnie",
+          "Hidemasa Morita"
+        ]
+      },
+      "weather": null,
+      "news": [
+        {
+          "title": "Man Utd beat Sunderland to earn consecutive wins",
+          "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Man Utd beat Sunderland for back-to-back wins",
+          "url": "https://www.bbc.co.uk/sounds/play/p0pwqjvv?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
+      "all_odds": {
+        "betsson": {
+          "2": 4.13,
+          "1": 1.98,
+          "X": 3.29,
+          "Over 2.5": 2.23,
+          "Under 2.5": 1.67
+        },
+        "market_avg": {
+          "1": 1.99,
+          "X": 3.34,
+          "2": 3.98,
+          "Over 2.5": 2.21,
+          "Under 2.5": 1.65
+        }
+      },
+      "bookmakers": {
+        "betsson": {
+          "odds": 1.98,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.99,
+          "url": null
+        },
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Sunderland"
         },
         "pamestoixima": {
           "odds": null,
@@ -1425,7 +2274,7 @@
       "league": "Premier League",
       "home_team": "Leeds United",
       "away_team": "Everton",
-      "home_rank": 6,
+      "home_rank": 5,
       "away_rank": 14,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
@@ -1526,41 +2375,41 @@
         "home": {
           "last5": [
             "W",
-            "L",
-            "L",
             "W",
+            "W",
+            "L",
             "L"
           ],
-          "avg_gf": 1.6,
-          "avg_ga": 1.4,
-          "over25_pct": 60,
-          "gg_pct": 40,
+          "avg_gf": 2.2,
+          "avg_ga": 1.0,
+          "over25_pct": 40,
+          "gg_pct": 20,
           "avg_corners": 5.1,
-          "avg_cards": 1.9
+          "avg_cards": 2.1
         },
         "away": {
           "last5": [
-            "L",
-            "L",
-            "L",
             "D",
-            "L"
+            "L",
+            "L",
+            "L",
+            "D"
           ],
-          "avg_gf": 1.0,
-          "avg_ga": 2.0,
-          "over25_pct": 80,
-          "gg_pct": 80,
-          "avg_corners": 5.5,
-          "avg_cards": 2.2
+          "avg_gf": 0.8,
+          "avg_ga": 1.6,
+          "over25_pct": 60,
+          "gg_pct": 60,
+          "avg_corners": 5.6,
+          "avg_cards": 1.9
         }
       },
       "stats": {
-        "avg_total_corners": 10.6,
-        "avg_total_cards": 4.1,
+        "avg_total_corners": 10.7,
+        "avg_total_cards": 4.0,
         "home_avg_corners": 5.1,
-        "away_avg_corners": 5.5,
-        "home_avg_cards": 1.9,
-        "away_avg_cards": 2.2
+        "away_avg_corners": 5.6,
+        "home_avg_cards": 2.1,
+        "away_avg_cards": 1.9
       },
       "xg": null,
       "injuries": {
@@ -1572,17 +2421,16 @@
           "Christian Noergaard"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 5,
-        "rain_pct": 100,
-        "wind_kmh": 24
-      },
+      "weather": null,
       "news": [
         {
-          "title": "Everton left to rue missed chances in goalless draw against Man City",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
+          "title": "Everton to open talks with Espanyol striker Fernandez",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Everton aiming to have new owners by summer 2027",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -1782,11 +2630,11 @@
         ]
       },
       "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 4,
-        "rain_pct": 5,
-        "wind_kmh": 10
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 6,
+        "rain_pct": 18,
+        "wind_kmh": 9
       },
       "news": [],
       "all_odds": {
@@ -1825,213 +2673,7 @@
       }
     },
     {
-      "id": "2027-01-02-brighton-and-hove-albion-manchester-united-1",
-      "match_date": "2027-01-02",
-      "kickoff_time": "12:30",
-      "league": "Premier League",
-      "home_team": "Brighton and Hove Albion",
-      "away_team": "Manchester United",
-      "home_rank": 3,
-      "away_rank": 17,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
-      "sources": [
-        "Odds Model"
-      ],
-      "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
-      "h2h": {
-        "total": 18,
-        "home_wins": 8,
-        "draws": 0,
-        "away_wins": 10,
-        "over25_count": 13,
-        "gg_count": 10,
-        "ht_over05_count": 13,
-        "ht_total": 18,
-        "same_month_home": null,
-        "suggestions": {
-          "double_chance": "12",
-          "double_chance_hits": "18/18",
-          "ht_over05": "ΝΑΙ",
-          "over25": "ΝΑΙ"
-        },
-        "last_matches": [
-          {
-            "date": "2026-05-24",
-            "home": "Brighton",
-            "away": "Man United",
-            "score": "0-3"
-          },
-          {
-            "date": "2025-10-25",
-            "home": "Man United",
-            "away": "Brighton",
-            "score": "4-2"
-          },
-          {
-            "date": "2025-01-19",
-            "home": "Man United",
-            "away": "Brighton",
-            "score": "1-3"
-          },
-          {
-            "date": "2024-08-24",
-            "home": "Brighton",
-            "away": "Man United",
-            "score": "2-1"
-          },
-          {
-            "date": "2024-05-19",
-            "home": "Brighton",
-            "away": "Man United",
-            "score": "0-2"
-          },
-          {
-            "date": "2023-09-16",
-            "home": "Man United",
-            "away": "Brighton",
-            "score": "1-3"
-          },
-          {
-            "date": "2023-05-04",
-            "home": "Brighton",
-            "away": "Man United",
-            "score": "1-0"
-          },
-          {
-            "date": "2022-08-07",
-            "home": "Man United",
-            "away": "Brighton",
-            "score": "1-2"
-          },
-          {
-            "date": "2022-05-07",
-            "home": "Brighton",
-            "away": "Man United",
-            "score": "4-0"
-          },
-          {
-            "date": "2022-02-15",
-            "home": "Man United",
-            "away": "Brighton",
-            "score": "2-0"
-          }
-        ]
-      },
-      "form": {
-        "home": {
-          "last5": [
-            "W",
-            "W",
-            "W",
-            "D",
-            "D"
-          ],
-          "avg_gf": 2.0,
-          "avg_ga": 0.2,
-          "over25_pct": 60,
-          "gg_pct": 20,
-          "avg_corners": 5.3,
-          "avg_cards": 2.6
-        },
-        "away": {
-          "last5": [
-            "W",
-            "L",
-            "L",
-            "W",
-            "L"
-          ],
-          "avg_gf": 1.8,
-          "avg_ga": 1.6,
-          "over25_pct": 80,
-          "gg_pct": 80,
-          "avg_corners": 6.0,
-          "avg_cards": 2.5
-        }
-      },
-      "stats": {
-        "avg_total_corners": 11.3,
-        "avg_total_cards": 5.1,
-        "home_avg_corners": 5.3,
-        "away_avg_corners": 6.0,
-        "home_avg_cards": 2.6,
-        "away_avg_cards": 2.5
-      },
-      "xg": null,
-      "injuries": {
-        "home": [
-          "Lewis Dunk",
-          "Zadok Yohanna",
-          "Stefanos Tzimas",
-          "Kaoru Mitoma",
-          "M. Junior Yalcouye",
-          "Evan Ferguson"
-        ],
-        "away": [
-          "Matheus Cunha",
-          "Leny Yoro",
-          "Benjamin Sesko",
-          "Manuel Ugarte"
-        ]
-      },
-      "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 4,
-        "rain_pct": 4,
-        "wind_kmh": 16
-      },
-      "news": [
-        {
-          "title": "Man Utd beat Sunderland to earn consecutive wins",
-          "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "title": "Why Man Utd's January agenda hangs on Rashford's future",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        }
-      ],
-      "all_odds": {
-        "betsson": {
-          "1": 1.8,
-          "2": 4.08,
-          "X": 3.99,
-          "Over 2.5": 1.51,
-          "Under 2.5": 2.6
-        },
-        "market_avg": {
-          "1": 1.81,
-          "X": 4.05,
-          "2": 3.93,
-          "Over 2.5": 1.5,
-          "Under 2.5": 2.59
-        }
-      },
-      "bookmakers": {
-        "betsson": {
-          "odds": 1.8,
-          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
-        },
-        "market_avg": {
-          "odds": 1.81,
-          "url": null
-        },
-        "stoiximan": {
-          "odds": null,
-          "url": "https://www.stoiximan.gr/search/?q=Brighton+and+Hove+Albion"
-        },
-        "pamestoixima": {
-          "odds": null,
-          "url": "https://www.pamestoixima.gr/sports/football"
-        }
-      }
-    },
-    {
-      "id": "2027-01-02-dundee-fc-dundee-united-2",
+      "id": "2027-01-02-dundee-fc-dundee-united-over-25",
       "match_date": "2027-01-02",
       "kickoff_time": "12:30",
       "league": "Scottish Premiership",
@@ -2039,13 +2681,13 @@
       "away_team": "Dundee United",
       "home_rank": 4,
       "away_rank": 4,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "2",
+      "market": "Over/Under 2.5",
+      "pick": "Over 2.5",
       "sources": [
-        "Statarea"
+        "Odds Model"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
       "h2h": {
         "total": 22,
         "home_wins": 8,
@@ -2137,57 +2779,62 @@
       "form": {
         "home": {
           "last5": [
-            "W",
-            "W",
-            "W",
             "L",
-            "L"
+            "L",
+            "W",
+            "W",
+            "W"
           ],
-          "avg_gf": 1.0,
-          "avg_ga": 1.2,
-          "over25_pct": 20,
-          "gg_pct": 20,
-          "avg_corners": 5.1,
-          "avg_cards": 1.1
+          "avg_gf": 1.2,
+          "avg_ga": 1.4,
+          "over25_pct": 60,
+          "gg_pct": 40,
+          "avg_corners": 5.4,
+          "avg_cards": 1.3
         },
         "away": {
           "last5": [
-            "W",
-            "W",
-            "W",
             "L",
-            "L"
+            "L",
+            "W",
+            "W",
+            "W"
           ],
-          "avg_gf": 1.0,
-          "avg_ga": 1.2,
-          "over25_pct": 20,
-          "gg_pct": 20,
-          "avg_corners": 5.1,
-          "avg_cards": 1.1
+          "avg_gf": 1.2,
+          "avg_ga": 1.4,
+          "over25_pct": 60,
+          "gg_pct": 40,
+          "avg_corners": 5.4,
+          "avg_cards": 1.3
         }
       },
       "stats": {
-        "avg_total_corners": 10.2,
-        "avg_total_cards": 2.2,
-        "home_avg_corners": 5.1,
-        "away_avg_corners": 5.1,
-        "home_avg_cards": 1.1,
-        "away_avg_cards": 1.1
+        "avg_total_corners": 10.8,
+        "avg_total_cards": 2.6,
+        "home_avg_corners": 5.4,
+        "away_avg_corners": 5.4,
+        "home_avg_cards": 1.3,
+        "away_avg_cards": 1.3
       },
       "xg": null,
       "injuries": null,
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 2,
-        "rain_pct": 19,
-        "wind_kmh": 10
+        "temp_c": 4,
+        "rain_pct": 44,
+        "wind_kmh": 12
       },
       "news": [
         {
           "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
           "url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
+        },
+        {
+          "title": "Confusion at Ibrox! Dundee goalkeeper dismissed after drop-ball incident!",
+          "url": "https://www.skysports.com/watch/video/13628796/rangers-vs-dundee-confusion-at-ibrox-dundee-goalkeeper-owen-goodman-dismissed-after-drop-ball-incident",
+          "source": "Sky Sports"
         }
       ],
       "all_odds": {
@@ -2208,11 +2855,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 2.22,
+          "odds": 1.65,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 2.22,
+          "odds": 1.62,
           "url": null
         },
         "stoiximan": {
@@ -2392,11 +3039,22 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 10,
-        "rain_pct": 53,
-        "wind_kmh": 24
+        "temp_c": 11,
+        "rain_pct": 23,
+        "wind_kmh": 22
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "2": 1.68,
@@ -2597,11 +3255,11 @@
         ]
       },
       "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 4,
-        "rain_pct": 5,
-        "wind_kmh": 10
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 6,
+        "rain_pct": 18,
+        "wind_kmh": 9
       },
       "news": [],
       "all_odds": {
@@ -2759,13 +3417,7 @@
           "Mattia Compagnon"
         ]
       },
-      "weather": {
-        "icon": "🌫️",
-        "desc": "Ομίχλη",
-        "temp_c": 6,
-        "rain_pct": 5,
-        "wind_kmh": 6
-      },
+      "weather": null,
       "news": [],
       "all_odds": {
         "betsson": {
@@ -2803,366 +3455,6 @@
       }
     },
     {
-      "id": "2027-01-02-arsenal-ipswich-town-1",
-      "match_date": "2027-01-02",
-      "kickoff_time": "15:00",
-      "league": "Premier League",
-      "home_team": "Arsenal",
-      "away_team": "Ipswich Town",
-      "home_rank": 1,
-      "away_rank": 20,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
-      "sources": [
-        "Odds Model"
-      ],
-      "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
-      "h2h": {
-        "total": 2,
-        "home_wins": 2,
-        "draws": 0,
-        "away_wins": 0,
-        "over25_count": 1,
-        "gg_count": 0,
-        "ht_over05_count": 2,
-        "ht_total": 2,
-        "same_month_home": null,
-        "suggestions": {
-          "double_chance": "1X",
-          "double_chance_hits": "2/2",
-          "ht_over05": "ΝΑΙ",
-          "over25": "ΟΧΙ"
-        },
-        "last_matches": [
-          {
-            "date": "2025-04-20",
-            "home": "Ipswich",
-            "away": "Arsenal",
-            "score": "0-4"
-          },
-          {
-            "date": "2024-12-27",
-            "home": "Arsenal",
-            "away": "Ipswich",
-            "score": "1-0"
-          }
-        ]
-      },
-      "form": {
-        "home": {
-          "last5": [
-            "D",
-            "W",
-            "W",
-            "D",
-            "D"
-          ],
-          "avg_gf": 2.0,
-          "avg_ga": 1.2,
-          "over25_pct": 40,
-          "gg_pct": 100,
-          "avg_corners": 5.6,
-          "avg_cards": 2.2
-        },
-        "away": {
-          "last5": [
-            "D",
-            "L",
-            "L",
-            "L",
-            "L"
-          ],
-          "avg_gf": 0.2,
-          "avg_ga": 2.2,
-          "over25_pct": 60,
-          "gg_pct": 20,
-          "avg_corners": 3.2,
-          "avg_cards": 2.1
-        }
-      },
-      "stats": {
-        "avg_total_corners": 8.8,
-        "avg_total_cards": 4.3,
-        "home_avg_corners": 5.6,
-        "away_avg_corners": 3.2,
-        "home_avg_cards": 2.2,
-        "away_avg_cards": 2.1
-      },
-      "xg": null,
-      "injuries": {
-        "home": [
-          "Kepa Arrizabalaga",
-          "Bukayo Saka"
-        ],
-        "away": [
-          "Exequiel Palacios"
-        ]
-      },
-      "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 4,
-        "rain_pct": 4,
-        "wind_kmh": 16
-      },
-      "news": [
-        {
-          "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        }
-      ],
-      "all_odds": {
-        "betsson": {
-          "1": 1.15,
-          "2": 16.46,
-          "X": 7.97,
-          "Over 2.5": 1.41,
-          "Under 2.5": 2.95
-        },
-        "market_avg": {
-          "1": 1.17,
-          "X": 7.75,
-          "2": 15.14,
-          "Over 2.5": 1.4,
-          "Under 2.5": 2.94
-        }
-      },
-      "bookmakers": {
-        "betsson": {
-          "odds": 1.15,
-          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
-        },
-        "market_avg": {
-          "odds": 1.17,
-          "url": null
-        },
-        "stoiximan": {
-          "odds": null,
-          "url": "https://www.stoiximan.gr/search/?q=Arsenal"
-        },
-        "pamestoixima": {
-          "odds": null,
-          "url": "https://www.pamestoixima.gr/sports/football"
-        }
-      }
-    },
-    {
-      "id": "2027-01-02-brentford-crystal-palace-1",
-      "match_date": "2027-01-02",
-      "kickoff_time": "15:00",
-      "league": "Premier League",
-      "home_team": "Brentford",
-      "away_team": "Crystal Palace",
-      "home_rank": 7,
-      "away_rank": 19,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
-      "sources": [
-        "Odds Model"
-      ],
-      "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
-      "h2h": {
-        "total": 10,
-        "home_wins": 2,
-        "draws": 6,
-        "away_wins": 2,
-        "over25_count": 4,
-        "gg_count": 7,
-        "ht_over05_count": 5,
-        "ht_total": 10,
-        "same_month_home": null,
-        "suggestions": {
-          "double_chance": "1X",
-          "double_chance_hits": "8/10",
-          "ht_over05": "ΟΧΙ",
-          "over25": "ΟΧΙ"
-        },
-        "last_matches": [
-          {
-            "date": "2026-05-17",
-            "home": "Brentford",
-            "away": "Crystal Palace",
-            "score": "2-2"
-          },
-          {
-            "date": "2025-11-01",
-            "home": "Crystal Palace",
-            "away": "Brentford",
-            "score": "2-0"
-          },
-          {
-            "date": "2025-01-26",
-            "home": "Crystal Palace",
-            "away": "Brentford",
-            "score": "1-2"
-          },
-          {
-            "date": "2024-08-18",
-            "home": "Brentford",
-            "away": "Crystal Palace",
-            "score": "2-1"
-          },
-          {
-            "date": "2023-12-30",
-            "home": "Crystal Palace",
-            "away": "Brentford",
-            "score": "3-1"
-          },
-          {
-            "date": "2023-08-26",
-            "home": "Brentford",
-            "away": "Crystal Palace",
-            "score": "1-1"
-          },
-          {
-            "date": "2023-02-18",
-            "home": "Brentford",
-            "away": "Crystal Palace",
-            "score": "1-1"
-          },
-          {
-            "date": "2022-08-30",
-            "home": "Crystal Palace",
-            "away": "Brentford",
-            "score": "1-1"
-          },
-          {
-            "date": "2022-02-12",
-            "home": "Brentford",
-            "away": "Crystal Palace",
-            "score": "0-0"
-          },
-          {
-            "date": "2021-08-21",
-            "home": "Crystal Palace",
-            "away": "Brentford",
-            "score": "0-0"
-          }
-        ]
-      },
-      "form": {
-        "home": {
-          "last5": [
-            "D",
-            "L",
-            "W",
-            "D",
-            "D"
-          ],
-          "avg_gf": 1.0,
-          "avg_ga": 1.2,
-          "over25_pct": 20,
-          "gg_pct": 60,
-          "avg_corners": 4.1,
-          "avg_cards": 0.8
-        },
-        "away": {
-          "last5": [
-            "D",
-            "D",
-            "W",
-            "D",
-            "L"
-          ],
-          "avg_gf": 1.8,
-          "avg_ga": 1.8,
-          "over25_pct": 80,
-          "gg_pct": 100,
-          "avg_corners": 2.6,
-          "avg_cards": 2.4
-        }
-      },
-      "stats": {
-        "avg_total_corners": 6.7,
-        "avg_total_cards": 3.2,
-        "home_avg_corners": 4.1,
-        "away_avg_corners": 2.6,
-        "home_avg_cards": 0.8,
-        "away_avg_cards": 2.4
-      },
-      "xg": null,
-      "injuries": {
-        "home": [
-          "Nathan Collins",
-          "Callum Wilson",
-          "Aaron Hickey",
-          "Jannik Schuster",
-          "Benjamin Arthur",
-          "Rico Henry",
-          "Jayden Meghoma"
-        ],
-        "away": [
-          "Ben Chilwell",
-          "Jean-Philippe Mateta",
-          "C. Oumar Doucoure",
-          "Ismaila Sarr",
-          "Quinten Timber",
-          "Chadi Riad"
-        ]
-      },
-      "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 4,
-        "rain_pct": 4,
-        "wind_kmh": 16
-      },
-      "news": [
-        {
-          "title": "Brentford get back to winning ways after beating Coventry",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        }
-      ],
-      "all_odds": {
-        "betsson": {
-          "1": 1.6,
-          "2": 5.22,
-          "X": 4.26,
-          "Over 2.5": 1.56,
-          "Under 2.5": 2.45
-        },
-        "market_avg": {
-          "1": 1.62,
-          "X": 4.23,
-          "2": 5.02,
-          "Over 2.5": 1.57,
-          "Under 2.5": 2.38
-        }
-      },
-      "bookmakers": {
-        "betsson": {
-          "odds": 1.6,
-          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
-        },
-        "market_avg": {
-          "odds": 1.62,
-          "url": null
-        },
-        "stoiximan": {
-          "odds": null,
-          "url": "https://www.stoiximan.gr/search/?q=Brentford"
-        },
-        "pamestoixima": {
-          "odds": null,
-          "url": "https://www.pamestoixima.gr/sports/football"
-        }
-      }
-    },
-    {
       "id": "2027-01-02-liverpool-coventry-city-1",
       "match_date": "2027-01-02",
       "kickoff_time": "15:00",
@@ -3170,7 +3462,7 @@
       "home_team": "Liverpool",
       "away_team": "Coventry City",
       "home_rank": 4,
-      "away_rank": 16,
+      "away_rank": 17,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -3182,54 +3474,57 @@
       "form": {
         "home": {
           "last5": [
+            "W",
             "D",
             "W",
             "D",
-            "L",
-            "W"
+            "L"
           ],
-          "avg_gf": 1.0,
-          "avg_ga": 1.2,
+          "avg_gf": 1.6,
+          "avg_ga": 1.4,
           "over25_pct": 60,
           "gg_pct": 60,
-          "avg_corners": 7.9,
-          "avg_cards": 2.3
+          "avg_corners": 8.0,
+          "avg_cards": 2.5
         },
         "away": {
           "last5": [
             "L",
+            "L",
             "D",
             "L",
-            "L",
-            "W"
+            "L"
           ],
-          "avg_gf": 1.0,
-          "avg_ga": 2.6,
-          "over25_pct": 60,
-          "gg_pct": 60,
-          "avg_corners": 3.8,
-          "avg_cards": 1.2
+          "avg_gf": 0.8,
+          "avg_ga": 3.2,
+          "over25_pct": 80,
+          "gg_pct": 80,
+          "avg_corners": 3.6,
+          "avg_cards": 1.5
         }
       },
       "stats": {
-        "avg_total_corners": 11.7,
-        "avg_total_cards": 3.5,
-        "home_avg_corners": 7.9,
-        "away_avg_corners": 3.8,
-        "home_avg_cards": 2.3,
-        "away_avg_cards": 1.2
+        "avg_total_corners": 11.6,
+        "avg_total_cards": 4.0,
+        "home_avg_corners": 8.0,
+        "away_avg_corners": 3.6,
+        "home_avg_cards": 2.5,
+        "away_avg_cards": 1.5
       },
       "xg": null,
       "injuries": {
         "home": [
           "Milos Kerkez",
+          "Vitezslav Jaros",
+          "Ryan Gravenberch",
+          "Victor Munoz",
           "Cody Gakpo",
-          "Conor Bradley",
-          "Hugo Ekitike",
-          "Wataru Endo",
-          "Vitezslav Jaros"
+          "Virgil van Dijk",
+          "Bradley Barcola",
+          "Conor Bradley"
         ],
         "away": [
+          "Frank Onyeka",
           "Caleb Yirenkyi",
           "Haji Wright",
           "Miguel Angel Brau",
@@ -3237,22 +3532,16 @@
           "Josh Eccles"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 5,
-        "rain_pct": 71,
-        "wind_kmh": 28
-      },
+      "weather": null,
       "news": [
         {
-          "title": "Liverpool score five as they fight back to beat 10-man Villa",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
+          "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         },
         {
-          "title": "Brentford get back to winning ways after beating Coventry",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
+          "title": "Liverpool score five as they fight back to beat 10-man Villa",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -3292,405 +3581,6 @@
       }
     },
     {
-      "id": "2027-01-02-nottingham-forest-fulham-1",
-      "match_date": "2027-01-02",
-      "kickoff_time": "15:00",
-      "league": "Premier League",
-      "home_team": "Nottingham Forest",
-      "away_team": "Fulham",
-      "home_rank": 13,
-      "away_rank": 18,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
-      "sources": [
-        "Odds Model"
-      ],
-      "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
-      "h2h": {
-        "total": 8,
-        "home_wins": 1,
-        "draws": 1,
-        "away_wins": 6,
-        "over25_count": 4,
-        "gg_count": 3,
-        "ht_over05_count": 6,
-        "ht_total": 8,
-        "same_month_home": null,
-        "suggestions": {
-          "double_chance": "X2",
-          "double_chance_hits": "7/8",
-          "ht_over05": "ΝΑΙ",
-          "over25": "ΟΧΙ"
-        },
-        "last_matches": [
-          {
-            "date": "2026-03-15",
-            "home": "Nott'm Forest",
-            "away": "Fulham",
-            "score": "0-0"
-          },
-          {
-            "date": "2025-12-22",
-            "home": "Fulham",
-            "away": "Nott'm Forest",
-            "score": "1-0"
-          },
-          {
-            "date": "2025-02-15",
-            "home": "Fulham",
-            "away": "Nott'm Forest",
-            "score": "2-1"
-          },
-          {
-            "date": "2024-09-28",
-            "home": "Nott'm Forest",
-            "away": "Fulham",
-            "score": "0-1"
-          },
-          {
-            "date": "2024-04-02",
-            "home": "Nott'm Forest",
-            "away": "Fulham",
-            "score": "3-1"
-          },
-          {
-            "date": "2023-12-06",
-            "home": "Fulham",
-            "away": "Nott'm Forest",
-            "score": "5-0"
-          },
-          {
-            "date": "2023-02-11",
-            "home": "Fulham",
-            "away": "Nott'm Forest",
-            "score": "2-0"
-          },
-          {
-            "date": "2022-09-16",
-            "home": "Nott'm Forest",
-            "away": "Fulham",
-            "score": "2-3"
-          }
-        ]
-      },
-      "form": {
-        "home": {
-          "last5": [
-            "L",
-            "W",
-            "D",
-            "D",
-            "D"
-          ],
-          "avg_gf": 1.0,
-          "avg_ga": 1.2,
-          "over25_pct": 40,
-          "gg_pct": 60,
-          "avg_corners": 3.2,
-          "avg_cards": 1.8
-        },
-        "away": {
-          "last5": [
-            "L",
-            "L",
-            "L",
-            "D",
-            "D"
-          ],
-          "avg_gf": 0.6,
-          "avg_ga": 2.4,
-          "over25_pct": 60,
-          "gg_pct": 40,
-          "avg_corners": 4.4,
-          "avg_cards": 2.3
-        }
-      },
-      "stats": {
-        "avg_total_corners": 7.6,
-        "avg_total_cards": 4.1,
-        "home_avg_corners": 3.2,
-        "away_avg_corners": 4.4,
-        "home_avg_cards": 1.8,
-        "away_avg_cards": 2.3
-      },
-      "xg": null,
-      "injuries": {
-        "home": [
-          "Nicolo Savona"
-        ],
-        "away": [
-          "Joshua King",
-          "Ryan Sessegnon",
-          "Oscar Bobb",
-          "Benjamin Lecomte"
-        ]
-      },
-      "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 4,
-        "rain_pct": 4,
-        "wind_kmh": 16
-      },
-      "news": [
-        {
-          "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "title": "Nottingham Forest fight back to snatch draw against Newcastle",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        }
-      ],
-      "all_odds": {
-        "betsson": {
-          "2": 4.22,
-          "1": 1.9,
-          "X": 3.48,
-          "Over 2.5": 2.0,
-          "Under 2.5": 1.83
-        },
-        "market_avg": {
-          "1": 1.89,
-          "X": 3.52,
-          "2": 4.14,
-          "Over 2.5": 1.98,
-          "Under 2.5": 1.81
-        }
-      },
-      "bookmakers": {
-        "betsson": {
-          "odds": 1.9,
-          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
-        },
-        "market_avg": {
-          "odds": 1.89,
-          "url": null
-        },
-        "stoiximan": {
-          "odds": null,
-          "url": "https://www.stoiximan.gr/search/?q=Nottingham+Forest"
-        },
-        "pamestoixima": {
-          "odds": null,
-          "url": "https://www.pamestoixima.gr/sports/football"
-        }
-      }
-    },
-    {
-      "id": "2027-01-02-sunderland-hull-city-1",
-      "match_date": "2027-01-02",
-      "kickoff_time": "15:00",
-      "league": "Premier League",
-      "home_team": "Sunderland",
-      "away_team": "Hull City",
-      "home_rank": 15,
-      "away_rank": 9,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
-      "sources": [
-        "Odds Model"
-      ],
-      "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
-      "h2h": {
-        "total": 10,
-        "home_wins": 6,
-        "draws": 1,
-        "away_wins": 3,
-        "over25_count": 4,
-        "gg_count": 4,
-        "ht_over05_count": 9,
-        "ht_total": 10,
-        "same_month_home": null,
-        "suggestions": {
-          "double_chance": "12",
-          "double_chance_hits": "9/10",
-          "ht_over05": "ΝΑΙ",
-          "over25": "ΟΧΙ"
-        },
-        "last_matches": [
-          {
-            "date": "2017-05-06",
-            "home": "Hull",
-            "away": "Sunderland",
-            "score": "0-2"
-          },
-          {
-            "date": "2016-11-19",
-            "home": "Sunderland",
-            "away": "Hull",
-            "score": "3-0"
-          },
-          {
-            "date": "2015-03-03",
-            "home": "Hull",
-            "away": "Sunderland",
-            "score": "1-1"
-          },
-          {
-            "date": "2014-12-26",
-            "home": "Sunderland",
-            "away": "Hull",
-            "score": "1-3"
-          },
-          {
-            "date": "2014-02-08",
-            "home": "Sunderland",
-            "away": "Hull",
-            "score": "0-2"
-          },
-          {
-            "date": "2013-11-02",
-            "home": "Hull",
-            "away": "Sunderland",
-            "score": "1-0"
-          },
-          {
-            "date": "2010-04-24",
-            "home": "Hull",
-            "away": "Sunderland",
-            "score": "0-1"
-          },
-          {
-            "date": "2009-09-12",
-            "home": "Sunderland",
-            "away": "Hull",
-            "score": "4-1"
-          },
-          {
-            "date": "2009-04-18",
-            "home": "Sunderland",
-            "away": "Hull",
-            "score": "1-0"
-          },
-          {
-            "date": "2008-12-20",
-            "home": "Hull",
-            "away": "Sunderland",
-            "score": "1-4"
-          }
-        ]
-      },
-      "form": {
-        "home": {
-          "last5": [
-            "W",
-            "D",
-            "D",
-            "W",
-            "L"
-          ],
-          "avg_gf": 1.6,
-          "avg_ga": 1.2,
-          "over25_pct": 60,
-          "gg_pct": 60,
-          "avg_corners": 2.9,
-          "avg_cards": 2.2
-        },
-        "away": {
-          "last5": [
-            "D",
-            "L",
-            "W",
-            "W",
-            "D"
-          ],
-          "avg_gf": 1.4,
-          "avg_ga": 0.8,
-          "over25_pct": 20,
-          "gg_pct": 60,
-          "avg_corners": 4.4,
-          "avg_cards": 2.8
-        }
-      },
-      "stats": {
-        "avg_total_corners": 7.3,
-        "avg_total_cards": 5.0,
-        "home_avg_corners": 2.9,
-        "away_avg_corners": 4.4,
-        "home_avg_cards": 2.2,
-        "away_avg_cards": 2.8
-      },
-      "xg": null,
-      "injuries": {
-        "home": [
-          "Nilson Angulo",
-          "Thomas Meunier",
-          "Brian Brobbey",
-          "Granit Xhaka",
-          "Chemsdine Talbi",
-          "Alan Browne"
-        ],
-        "away": [
-          "Lucas Gourna-Douath",
-          "Brooke Norton-Cuffy",
-          "Nobel Mendy",
-          "Lewie Coyle",
-          "Elliot Stroud",
-          "Matt Targett",
-          "Oli McBurnie",
-          "Hidemasa Morita"
-        ]
-      },
-      "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 4,
-        "rain_pct": 4,
-        "wind_kmh": 16
-      },
-      "news": [
-        {
-          "title": "Man Utd beat Sunderland to earn consecutive wins",
-          "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "title": "Man Utd beat Sunderland for back-to-back wins",
-          "url": "https://www.bbc.co.uk/sounds/play/p0pwqjvv?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        }
-      ],
-      "all_odds": {
-        "betsson": {
-          "2": 4.13,
-          "1": 1.98,
-          "X": 3.29,
-          "Over 2.5": 2.23,
-          "Under 2.5": 1.67
-        },
-        "market_avg": {
-          "1": 1.99,
-          "X": 3.34,
-          "2": 3.98,
-          "Over 2.5": 2.21,
-          "Under 2.5": 1.65
-        }
-      },
-      "bookmakers": {
-        "betsson": {
-          "odds": 1.98,
-          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
-        },
-        "market_avg": {
-          "odds": 1.99,
-          "url": null
-        },
-        "stoiximan": {
-          "odds": null,
-          "url": "https://www.stoiximan.gr/search/?q=Sunderland"
-        },
-        "pamestoixima": {
-          "odds": null,
-          "url": "https://www.pamestoixima.gr/sports/football"
-        }
-      }
-    },
-    {
       "id": "2027-01-02-falkirk-f-c-hibernian-over-25",
       "match_date": "2027-01-02",
       "kickoff_time": "15:00",
@@ -3698,7 +3588,7 @@
       "home_team": "Falkirk F.C.",
       "away_team": "Hibernian",
       "home_rank": 5,
-      "away_rank": 11,
+      "away_rank": 10,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -3798,63 +3688,52 @@
         "home": {
           "last5": [
             "L",
-            "D",
-            "D",
             "L",
-            "D"
+            "D",
+            "D",
+            "L"
           ],
           "avg_gf": 0.6,
-          "avg_ga": 1.0,
-          "over25_pct": 20,
+          "avg_ga": 1.2,
+          "over25_pct": 40,
           "gg_pct": 40,
           "avg_corners": 3.6,
-          "avg_cards": 2.7
+          "avg_cards": 2.4
         },
         "away": {
           "last5": [
+            "W",
             "L",
             "D",
             "L",
-            "W",
-            "L"
+            "W"
           ],
-          "avg_gf": 1.0,
-          "avg_ga": 1.8,
-          "over25_pct": 80,
+          "avg_gf": 1.2,
+          "avg_ga": 1.2,
+          "over25_pct": 60,
           "gg_pct": 60,
-          "avg_corners": 4.8,
-          "avg_cards": 2.3
+          "avg_corners": 4.9,
+          "avg_cards": 2.1
         }
       },
       "stats": {
-        "avg_total_corners": 8.4,
-        "avg_total_cards": 5.0,
+        "avg_total_corners": 8.5,
+        "avg_total_cards": 4.5,
         "home_avg_corners": 3.6,
-        "away_avg_corners": 4.8,
-        "home_avg_cards": 2.7,
-        "away_avg_cards": 2.3
+        "away_avg_corners": 4.9,
+        "home_avg_cards": 2.4,
+        "away_avg_cards": 2.1
       },
       "xg": null,
       "injuries": null,
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 2,
-        "rain_pct": 19,
-        "wind_kmh": 10
+        "temp_c": 4,
+        "rain_pct": 44,
+        "wind_kmh": 12
       },
-      "news": [
-        {
-          "title": "Kilmarnock 2-1 Falkirk",
-          "url": "https://www.skysports.com/watch/video/13628809/kilmarnock-2-1-falkirk-scottish-premiership-highlights",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Kilmarnock off the bottom as Hugill's double sees off Falkirk",
-          "url": "https://www.skysports.com/football/kilmarnock-vs-falkirk/report/558456",
-          "source": "Sky Sports"
-        }
-      ],
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 2.95,
@@ -3898,7 +3777,7 @@
       "home_team": "Hearts",
       "away_team": "Kilmarnock",
       "home_rank": 3,
-      "away_rank": 12,
+      "away_rank": 11,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -3997,64 +3876,53 @@
       "form": {
         "home": {
           "last5": [
+            "D",
             "W",
             "L",
-            "W",
             "W",
             "W"
           ],
-          "avg_gf": 2.8,
-          "avg_ga": 1.0,
-          "over25_pct": 80,
-          "gg_pct": 40,
-          "avg_corners": 5.4,
-          "avg_cards": 2.5
+          "avg_gf": 2.0,
+          "avg_ga": 0.8,
+          "over25_pct": 60,
+          "gg_pct": 20,
+          "avg_corners": 5.6,
+          "avg_cards": 2.1
         },
         "away": {
           "last5": [
+            "W",
             "L",
             "L",
             "W",
-            "W",
-            "L"
+            "W"
           ],
-          "avg_gf": 1.2,
-          "avg_ga": 1.6,
+          "avg_gf": 1.4,
+          "avg_ga": 1.4,
           "over25_pct": 60,
           "gg_pct": 60,
-          "avg_corners": 5.5,
-          "avg_cards": 2.3
+          "avg_corners": 5.4,
+          "avg_cards": 2.4
         }
       },
       "stats": {
-        "avg_total_corners": 10.9,
-        "avg_total_cards": 4.8,
-        "home_avg_corners": 5.4,
-        "away_avg_corners": 5.5,
-        "home_avg_cards": 2.5,
-        "away_avg_cards": 2.3
+        "avg_total_corners": 11.0,
+        "avg_total_cards": 4.5,
+        "home_avg_corners": 5.6,
+        "away_avg_corners": 5.4,
+        "home_avg_cards": 2.1,
+        "away_avg_cards": 2.4
       },
       "xg": null,
       "injuries": null,
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 2,
-        "rain_pct": 19,
-        "wind_kmh": 10
+        "temp_c": 4,
+        "rain_pct": 44,
+        "wind_kmh": 12
       },
-      "news": [
-        {
-          "title": "Reus saves last-gasp penalty as Hearts hold on for point at St Johnstone",
-          "url": "https://www.skysports.com/football/st-johnstone-vs-hearts/report/558458",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Kilmarnock 2-1 Falkirk",
-          "url": "https://www.skysports.com/watch/video/13628809/kilmarnock-2-1-falkirk-scottish-premiership-highlights",
-          "source": "Sky Sports"
-        }
-      ],
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 1.31,
@@ -4198,63 +4066,52 @@
         "home": {
           "last5": [
             "D",
+            "D",
             "W",
             "L",
-            "L",
-            "D"
+            "L"
           ],
           "avg_gf": 0.8,
           "avg_ga": 1.2,
           "over25_pct": 20,
           "gg_pct": 40,
-          "avg_corners": 5.7,
-          "avg_cards": 1.9
+          "avg_corners": 5.3,
+          "avg_cards": 1.8
         },
         "away": {
           "last5": [
+            "D",
             "L",
             "D",
             "L",
-            "L",
-            "W"
+            "L"
           ],
-          "avg_gf": 2.6,
-          "avg_ga": 3.2,
-          "over25_pct": 100,
-          "gg_pct": 100,
+          "avg_gf": 1.2,
+          "avg_ga": 2.8,
+          "over25_pct": 80,
+          "gg_pct": 80,
           "avg_corners": 4.2,
-          "avg_cards": 1.7
+          "avg_cards": 1.8
         }
       },
       "stats": {
-        "avg_total_corners": 9.9,
+        "avg_total_corners": 9.5,
         "avg_total_cards": 3.6,
-        "home_avg_corners": 5.7,
+        "home_avg_corners": 5.3,
         "away_avg_corners": 4.2,
-        "home_avg_cards": 1.9,
-        "away_avg_cards": 1.7
+        "home_avg_cards": 1.8,
+        "away_avg_cards": 1.8
       },
       "xg": null,
       "injuries": null,
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 2,
-        "rain_pct": 19,
-        "wind_kmh": 10
+        "temp_c": 4,
+        "rain_pct": 44,
+        "wind_kmh": 12
       },
-      "news": [
-        {
-          "title": "Motherwell hold off Aberdeen after Fadinger red card to earn a point",
-          "url": "https://www.skysports.com/football/aberdeen-vs-motherwell/report/558453",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Reus saves last-gasp penalty as Hearts hold on for point at St Johnstone",
-          "url": "https://www.skysports.com/football/st-johnstone-vs-hearts/report/558458",
-          "source": "Sky Sports"
-        }
-      ],
+      "news": [],
       "all_odds": {
         "betsson": {
           "1": 1.98,
@@ -4453,9 +4310,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 10,
-        "rain_pct": 53,
-        "wind_kmh": 24
+        "temp_c": 11,
+        "rain_pct": 23,
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -4644,11 +4501,11 @@
         ]
       },
       "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 6,
-        "rain_pct": 28,
-        "wind_kmh": 11
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 8,
+        "rain_pct": 18,
+        "wind_kmh": 12
       },
       "news": [],
       "all_odds": {
@@ -4866,21 +4723,21 @@
       }
     },
     {
-      "id": "2027-01-02-bournemouth-aston-villa-over-25",
+      "id": "2027-01-02-bournemouth-aston-villa-1",
       "match_date": "2027-01-02",
       "kickoff_time": "17:30",
       "league": "Premier League",
       "home_team": "Bournemouth",
       "away_team": "Aston Villa",
-      "home_rank": 12,
-      "away_rank": 5,
-      "market": "Over/Under 2.5",
-      "pick": "Over 2.5",
+      "home_rank": 10,
+      "away_rank": 8,
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
       "sources": [
-        "Odds Model"
+        "FreeSuperTips"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (FreeSuperTips) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 12,
         "home_wins": 4,
@@ -4963,69 +4820,73 @@
       "form": {
         "home": {
           "last5": [
+            "W",
             "L",
             "D",
             "L",
-            "L",
-            "D"
+            "L"
           ],
-          "avg_gf": 0.4,
+          "avg_gf": 0.8,
           "avg_ga": 1.6,
           "over25_pct": 20,
           "gg_pct": 40,
-          "avg_corners": 6.1,
-          "avg_cards": 1.8
+          "avg_corners": 6.4,
+          "avg_cards": 1.9
         },
         "away": {
           "last5": [
+            "L",
             "W",
             "W",
             "W",
-            "D",
-            "W"
+            "D"
           ],
           "avg_gf": 3.0,
-          "avg_ga": 0.8,
+          "avg_ga": 1.6,
           "over25_pct": 60,
           "gg_pct": 40,
-          "avg_corners": 5.8,
-          "avg_cards": 2.7
+          "avg_corners": 6.3,
+          "avg_cards": 2.5
         }
       },
       "stats": {
-        "avg_total_corners": 11.9,
-        "avg_total_cards": 4.5,
-        "home_avg_corners": 6.1,
-        "away_avg_corners": 5.8,
-        "home_avg_cards": 1.8,
-        "away_avg_cards": 2.7
+        "avg_total_corners": 12.7,
+        "avg_total_cards": 4.4,
+        "home_avg_corners": 6.4,
+        "away_avg_corners": 6.3,
+        "home_avg_cards": 1.9,
+        "away_avg_cards": 2.5
       },
       "xg": null,
       "injuries": {
         "home": [
+          "Ryan Christie",
           "Adrien Truffert",
+          "Julian Araujo",
+          "Amine Adli",
+          "James Hill",
+          "Ben Gannon-Doak",
           "Juanlu Sanchez",
-          "Romain Faivre",
-          "Alex Toth"
+          "Romain Faivre"
         ],
         "away": [
+          "Tyrone Mings",
           "Joao Gomes",
           "V. Nilsson Lindeloef",
           "Leon Goretzka",
           "Amadou Onana"
         ]
       },
-      "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 4,
-        "rain_pct": 4,
-        "wind_kmh": 16
-      },
+      "weather": null,
       "news": [
         {
           "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
           "url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Jersey sign homegrown ex-Bournemouth striker Pitman",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -5047,11 +4908,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.61,
+          "odds": 2.29,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.61,
+          "odds": 2.29,
           "url": null
         },
         "stoiximan": {
@@ -5227,9 +5088,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 10,
-        "rain_pct": 53,
-        "wind_kmh": 24
+        "temp_c": 11,
+        "rain_pct": 23,
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -5396,11 +5257,11 @@
         ]
       },
       "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 4,
-        "rain_pct": 5,
-        "wind_kmh": 10
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 6,
+        "rain_pct": 18,
+        "wind_kmh": 9
       },
       "news": [],
       "all_odds": {
@@ -5431,6 +5292,122 @@
         "stoiximan": {
           "odds": null,
           "url": "https://www.stoiximan.gr/search/?q=Monza"
+        },
+        "pamestoixima": {
+          "odds": null,
+          "url": "https://www.pamestoixima.gr/sports/football"
+        }
+      }
+    },
+    {
+      "id": "2027-01-02-espanyol-barcelona-2",
+      "match_date": "2027-01-02",
+      "kickoff_time": "20:00",
+      "league": "La Liga",
+      "home_team": "Espanyol",
+      "away_team": "Barcelona",
+      "home_rank": null,
+      "away_rank": 1,
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "2",
+      "sources": [
+        "Odds Model"
+      ],
+      "confidence": "Value",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "h2h": null,
+      "form": {
+        "home": null,
+        "away": {
+          "last5": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "avg_gf": 4.0,
+          "avg_ga": 0.6,
+          "over25_pct": 100,
+          "gg_pct": 60,
+          "avg_corners": 5.2,
+          "avg_cards": 1.6
+        }
+      },
+      "stats": {
+        "avg_total_corners": null,
+        "avg_total_cards": null,
+        "home_avg_corners": null,
+        "away_avg_corners": 5.2,
+        "home_avg_cards": null,
+        "away_avg_cards": 1.6
+      },
+      "xg": null,
+      "injuries": {
+        "home": [
+          "Pol Lozano",
+          "Edu Exposito",
+          "Kike Garcia",
+          "Alex Calatrava",
+          "Jose Salinas"
+        ],
+        "away": [
+          "Gerard Martin",
+          "Andreas Christensen",
+          "Lamine Yamal",
+          "Joan Garcia",
+          "Hamza Abdelkarim",
+          "Frenkie de Jong",
+          "Roony Bardghji"
+        ]
+      },
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 11,
+        "rain_pct": 23,
+        "wind_kmh": 22
+      },
+      "news": [
+        {
+          "title": "Everton to open talks with Espanyol striker Fernandez",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Everton latest: Offer made for Espanyol striker",
+          "url": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "source": "Sky Sports"
+        }
+      ],
+      "all_odds": {
+        "betsson": {
+          "2": 1.15,
+          "1": 16.0,
+          "X": 8.1,
+          "Over 2.5": 1.27,
+          "Under 2.5": 3.82
+        },
+        "market_avg": {
+          "1": 14.54,
+          "X": 8.34,
+          "2": 1.16,
+          "Over 2.5": 1.27,
+          "Under 2.5": 3.79
+        }
+      },
+      "bookmakers": {
+        "betsson": {
+          "odds": 1.15,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 1.16,
+          "url": null
+        },
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Espanyol"
         },
         "pamestoixima": {
           "odds": null,
@@ -5600,11 +5577,11 @@
         ]
       },
       "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 6,
-        "rain_pct": 28,
-        "wind_kmh": 11
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 8,
+        "rain_pct": 18,
+        "wind_kmh": 12
       },
       "news": [],
       "all_odds": {
@@ -5801,13 +5778,19 @@
         ]
       },
       "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 6,
-        "rain_pct": 28,
-        "wind_kmh": 11
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 8,
+        "rain_pct": 18,
+        "wind_kmh": 12
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Rangers vs Celtic: Manager thoughts, RefCam, key stats, score predictor & more!",
+          "url": "https://www.skysports.com/football/news/12040/13627098/rangers-vs-celtic-predict-the-score-as-old-firm-meet-in-scottish-premiership-for-the-first-time-in-2027",
+          "source": "Sky Sports"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "2": 6.5,
@@ -5995,11 +5978,11 @@
         ]
       },
       "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 6,
-        "rain_pct": 28,
-        "wind_kmh": 11
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 8,
+        "rain_pct": 18,
+        "wind_kmh": 12
       },
       "news": [],
       "all_odds": {
@@ -6198,11 +6181,11 @@
         ]
       },
       "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 6,
-        "rain_pct": 28,
-        "wind_kmh": 11
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 8,
+        "rain_pct": 18,
+        "wind_kmh": 12
       },
       "news": [],
       "all_odds": {
@@ -6292,13 +6275,7 @@
           "Lucas Soares"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 16,
-        "rain_pct": 13,
-        "wind_kmh": 18
-      },
+      "weather": null,
       "news": [],
       "all_odds": {
         "betsson": {
@@ -6500,10 +6477,16 @@
         "icon": "⛅",
         "desc": "Νεφελώδης",
         "temp_c": 10,
-        "rain_pct": 10,
-        "wind_kmh": 20
+        "rain_pct": 3,
+        "wind_kmh": 22
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Oxford appoint Appleton as interim head coach",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6899g1g44zpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "1": 1.2,
@@ -6652,47 +6635,53 @@
             "W",
             "W"
           ],
-          "avg_gf": 3.0,
-          "avg_ga": 0.8,
+          "avg_gf": 3.2,
+          "avg_ga": 0.6,
           "over25_pct": 100,
-          "gg_pct": 80,
-          "avg_corners": 7.6,
-          "avg_cards": 1.6
+          "gg_pct": 60,
+          "avg_corners": 7.7,
+          "avg_cards": 1.7
         },
         "away": {
           "last5": [
+            "W",
             "D",
             "W",
             "W",
-            "W",
-            "L"
+            "W"
           ],
-          "avg_gf": 2.6,
-          "avg_ga": 1.2,
+          "avg_gf": 2.8,
+          "avg_ga": 0.8,
           "over25_pct": 80,
           "gg_pct": 80,
-          "avg_corners": 8.6,
-          "avg_cards": 1.7
+          "avg_corners": 8.7,
+          "avg_cards": 1.6
         }
       },
       "stats": {
-        "avg_total_corners": 16.2,
+        "avg_total_corners": 16.4,
         "avg_total_cards": 3.3,
-        "home_avg_corners": 7.6,
-        "away_avg_corners": 8.6,
-        "home_avg_cards": 1.6,
-        "away_avg_cards": 1.7
+        "home_avg_corners": 7.7,
+        "away_avg_corners": 8.7,
+        "home_avg_cards": 1.7,
+        "away_avg_cards": 1.6
       },
       "xg": null,
       "injuries": null,
       "weather": {
-        "icon": "❄️",
-        "desc": "Χιόνι",
-        "temp_c": 2,
-        "rain_pct": 29,
-        "wind_kmh": 10
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 3,
+        "rain_pct": 82,
+        "wind_kmh": 16
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Rangers vs Celtic: Manager thoughts, RefCam, key stats, score predictor & more!",
+          "url": "https://www.skysports.com/football/news/12040/13627098/rangers-vs-celtic-predict-the-score-as-old-firm-meet-in-scottish-premiership-for-the-first-time-in-2027",
+          "source": "Sky Sports"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "2": 3.95,
@@ -6883,11 +6872,11 @@
         ]
       },
       "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
+        "icon": "🌧️",
+        "desc": "Βροχή",
         "temp_c": 10,
-        "rain_pct": 23,
-        "wind_kmh": 15
+        "rain_pct": 52,
+        "wind_kmh": 17
       },
       "news": [],
       "all_odds": {
@@ -6932,8 +6921,8 @@
       "league": "Premier League",
       "home_team": "Chelsea",
       "away_team": "Newcastle United",
-      "home_rank": 8,
-      "away_rank": 10,
+      "home_rank": 7,
+      "away_rank": 9,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -7033,74 +7022,70 @@
         "home": {
           "last5": [
             "W",
+            "W",
             "L",
             "D",
-            "W",
             "W"
           ],
-          "avg_gf": 2.2,
-          "avg_ga": 1.4,
+          "avg_gf": 2.6,
+          "avg_ga": 1.2,
           "over25_pct": 80,
-          "gg_pct": 60,
-          "avg_corners": 5.2,
-          "avg_cards": 2.7
+          "gg_pct": 40,
+          "avg_corners": 5.6,
+          "avg_cards": 2.5
         },
         "away": {
           "last5": [
+            "D",
             "L",
             "W",
             "W",
-            "L",
-            "W"
+            "L"
           ],
           "avg_gf": 2.0,
-          "avg_ga": 1.0,
+          "avg_ga": 1.2,
           "over25_pct": 80,
           "gg_pct": 60,
-          "avg_corners": 6.0,
-          "avg_cards": 3.1
+          "avg_corners": 6.6,
+          "avg_cards": 3.0
         }
       },
       "stats": {
-        "avg_total_corners": 11.2,
-        "avg_total_cards": 5.8,
-        "home_avg_corners": 5.2,
-        "away_avg_corners": 6.0,
-        "home_avg_cards": 2.7,
-        "away_avg_cards": 3.1
+        "avg_total_corners": 12.2,
+        "avg_total_cards": 5.5,
+        "home_avg_corners": 5.6,
+        "away_avg_corners": 6.6,
+        "home_avg_cards": 2.5,
+        "away_avg_cards": 3.0
       },
       "xg": null,
       "injuries": {
         "home": [
-          "Alejandro Garnacho",
+          "Danny Welbeck",
+          "Emanuel Emegha",
+          "Marco Palestra",
           "Mykhaylo Mudryk",
           "Jorrel Hato",
           "Reece James",
-          "Emanuel Emegha",
           "Aaron Anselmino",
           "Dario Essugo"
         ],
         "away": [
+          "Daniel Burn",
           "Ewen Jaouen",
           "Valentino Livramento"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 5,
-        "rain_pct": 12,
-        "wind_kmh": 12
-      },
+      "weather": null,
       "news": [
         {
-          "title": "Nottingham Forest fight back to snatch draw against Newcastle",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
+          "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         },
         {
-          "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
+          "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -7304,8 +7289,8 @@
         "icon": "⛅",
         "desc": "Νεφελώδης",
         "temp_c": 10,
-        "rain_pct": 10,
-        "wind_kmh": 20
+        "rain_pct": 3,
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -7460,8 +7445,8 @@
         "icon": "⛅",
         "desc": "Νεφελώδης",
         "temp_c": 10,
-        "rain_pct": 10,
-        "wind_kmh": 20
+        "rain_pct": 3,
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -7631,8 +7616,8 @@
         "icon": "⛅",
         "desc": "Νεφελώδης",
         "temp_c": 6,
-        "rain_pct": 13,
-        "wind_kmh": 11
+        "rain_pct": 31,
+        "wind_kmh": 8
       },
       "news": [],
       "all_odds": {
@@ -7677,7 +7662,7 @@
       "league": "Scottish Premiership",
       "home_team": "St Mirren",
       "away_team": "Aberdeen",
-      "home_rank": 10,
+      "home_rank": 12,
       "away_rank": 9,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
@@ -7778,63 +7763,52 @@
         "home": {
           "last5": [
             "L",
+            "L",
             "D",
             "W",
-            "L",
-            "W"
+            "L"
           ],
-          "avg_gf": 2.0,
+          "avg_gf": 1.2,
           "avg_ga": 2.2,
-          "over25_pct": 80,
-          "gg_pct": 60,
-          "avg_corners": 4.5,
-          "avg_cards": 2.9
+          "over25_pct": 60,
+          "gg_pct": 40,
+          "avg_corners": 5.1,
+          "avg_cards": 2.6
         },
         "away": {
           "last5": [
+            "D",
             "W",
             "L",
             "D",
-            "L",
             "L"
           ],
           "avg_gf": 1.0,
-          "avg_ga": 2.2,
-          "over25_pct": 80,
+          "avg_ga": 1.6,
+          "over25_pct": 60,
           "gg_pct": 60,
-          "avg_corners": 5.1,
-          "avg_cards": 1.5
+          "avg_corners": 5.3,
+          "avg_cards": 1.4
         }
       },
       "stats": {
-        "avg_total_corners": 9.6,
-        "avg_total_cards": 4.4,
-        "home_avg_corners": 4.5,
-        "away_avg_corners": 5.1,
-        "home_avg_cards": 2.9,
-        "away_avg_cards": 1.5
+        "avg_total_corners": 10.4,
+        "avg_total_cards": 4.0,
+        "home_avg_corners": 5.1,
+        "away_avg_corners": 5.3,
+        "home_avg_cards": 2.6,
+        "away_avg_cards": 1.4
       },
       "xg": null,
       "injuries": null,
       "weather": {
-        "icon": "❄️",
-        "desc": "Χιόνι",
-        "temp_c": 2,
-        "rain_pct": 29,
-        "wind_kmh": 10
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 3,
+        "rain_pct": 82,
+        "wind_kmh": 16
       },
-      "news": [
-        {
-          "title": "Motherwell hold off Aberdeen after Fadinger red card to earn a point",
-          "url": "https://www.skysports.com/football/aberdeen-vs-motherwell/report/558453",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Aberdeen 1-1 Motherwell",
-          "url": "https://www.skysports.com/watch/video/13628804/aberdeen-1-1-motherwell-scottish-premiership-highlights",
-          "source": "Sky Sports"
-        }
-      ],
+      "news": [],
       "all_odds": {
         "betsson": {
           "2": 2.9,
@@ -8038,13 +8012,24 @@
         ]
       },
       "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
+        "icon": "🌧️",
+        "desc": "Βροχή",
         "temp_c": 10,
-        "rain_pct": 23,
-        "wind_kmh": 15
+        "rain_pct": 52,
+        "wind_kmh": 17
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "2": 32.0,
@@ -8148,13 +8133,7 @@
           "Luis Silva"
         ]
       },
-      "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 16,
-        "rain_pct": 5,
-        "wind_kmh": 14
-      },
+      "weather": null,
       "news": [],
       "all_odds": {
         "betsson": {
@@ -8344,9 +8323,9 @@
       "weather": {
         "icon": "🌧️",
         "desc": "Βροχή",
-        "temp_c": 16,
-        "rain_pct": 15,
-        "wind_kmh": 27
+        "temp_c": 17,
+        "rain_pct": 30,
+        "wind_kmh": 23
       },
       "news": [],
       "all_odds": {
@@ -8551,8 +8530,8 @@
         "icon": "⛅",
         "desc": "Νεφελώδης",
         "temp_c": 6,
-        "rain_pct": 13,
-        "wind_kmh": 11
+        "rain_pct": 31,
+        "wind_kmh": 8
       },
       "news": [],
       "all_odds": {
@@ -8598,7 +8577,7 @@
       "home_team": "Manchester City",
       "away_team": "Tottenham Hotspur",
       "home_rank": 2,
-      "away_rank": 11,
+      "away_rank": 12,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -8697,50 +8676,53 @@
       "form": {
         "home": {
           "last5": [
+            "D",
             "W",
             "W",
             "D",
-            "D",
-            "W"
+            "D"
           ],
-          "avg_gf": 2.0,
+          "avg_gf": 1.6,
           "avg_ga": 1.2,
           "over25_pct": 60,
           "gg_pct": 80,
-          "avg_corners": 6.4,
-          "avg_cards": 1.6
+          "avg_corners": 6.1,
+          "avg_cards": 1.4
         },
         "away": {
           "last5": [
+            "D",
             "W",
             "L",
             "L",
-            "D",
             "D"
           ],
           "avg_gf": 0.8,
           "avg_ga": 1.2,
           "over25_pct": 20,
           "gg_pct": 60,
-          "avg_corners": 7.2,
-          "avg_cards": 2.3
+          "avg_corners": 6.9,
+          "avg_cards": 2.4
         }
       },
       "stats": {
-        "avg_total_corners": 13.6,
-        "avg_total_cards": 3.9,
-        "home_avg_corners": 6.4,
-        "away_avg_corners": 7.2,
-        "home_avg_cards": 1.6,
-        "away_avg_cards": 2.3
+        "avg_total_corners": 13.0,
+        "avg_total_cards": 3.8,
+        "home_avg_corners": 6.1,
+        "away_avg_corners": 6.9,
+        "home_avg_cards": 1.4,
+        "away_avg_cards": 2.4
       },
       "xg": null,
       "injuries": {
         "home": [
           "Mateo Kovacic",
-          "Jack Grealish"
+          "Omar Marmoush"
         ],
         "away": [
+          "Martin Dubravka",
+          "Mohammed Kudus",
+          "Sandro Tonali",
           "Tosin Adarabioyo",
           "Wilson Odobert",
           "Xavi Simons",
@@ -8748,21 +8730,21 @@
         ]
       },
       "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 3,
-        "rain_pct": 40,
+        "icon": "❄️",
+        "desc": "Χιόνι",
+        "temp_c": 4,
+        "rain_pct": 94,
         "wind_kmh": 12
       },
       "news": [
         {
-          "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+          "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         },
         {
-          "title": "Marmoush scores but Tottenham held at home by Brighton",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+          "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -8967,8 +8949,8 @@
         "icon": "⛅",
         "desc": "Νεφελώδης",
         "temp_c": 10,
-        "rain_pct": 10,
-        "wind_kmh": 20
+        "rain_pct": 3,
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -9172,11 +9154,11 @@
         ]
       },
       "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
+        "icon": "🌧️",
+        "desc": "Βροχή",
         "temp_c": 10,
-        "rain_pct": 23,
-        "wind_kmh": 15
+        "rain_pct": 52,
+        "wind_kmh": 17
       },
       "news": [],
       "all_odds": {
@@ -9273,11 +9255,11 @@
         ]
       },
       "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
+        "icon": "🌧️",
+        "desc": "Βροχή",
         "temp_c": 10,
-        "rain_pct": 23,
-        "wind_kmh": 15
+        "rain_pct": 52,
+        "wind_kmh": 17
       },
       "news": [],
       "all_odds": {
@@ -9475,8 +9457,8 @@
         "icon": "⛅",
         "desc": "Νεφελώδης",
         "temp_c": 10,
-        "rain_pct": 10,
-        "wind_kmh": 20
+        "rain_pct": 3,
+        "wind_kmh": 22
       },
       "news": [],
       "all_odds": {
@@ -9677,8 +9659,8 @@
         "icon": "⛅",
         "desc": "Νεφελώδης",
         "temp_c": 6,
-        "rain_pct": 13,
-        "wind_kmh": 11
+        "rain_pct": 31,
+        "wind_kmh": 8
       },
       "news": [],
       "all_odds": {
@@ -9779,11 +9761,11 @@
         ]
       },
       "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
+        "icon": "🌧️",
+        "desc": "Βροχή",
         "temp_c": 10,
-        "rain_pct": 23,
-        "wind_kmh": 15
+        "rain_pct": 52,
+        "wind_kmh": 17
       },
       "news": [],
       "all_odds": {
@@ -9829,7 +9811,7 @@
       "home_team": "Vitória SC",
       "away_team": "Rio Ave FC",
       "home_rank": null,
-      "away_rank": 15,
+      "away_rank": 16,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -9872,20 +9854,14 @@
           "Beni"
         ],
         "away": [
-          "Francisco Petrasso",
           "Ryan Guilherme",
+          "Francisco Petrasso",
           "Marios Vrousai",
           "Ze Carlos",
           "Cezary Miszta"
         ]
       },
-      "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 16,
-        "rain_pct": 5,
-        "wind_kmh": 14
-      },
+      "weather": null,
       "news": [],
       "all_odds": {
         "betsson": {
@@ -9989,7 +9965,7 @@
         "desc": "Νεφελώδης",
         "temp_c": 20,
         "rain_pct": 3,
-        "wind_kmh": 13
+        "wind_kmh": 14
       },
       "news": [],
       "all_odds": {
@@ -10134,18 +10110,18 @@
       "form": {
         "home": {
           "last5": [
+            "D",
             "L",
             "W",
             "D",
-            "L",
             "L"
           ],
-          "avg_gf": 0.8,
-          "avg_ga": 2.2,
-          "over25_pct": 60,
-          "gg_pct": 40,
-          "avg_corners": 5.1,
-          "avg_cards": 2.4
+          "avg_gf": 1.0,
+          "avg_ga": 1.6,
+          "over25_pct": 40,
+          "gg_pct": 60,
+          "avg_corners": 4.8,
+          "avg_cards": 2.1
         },
         "away": {
           "last5": [
@@ -10164,11 +10140,11 @@
         }
       },
       "stats": {
-        "avg_total_corners": 10.0,
-        "avg_total_cards": 5.7,
-        "home_avg_corners": 5.1,
+        "avg_total_corners": 9.7,
+        "avg_total_cards": 5.4,
+        "home_avg_corners": 4.8,
         "away_avg_corners": 4.9,
-        "home_avg_cards": 2.4,
+        "home_avg_cards": 2.1,
         "away_avg_cards": 3.3
       },
       "xg": null,
@@ -10183,13 +10159,7 @@
         ],
         "away": []
       },
-      "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 17,
-        "rain_pct": 0,
-        "wind_kmh": 14
-      },
+      "weather": null,
       "news": [],
       "all_odds": {
         "betsson": {
@@ -10348,11 +10318,11 @@
         ]
       },
       "weather": {
-        "icon": "☀️",
-        "desc": "Αίθριος",
-        "temp_c": 6,
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 8,
         "rain_pct": 0,
-        "wind_kmh": 6
+        "wind_kmh": 16
       },
       "news": [],
       "all_odds": {
@@ -10512,11 +10482,11 @@
         ]
       },
       "weather": {
-        "icon": "☀️",
-        "desc": "Αίθριος",
-        "temp_c": 6,
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 8,
         "rain_pct": 0,
-        "wind_kmh": 6
+        "wind_kmh": 16
       },
       "news": [],
       "all_odds": {
@@ -10562,7 +10532,7 @@
       "home_team": "Arsenal",
       "away_team": "Brentford",
       "home_rank": 1,
-      "away_rank": 7,
+      "away_rank": 6,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -10652,40 +10622,40 @@
       "form": {
         "home": {
           "last5": [
+            "W",
             "D",
             "W",
             "W",
-            "D",
             "D"
           ],
-          "avg_gf": 2.0,
+          "avg_gf": 2.2,
           "avg_ga": 1.2,
-          "over25_pct": 40,
+          "over25_pct": 60,
           "gg_pct": 100,
-          "avg_corners": 5.6,
+          "avg_corners": 4.9,
           "avg_cards": 2.2
         },
         "away": {
           "last5": [
+            "W",
             "D",
             "L",
             "W",
-            "D",
             "D"
           ],
-          "avg_gf": 1.0,
+          "avg_gf": 1.4,
           "avg_ga": 1.2,
-          "over25_pct": 20,
+          "over25_pct": 40,
           "gg_pct": 60,
-          "avg_corners": 4.1,
+          "avg_corners": 4.4,
           "avg_cards": 0.8
         }
       },
       "stats": {
-        "avg_total_corners": 9.7,
+        "avg_total_corners": 9.3,
         "avg_total_cards": 3.0,
-        "home_avg_corners": 5.6,
-        "away_avg_corners": 4.1,
+        "home_avg_corners": 4.9,
+        "away_avg_corners": 4.4,
         "home_avg_cards": 2.2,
         "away_avg_cards": 0.8
       },
@@ -10696,31 +10666,26 @@
           "Bukayo Saka"
         ],
         "away": [
+          "Aaron Hickey",
+          "Rico Henry",
+          "Mathias Jensen",
           "Nathan Collins",
           "Callum Wilson",
-          "Aaron Hickey",
           "Jannik Schuster",
           "Benjamin Arthur",
-          "Rico Henry",
           "Jayden Meghoma"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 7,
-        "rain_pct": 39,
-        "wind_kmh": 22
-      },
+      "weather": null,
       "news": [
         {
-          "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
+          "title": "Arsenal's Dowman signs first professional contract",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         },
         {
-          "title": "Brentford get back to winning ways after beating Coventry",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
+          "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -10761,7 +10726,7 @@
       "home_team": "Everton",
       "away_team": "Aston Villa",
       "home_rank": 14,
-      "away_rank": 5,
+      "away_rank": 8,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -10860,42 +10825,42 @@
       "form": {
         "home": {
           "last5": [
-            "L",
-            "L",
-            "L",
             "D",
-            "L"
+            "L",
+            "L",
+            "L",
+            "D"
           ],
-          "avg_gf": 1.0,
-          "avg_ga": 2.0,
-          "over25_pct": 80,
-          "gg_pct": 80,
-          "avg_corners": 5.5,
-          "avg_cards": 2.2
+          "avg_gf": 0.8,
+          "avg_ga": 1.6,
+          "over25_pct": 60,
+          "gg_pct": 60,
+          "avg_corners": 5.6,
+          "avg_cards": 1.9
         },
         "away": {
           "last5": [
+            "L",
             "W",
             "W",
             "W",
-            "D",
-            "W"
+            "D"
           ],
           "avg_gf": 3.0,
-          "avg_ga": 0.8,
+          "avg_ga": 1.6,
           "over25_pct": 60,
           "gg_pct": 40,
-          "avg_corners": 5.8,
-          "avg_cards": 2.7
+          "avg_corners": 6.3,
+          "avg_cards": 2.5
         }
       },
       "stats": {
-        "avg_total_corners": 11.3,
-        "avg_total_cards": 4.9,
-        "home_avg_corners": 5.5,
-        "away_avg_corners": 5.8,
-        "home_avg_cards": 2.2,
-        "away_avg_cards": 2.7
+        "avg_total_corners": 11.9,
+        "avg_total_cards": 4.4,
+        "home_avg_corners": 5.6,
+        "away_avg_corners": 6.3,
+        "home_avg_cards": 1.9,
+        "away_avg_cards": 2.5
       },
       "xg": null,
       "injuries": {
@@ -10903,23 +10868,23 @@
           "Christian Noergaard"
         ],
         "away": [
+          "Tyrone Mings",
           "Joao Gomes",
           "V. Nilsson Lindeloef",
           "Leon Goretzka",
           "Amadou Onana"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 7,
-        "rain_pct": 72,
-        "wind_kmh": 12
-      },
+      "weather": null,
       "news": [
         {
-          "title": "Everton left to rue missed chances in goalless draw against Man City",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
+          "title": "Everton to open talks with Espanyol striker Fernandez",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Everton aiming to have new owners by summer 2027",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -10960,7 +10925,7 @@
       "home_team": "Brighton and Hove Albion",
       "away_team": "Bournemouth",
       "home_rank": 3,
-      "away_rank": 12,
+      "away_rank": 10,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -11059,67 +11024,66 @@
       "form": {
         "home": {
           "last5": [
-            "W",
-            "W",
-            "W",
             "D",
+            "W",
+            "W",
+            "W",
             "D"
           ],
-          "avg_gf": 2.0,
-          "avg_ga": 0.2,
+          "avg_gf": 2.2,
+          "avg_ga": 0.4,
           "over25_pct": 60,
-          "gg_pct": 20,
-          "avg_corners": 5.3,
-          "avg_cards": 2.6
+          "gg_pct": 40,
+          "avg_corners": 5.5,
+          "avg_cards": 2.8
         },
         "away": {
           "last5": [
+            "W",
             "L",
             "D",
             "L",
-            "L",
-            "D"
+            "L"
           ],
-          "avg_gf": 0.4,
+          "avg_gf": 0.8,
           "avg_ga": 1.6,
           "over25_pct": 20,
           "gg_pct": 40,
-          "avg_corners": 6.1,
-          "avg_cards": 1.8
+          "avg_corners": 6.4,
+          "avg_cards": 1.9
         }
       },
       "stats": {
-        "avg_total_corners": 11.4,
-        "avg_total_cards": 4.4,
-        "home_avg_corners": 5.3,
-        "away_avg_corners": 6.1,
-        "home_avg_cards": 2.6,
-        "away_avg_cards": 1.8
+        "avg_total_corners": 11.9,
+        "avg_total_cards": 4.7,
+        "home_avg_corners": 5.5,
+        "away_avg_corners": 6.4,
+        "home_avg_cards": 2.8,
+        "away_avg_cards": 1.9
       },
       "xg": null,
       "injuries": {
         "home": [
+          "Olivier Boscagli",
+          "Evan Ferguson",
+          "Kaoru Mitoma",
           "Lewis Dunk",
           "Zadok Yohanna",
           "Stefanos Tzimas",
-          "Kaoru Mitoma",
-          "M. Junior Yalcouye",
-          "Evan Ferguson"
+          "M. Junior Yalcouye"
         ],
         "away": [
+          "Ryan Christie",
           "Adrien Truffert",
+          "Julian Araujo",
+          "Amine Adli",
+          "James Hill",
+          "Ben Gannon-Doak",
           "Juanlu Sanchez",
-          "Romain Faivre",
-          "Alex Toth"
+          "Romain Faivre"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 7,
-        "rain_pct": 39,
-        "wind_kmh": 22
-      },
+      "weather": null,
       "news": [
         {
           "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
@@ -11127,8 +11091,8 @@
           "source": "BBC Sport"
         },
         {
-          "title": "Marmoush scores but Tottenham held at home by Brighton",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+          "title": "Jersey sign homegrown ex-Bournemouth striker Pitman",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -11169,7 +11133,7 @@
       "home_team": "Nottingham Forest",
       "away_team": "Hull City",
       "home_rank": 13,
-      "away_rank": 9,
+      "away_rank": 11,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "1",
       "sources": [
@@ -11205,46 +11169,49 @@
       "form": {
         "home": {
           "last5": [
+            "D",
             "L",
             "W",
             "D",
-            "D",
             "D"
           ],
-          "avg_gf": 1.0,
-          "avg_ga": 1.2,
-          "over25_pct": 40,
+          "avg_gf": 1.2,
+          "avg_ga": 1.4,
+          "over25_pct": 60,
           "gg_pct": 60,
-          "avg_corners": 3.2,
-          "avg_cards": 1.8
+          "avg_corners": 3.6,
+          "avg_cards": 1.9
         },
         "away": {
           "last5": [
+            "L",
             "D",
             "L",
             "W",
-            "W",
-            "D"
+            "W"
           ],
-          "avg_gf": 1.4,
-          "avg_ga": 0.8,
-          "over25_pct": 20,
-          "gg_pct": 60,
-          "avg_corners": 4.4,
-          "avg_cards": 2.8
+          "avg_gf": 1.2,
+          "avg_ga": 1.6,
+          "over25_pct": 40,
+          "gg_pct": 40,
+          "avg_corners": 4.1,
+          "avg_cards": 3.1
         }
       },
       "stats": {
-        "avg_total_corners": 7.6,
-        "avg_total_cards": 4.6,
-        "home_avg_corners": 3.2,
-        "away_avg_corners": 4.4,
-        "home_avg_cards": 1.8,
-        "away_avg_cards": 2.8
+        "avg_total_corners": 7.7,
+        "avg_total_cards": 5.0,
+        "home_avg_corners": 3.6,
+        "away_avg_corners": 4.1,
+        "home_avg_cards": 1.9,
+        "away_avg_cards": 3.1
       },
       "xg": null,
       "injuries": {
         "home": [
+          "Ousmane Diomande",
+          "Daniel Munoz",
+          "Dan Ndoye",
           "Nicolo Savona"
         ],
         "away": [
@@ -11258,13 +11225,7 @@
           "Hidemasa Morita"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 7,
-        "rain_pct": 39,
-        "wind_kmh": 22
-      },
+      "weather": null,
       "news": [
         {
           "title": "Nottingham Forest fight back to snatch draw against Newcastle",
@@ -11469,11 +11430,11 @@
         ]
       },
       "weather": {
-        "icon": "☀️",
-        "desc": "Αίθριος",
-        "temp_c": 6,
+        "icon": "⛅",
+        "desc": "Νεφελώδης",
+        "temp_c": 8,
         "rain_pct": 0,
-        "wind_kmh": 6
+        "wind_kmh": 16
       },
       "news": [],
       "all_odds": {
@@ -11518,7 +11479,7 @@
       "league": "Premier League",
       "home_team": "Sunderland",
       "away_team": "Liverpool",
-      "home_rank": 15,
+      "home_rank": 16,
       "away_rank": 4,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
@@ -11618,78 +11579,76 @@
       "form": {
         "home": {
           "last5": [
+            "L",
             "W",
             "D",
             "D",
-            "W",
-            "L"
+            "W"
           ],
-          "avg_gf": 1.6,
+          "avg_gf": 1.4,
           "avg_ga": 1.2,
-          "over25_pct": 60,
-          "gg_pct": 60,
-          "avg_corners": 2.9,
-          "avg_cards": 2.2
+          "over25_pct": 40,
+          "gg_pct": 40,
+          "avg_corners": 3.0,
+          "avg_cards": 2.3
         },
         "away": {
           "last5": [
+            "W",
             "D",
             "W",
             "D",
-            "L",
-            "W"
+            "L"
           ],
-          "avg_gf": 1.0,
-          "avg_ga": 1.2,
+          "avg_gf": 1.6,
+          "avg_ga": 1.4,
           "over25_pct": 60,
           "gg_pct": 60,
-          "avg_corners": 7.9,
-          "avg_cards": 2.3
+          "avg_corners": 8.0,
+          "avg_cards": 2.5
         }
       },
       "stats": {
-        "avg_total_corners": 10.8,
-        "avg_total_cards": 4.5,
-        "home_avg_corners": 2.9,
-        "away_avg_corners": 7.9,
-        "home_avg_cards": 2.2,
-        "away_avg_cards": 2.3
+        "avg_total_corners": 11.0,
+        "avg_total_cards": 4.8,
+        "home_avg_corners": 3.0,
+        "away_avg_corners": 8.0,
+        "home_avg_cards": 2.3,
+        "away_avg_cards": 2.5
       },
       "xg": null,
       "injuries": {
         "home": [
           "Nilson Angulo",
+          "Chris Rigg",
+          "Habib Diarra",
+          "Omar Alderete",
+          "Romaine Mundle",
+          "Dayann Methalie",
           "Thomas Meunier",
-          "Brian Brobbey",
-          "Granit Xhaka",
-          "Chemsdine Talbi",
-          "Alan Browne"
+          "Brian Brobbey"
         ],
         "away": [
           "Milos Kerkez",
+          "Vitezslav Jaros",
+          "Ryan Gravenberch",
+          "Victor Munoz",
           "Cody Gakpo",
-          "Conor Bradley",
-          "Hugo Ekitike",
-          "Wataru Endo",
-          "Vitezslav Jaros"
+          "Virgil van Dijk",
+          "Bradley Barcola",
+          "Conor Bradley"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 7,
-        "rain_pct": 39,
-        "wind_kmh": 22
-      },
+      "weather": null,
       "news": [
         {
-          "title": "Liverpool score five as they fight back to beat 10-man Villa",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
+          "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         },
         {
-          "title": "Man Utd beat Sunderland to earn consecutive wins",
-          "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
+          "title": "Liverpool score five as they fight back to beat 10-man Villa",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -11876,13 +11835,7 @@
           "Franco Israel"
         ]
       },
-      "weather": {
-        "icon": "⛅",
-        "desc": "Νεφελώδης",
-        "temp_c": 9,
-        "rain_pct": 3,
-        "wind_kmh": 4
-      },
+      "weather": null,
       "news": [],
       "all_odds": {
         "betsson": {
@@ -12455,7 +12408,7 @@
       "home_team": "Crystal Palace",
       "away_team": "Chelsea",
       "home_rank": 19,
-      "away_rank": 8,
+      "away_rank": 7,
       "market": "Τελικό Αποτέλεσμα",
       "pick": "2",
       "sources": [
@@ -12554,79 +12507,76 @@
       "form": {
         "home": {
           "last5": [
+            "L",
             "D",
             "D",
             "W",
-            "D",
-            "L"
+            "D"
           ],
-          "avg_gf": 1.8,
+          "avg_gf": 1.6,
           "avg_ga": 1.8,
-          "over25_pct": 80,
-          "gg_pct": 100,
-          "avg_corners": 2.6,
-          "avg_cards": 2.4
+          "over25_pct": 60,
+          "gg_pct": 80,
+          "avg_corners": 2.2,
+          "avg_cards": 2.5
         },
         "away": {
           "last5": [
             "W",
+            "W",
             "L",
             "D",
-            "W",
             "W"
           ],
-          "avg_gf": 2.2,
-          "avg_ga": 1.4,
+          "avg_gf": 2.6,
+          "avg_ga": 1.2,
           "over25_pct": 80,
-          "gg_pct": 60,
-          "avg_corners": 5.2,
-          "avg_cards": 2.7
+          "gg_pct": 40,
+          "avg_corners": 5.6,
+          "avg_cards": 2.5
         }
       },
       "stats": {
         "avg_total_corners": 7.8,
-        "avg_total_cards": 5.1,
-        "home_avg_corners": 2.6,
-        "away_avg_corners": 5.2,
-        "home_avg_cards": 2.4,
-        "away_avg_cards": 2.7
+        "avg_total_cards": 5.0,
+        "home_avg_corners": 2.2,
+        "away_avg_corners": 5.6,
+        "home_avg_cards": 2.5,
+        "away_avg_cards": 2.5
       },
       "xg": null,
       "injuries": {
         "home": [
+          "Daichi Kamada",
+          "C. Oumar Doucoure",
+          "Takehiro Tomiyasu",
           "Ben Chilwell",
           "Jean-Philippe Mateta",
-          "C. Oumar Doucoure",
           "Ismaila Sarr",
           "Quinten Timber",
           "Chadi Riad"
         ],
         "away": [
-          "Alejandro Garnacho",
+          "Danny Welbeck",
+          "Emanuel Emegha",
+          "Marco Palestra",
           "Mykhaylo Mudryk",
           "Jorrel Hato",
           "Reece James",
-          "Emanuel Emegha",
           "Aaron Anselmino",
           "Dario Essugo"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 6,
-        "rain_pct": 33,
-        "wind_kmh": 10
-      },
+      "weather": null,
       "news": [
         {
-          "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
+          "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         },
         {
-          "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
+          "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -12667,7 +12617,7 @@
       "home_team": "Ipswich Town",
       "away_team": "Coventry City",
       "home_rank": 20,
-      "away_rank": 16,
+      "away_rank": 17,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -12703,49 +12653,52 @@
       "form": {
         "home": {
           "last5": [
-            "D",
             "L",
+            "D",
             "L",
             "L",
             "L"
           ],
           "avg_gf": 0.2,
-          "avg_ga": 2.2,
-          "over25_pct": 60,
+          "avg_ga": 2.6,
+          "over25_pct": 80,
           "gg_pct": 20,
-          "avg_corners": 3.2,
-          "avg_cards": 2.1
+          "avg_corners": 3.3,
+          "avg_cards": 2.2
         },
         "away": {
           "last5": [
             "L",
+            "L",
             "D",
             "L",
-            "L",
-            "W"
+            "L"
           ],
-          "avg_gf": 1.0,
-          "avg_ga": 2.6,
-          "over25_pct": 60,
-          "gg_pct": 60,
-          "avg_corners": 3.8,
-          "avg_cards": 1.2
+          "avg_gf": 0.8,
+          "avg_ga": 3.2,
+          "over25_pct": 80,
+          "gg_pct": 80,
+          "avg_corners": 3.6,
+          "avg_cards": 1.5
         }
       },
       "stats": {
-        "avg_total_corners": 7.0,
-        "avg_total_cards": 3.3,
-        "home_avg_corners": 3.2,
-        "away_avg_corners": 3.8,
-        "home_avg_cards": 2.1,
-        "away_avg_cards": 1.2
+        "avg_total_corners": 6.9,
+        "avg_total_cards": 3.7,
+        "home_avg_corners": 3.3,
+        "away_avg_corners": 3.6,
+        "home_avg_cards": 2.2,
+        "away_avg_cards": 1.5
       },
       "xg": null,
       "injuries": {
         "home": [
-          "Exequiel Palacios"
+          "Darnell Furlong",
+          "Exequiel Palacios",
+          "Sasa Lukic"
         ],
         "away": [
+          "Frank Onyeka",
           "Caleb Yirenkyi",
           "Haji Wright",
           "Miguel Angel Brau",
@@ -12753,13 +12706,7 @@
           "Josh Eccles"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 6,
-        "rain_pct": 33,
-        "wind_kmh": 10
-      },
+      "weather": null,
       "news": [
         {
           "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
@@ -12809,7 +12756,7 @@
       "home_team": "Fulham",
       "away_team": "Tottenham Hotspur",
       "home_rank": 18,
-      "away_rank": 11,
+      "away_rank": 12,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
       "sources": [
@@ -12911,39 +12858,39 @@
             "L",
             "L",
             "L",
-            "D",
+            "L",
             "D"
           ],
           "avg_gf": 0.6,
-          "avg_ga": 2.4,
-          "over25_pct": 60,
+          "avg_ga": 2.6,
+          "over25_pct": 80,
           "gg_pct": 40,
-          "avg_corners": 4.4,
-          "avg_cards": 2.3
+          "avg_corners": 3.9,
+          "avg_cards": 2.2
         },
         "away": {
           "last5": [
+            "D",
             "W",
             "L",
             "L",
-            "D",
             "D"
           ],
           "avg_gf": 0.8,
           "avg_ga": 1.2,
           "over25_pct": 20,
           "gg_pct": 60,
-          "avg_corners": 7.2,
-          "avg_cards": 2.3
+          "avg_corners": 6.9,
+          "avg_cards": 2.4
         }
       },
       "stats": {
-        "avg_total_corners": 11.6,
+        "avg_total_corners": 10.8,
         "avg_total_cards": 4.6,
-        "home_avg_corners": 4.4,
-        "away_avg_corners": 7.2,
-        "home_avg_cards": 2.3,
-        "away_avg_cards": 2.3
+        "home_avg_corners": 3.9,
+        "away_avg_corners": 6.9,
+        "home_avg_cards": 2.2,
+        "away_avg_cards": 2.4
       },
       "xg": null,
       "injuries": {
@@ -12954,28 +12901,25 @@
           "Benjamin Lecomte"
         ],
         "away": [
+          "Martin Dubravka",
+          "Mohammed Kudus",
+          "Sandro Tonali",
           "Tosin Adarabioyo",
           "Wilson Odobert",
           "Xavi Simons",
           "Savio"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 6,
-        "rain_pct": 33,
-        "wind_kmh": 10
-      },
+      "weather": null,
       "news": [
         {
-          "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
+          "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         },
         {
-          "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+          "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         }
       ],
@@ -13170,11 +13114,17 @@
       "weather": {
         "icon": "⛅",
         "desc": "Νεφελώδης",
-        "temp_c": 10,
-        "rain_pct": 5,
-        "wind_kmh": 4
+        "temp_c": 11,
+        "rain_pct": 0,
+        "wind_kmh": 6
       },
-      "news": [],
+      "news": [
+        {
+          "title": "Oxford appoint Appleton as interim head coach",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6899g1g44zpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ],
       "all_odds": {
         "betsson": {
           "2": 2.4,
@@ -13217,7 +13167,7 @@
       "league": "Premier League",
       "home_team": "Leeds United",
       "away_team": "Manchester City",
-      "home_rank": 6,
+      "home_rank": 5,
       "away_rank": 2,
       "market": "Over/Under 2.5",
       "pick": "Over 2.5",
@@ -13318,41 +13268,41 @@
         "home": {
           "last5": [
             "W",
-            "L",
-            "L",
             "W",
+            "W",
+            "L",
             "L"
           ],
-          "avg_gf": 1.6,
-          "avg_ga": 1.4,
-          "over25_pct": 60,
-          "gg_pct": 40,
+          "avg_gf": 2.2,
+          "avg_ga": 1.0,
+          "over25_pct": 40,
+          "gg_pct": 20,
           "avg_corners": 5.1,
-          "avg_cards": 1.9
+          "avg_cards": 2.1
         },
         "away": {
           "last5": [
+            "D",
             "W",
             "W",
             "D",
-            "D",
-            "W"
+            "D"
           ],
-          "avg_gf": 2.0,
+          "avg_gf": 1.6,
           "avg_ga": 1.2,
           "over25_pct": 60,
           "gg_pct": 80,
-          "avg_corners": 6.4,
-          "avg_cards": 1.6
+          "avg_corners": 6.1,
+          "avg_cards": 1.4
         }
       },
       "stats": {
-        "avg_total_corners": 11.5,
+        "avg_total_corners": 11.2,
         "avg_total_cards": 3.5,
         "home_avg_corners": 5.1,
-        "away_avg_corners": 6.4,
-        "home_avg_cards": 1.9,
-        "away_avg_cards": 1.6
+        "away_avg_corners": 6.1,
+        "home_avg_cards": 2.1,
+        "away_avg_cards": 1.4
       },
       "xg": null,
       "injuries": {
@@ -13362,23 +13312,11 @@
         ],
         "away": [
           "Mateo Kovacic",
-          "Jack Grealish"
+          "Omar Marmoush"
         ]
       },
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 6,
-        "rain_pct": 33,
-        "wind_kmh": 10
-      },
-      "news": [
-        {
-          "title": "Everton left to rue missed chances in goalless draw against Man City",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        }
-      ],
+      "weather": null,
+      "news": [],
       "all_odds": {
         "betsson": {},
         "market_avg": {
