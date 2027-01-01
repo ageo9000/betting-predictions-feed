@@ -1,7 +1,491 @@
 {
-  "updated_at": "2027-01-01T20:00:51.649835+00:00",
+  "updated_at": "2027-01-01T20:13:42.262196+00:00",
   "odds_updated_at": "2027-01-01T19:38:44.260413+00:00",
   "standings": {
+    "Ligue 2": [
+      {
+        "team": "St Etienne",
+        "played": 15,
+        "won": 10,
+        "drawn": 3,
+        "lost": 2,
+        "gf": 29,
+        "ga": 14,
+        "pts": 33,
+        "gd": 15,
+        "rank": 1
+      },
+      {
+        "team": "Nancy",
+        "played": 15,
+        "won": 9,
+        "drawn": 3,
+        "lost": 3,
+        "gf": 19,
+        "ga": 10,
+        "pts": 30,
+        "gd": 9,
+        "rank": 2
+      },
+      {
+        "team": "Reims",
+        "played": 15,
+        "won": 7,
+        "drawn": 6,
+        "lost": 2,
+        "gf": 27,
+        "ga": 17,
+        "pts": 27,
+        "gd": 10,
+        "rank": 3
+      },
+      {
+        "team": "Montpellier",
+        "played": 15,
+        "won": 7,
+        "drawn": 5,
+        "lost": 3,
+        "gf": 19,
+        "ga": 11,
+        "pts": 26,
+        "gd": 8,
+        "rank": 4
+      },
+      {
+        "team": "Dunkerque",
+        "played": 15,
+        "won": 7,
+        "drawn": 3,
+        "lost": 5,
+        "gf": 27,
+        "ga": 23,
+        "pts": 24,
+        "gd": 4,
+        "rank": 5
+      },
+      {
+        "team": "Metz",
+        "played": 15,
+        "won": 6,
+        "drawn": 5,
+        "lost": 4,
+        "gf": 26,
+        "ga": 22,
+        "pts": 23,
+        "gd": 4,
+        "rank": 6
+      },
+      {
+        "team": "Red Star",
+        "played": 15,
+        "won": 7,
+        "drawn": 2,
+        "lost": 6,
+        "gf": 19,
+        "ga": 21,
+        "pts": 23,
+        "gd": -2,
+        "rank": 7
+      },
+      {
+        "team": "Dijon",
+        "played": 15,
+        "won": 6,
+        "drawn": 4,
+        "lost": 5,
+        "gf": 22,
+        "ga": 20,
+        "pts": 22,
+        "gd": 2,
+        "rank": 8
+      },
+      {
+        "team": "Pau FC",
+        "played": 15,
+        "won": 6,
+        "drawn": 3,
+        "lost": 6,
+        "gf": 23,
+        "ga": 22,
+        "pts": 21,
+        "gd": 1,
+        "rank": 9
+      },
+      {
+        "team": "Annecy",
+        "played": 15,
+        "won": 6,
+        "drawn": 3,
+        "lost": 6,
+        "gf": 23,
+        "ga": 25,
+        "pts": 21,
+        "gd": -2,
+        "rank": 10
+      },
+      {
+        "team": "Boulogne",
+        "played": 15,
+        "won": 4,
+        "drawn": 7,
+        "lost": 4,
+        "gf": 18,
+        "ga": 15,
+        "pts": 19,
+        "gd": 3,
+        "rank": 11
+      },
+      {
+        "team": "Nantes",
+        "played": 15,
+        "won": 4,
+        "drawn": 5,
+        "lost": 6,
+        "gf": 18,
+        "ga": 21,
+        "pts": 17,
+        "gd": -3,
+        "rank": 12
+      },
+      {
+        "team": "Guingamp",
+        "played": 15,
+        "won": 5,
+        "drawn": 2,
+        "lost": 8,
+        "gf": 19,
+        "ga": 23,
+        "pts": 17,
+        "gd": -4,
+        "rank": 13
+      },
+      {
+        "team": "Rodez",
+        "played": 15,
+        "won": 5,
+        "drawn": 1,
+        "lost": 9,
+        "gf": 22,
+        "ga": 28,
+        "pts": 16,
+        "gd": -6,
+        "rank": 14
+      },
+      {
+        "team": "Sochaux",
+        "played": 15,
+        "won": 2,
+        "drawn": 7,
+        "lost": 6,
+        "gf": 10,
+        "ga": 18,
+        "pts": 13,
+        "gd": -8,
+        "rank": 15
+      },
+      {
+        "team": "Laval",
+        "played": 15,
+        "won": 3,
+        "drawn": 4,
+        "lost": 8,
+        "gf": 20,
+        "ga": 30,
+        "pts": 13,
+        "gd": -10,
+        "rank": 16
+      },
+      {
+        "team": "Clermont",
+        "played": 15,
+        "won": 1,
+        "drawn": 9,
+        "lost": 5,
+        "gf": 14,
+        "ga": 23,
+        "pts": 12,
+        "gd": -9,
+        "rank": 17
+      },
+      {
+        "team": "Grenoble",
+        "played": 15,
+        "won": 3,
+        "drawn": 2,
+        "lost": 10,
+        "gf": 14,
+        "ga": 26,
+        "pts": 11,
+        "gd": -12,
+        "rank": 18
+      }
+    ],
+    "La Liga 2": [
+      {
+        "team": "Castellon",
+        "played": 19,
+        "won": 14,
+        "drawn": 4,
+        "lost": 1,
+        "gf": 35,
+        "ga": 6,
+        "pts": 46,
+        "gd": 29,
+        "rank": 1
+      },
+      {
+        "team": "Almeria",
+        "played": 19,
+        "won": 12,
+        "drawn": 3,
+        "lost": 4,
+        "gf": 34,
+        "ga": 21,
+        "pts": 39,
+        "gd": 13,
+        "rank": 2
+      },
+      {
+        "team": "Burgos",
+        "played": 19,
+        "won": 10,
+        "drawn": 3,
+        "lost": 6,
+        "gf": 28,
+        "ga": 25,
+        "pts": 33,
+        "gd": 3,
+        "rank": 3
+      },
+      {
+        "team": "Eibar",
+        "played": 19,
+        "won": 9,
+        "drawn": 5,
+        "lost": 5,
+        "gf": 28,
+        "ga": 19,
+        "pts": 32,
+        "gd": 9,
+        "rank": 4
+      },
+      {
+        "team": "Mallorca",
+        "played": 19,
+        "won": 8,
+        "drawn": 8,
+        "lost": 3,
+        "gf": 21,
+        "ga": 12,
+        "pts": 32,
+        "gd": 9,
+        "rank": 5
+      },
+      {
+        "team": "Granada",
+        "played": 19,
+        "won": 9,
+        "drawn": 5,
+        "lost": 5,
+        "gf": 25,
+        "ga": 19,
+        "pts": 32,
+        "gd": 6,
+        "rank": 6
+      },
+      {
+        "team": "Girona",
+        "played": 19,
+        "won": 9,
+        "drawn": 4,
+        "lost": 6,
+        "gf": 31,
+        "ga": 20,
+        "pts": 31,
+        "gd": 11,
+        "rank": 7
+      },
+      {
+        "team": "Cordoba",
+        "played": 19,
+        "won": 9,
+        "drawn": 3,
+        "lost": 7,
+        "gf": 38,
+        "ga": 33,
+        "pts": 30,
+        "gd": 5,
+        "rank": 8
+      },
+      {
+        "team": "Valladolid",
+        "played": 19,
+        "won": 8,
+        "drawn": 4,
+        "lost": 7,
+        "gf": 31,
+        "ga": 27,
+        "pts": 28,
+        "gd": 4,
+        "rank": 9
+      },
+      {
+        "team": "Sp Gijon",
+        "played": 19,
+        "won": 8,
+        "drawn": 4,
+        "lost": 7,
+        "gf": 19,
+        "ga": 20,
+        "pts": 28,
+        "gd": -1,
+        "rank": 10
+      },
+      {
+        "team": "Las Palmas",
+        "played": 19,
+        "won": 8,
+        "drawn": 3,
+        "lost": 8,
+        "gf": 28,
+        "ga": 30,
+        "pts": 27,
+        "gd": -2,
+        "rank": 11
+      },
+      {
+        "team": "Oviedo",
+        "played": 19,
+        "won": 7,
+        "drawn": 5,
+        "lost": 7,
+        "gf": 24,
+        "ga": 25,
+        "pts": 26,
+        "gd": -1,
+        "rank": 12
+      },
+      {
+        "team": "Sabadell",
+        "played": 19,
+        "won": 5,
+        "drawn": 10,
+        "lost": 4,
+        "gf": 17,
+        "ga": 17,
+        "pts": 25,
+        "gd": 0,
+        "rank": 13
+      },
+      {
+        "team": "Tenerife",
+        "played": 19,
+        "won": 5,
+        "drawn": 9,
+        "lost": 5,
+        "gf": 21,
+        "ga": 24,
+        "pts": 24,
+        "gd": -3,
+        "rank": 14
+      },
+      {
+        "team": "Eldense",
+        "played": 19,
+        "won": 7,
+        "drawn": 3,
+        "lost": 9,
+        "gf": 23,
+        "ga": 27,
+        "pts": 24,
+        "gd": -4,
+        "rank": 15
+      },
+      {
+        "team": "Andorra",
+        "played": 19,
+        "won": 7,
+        "drawn": 2,
+        "lost": 10,
+        "gf": 25,
+        "ga": 32,
+        "pts": 23,
+        "gd": -7,
+        "rank": 16
+      },
+      {
+        "team": "Leganes",
+        "played": 19,
+        "won": 5,
+        "drawn": 5,
+        "lost": 9,
+        "gf": 20,
+        "ga": 33,
+        "pts": 20,
+        "gd": -13,
+        "rank": 17
+      },
+      {
+        "team": "Albacete",
+        "played": 19,
+        "won": 5,
+        "drawn": 4,
+        "lost": 10,
+        "gf": 22,
+        "ga": 29,
+        "pts": 19,
+        "gd": -7,
+        "rank": 18
+      },
+      {
+        "team": "Sociedad B",
+        "played": 19,
+        "won": 4,
+        "drawn": 5,
+        "lost": 10,
+        "gf": 23,
+        "ga": 34,
+        "pts": 17,
+        "gd": -11,
+        "rank": 19
+      },
+      {
+        "team": "Celta B",
+        "played": 19,
+        "won": 3,
+        "drawn": 7,
+        "lost": 9,
+        "gf": 24,
+        "ga": 34,
+        "pts": 16,
+        "gd": -10,
+        "rank": 20
+      },
+      {
+        "team": "Cadiz",
+        "played": 19,
+        "won": 3,
+        "drawn": 6,
+        "lost": 10,
+        "gf": 26,
+        "ga": 29,
+        "pts": 15,
+        "gd": -3,
+        "rank": 21
+      },
+      {
+        "team": "Ceuta",
+        "played": 19,
+        "won": 1,
+        "drawn": 4,
+        "lost": 14,
+        "gf": 16,
+        "ga": 43,
+        "pts": 7,
+        "gd": -27,
+        "rank": 22
+      }
+    ],
     "League Two": [
       {
         "team": "Barnet",
@@ -290,490 +774,6 @@
         "pts": 17,
         "gd": -10,
         "rank": 24
-      }
-    ],
-    "La Liga 2": [
-      {
-        "team": "Castellon",
-        "played": 19,
-        "won": 14,
-        "drawn": 4,
-        "lost": 1,
-        "gf": 35,
-        "ga": 6,
-        "pts": 46,
-        "gd": 29,
-        "rank": 1
-      },
-      {
-        "team": "Almeria",
-        "played": 19,
-        "won": 12,
-        "drawn": 3,
-        "lost": 4,
-        "gf": 34,
-        "ga": 21,
-        "pts": 39,
-        "gd": 13,
-        "rank": 2
-      },
-      {
-        "team": "Burgos",
-        "played": 19,
-        "won": 10,
-        "drawn": 3,
-        "lost": 6,
-        "gf": 28,
-        "ga": 25,
-        "pts": 33,
-        "gd": 3,
-        "rank": 3
-      },
-      {
-        "team": "Eibar",
-        "played": 19,
-        "won": 9,
-        "drawn": 5,
-        "lost": 5,
-        "gf": 28,
-        "ga": 19,
-        "pts": 32,
-        "gd": 9,
-        "rank": 4
-      },
-      {
-        "team": "Mallorca",
-        "played": 19,
-        "won": 8,
-        "drawn": 8,
-        "lost": 3,
-        "gf": 21,
-        "ga": 12,
-        "pts": 32,
-        "gd": 9,
-        "rank": 5
-      },
-      {
-        "team": "Granada",
-        "played": 19,
-        "won": 9,
-        "drawn": 5,
-        "lost": 5,
-        "gf": 25,
-        "ga": 19,
-        "pts": 32,
-        "gd": 6,
-        "rank": 6
-      },
-      {
-        "team": "Girona",
-        "played": 19,
-        "won": 9,
-        "drawn": 4,
-        "lost": 6,
-        "gf": 31,
-        "ga": 20,
-        "pts": 31,
-        "gd": 11,
-        "rank": 7
-      },
-      {
-        "team": "Cordoba",
-        "played": 19,
-        "won": 9,
-        "drawn": 3,
-        "lost": 7,
-        "gf": 38,
-        "ga": 33,
-        "pts": 30,
-        "gd": 5,
-        "rank": 8
-      },
-      {
-        "team": "Valladolid",
-        "played": 19,
-        "won": 8,
-        "drawn": 4,
-        "lost": 7,
-        "gf": 31,
-        "ga": 27,
-        "pts": 28,
-        "gd": 4,
-        "rank": 9
-      },
-      {
-        "team": "Sp Gijon",
-        "played": 19,
-        "won": 8,
-        "drawn": 4,
-        "lost": 7,
-        "gf": 19,
-        "ga": 20,
-        "pts": 28,
-        "gd": -1,
-        "rank": 10
-      },
-      {
-        "team": "Las Palmas",
-        "played": 19,
-        "won": 8,
-        "drawn": 3,
-        "lost": 8,
-        "gf": 28,
-        "ga": 30,
-        "pts": 27,
-        "gd": -2,
-        "rank": 11
-      },
-      {
-        "team": "Oviedo",
-        "played": 19,
-        "won": 7,
-        "drawn": 5,
-        "lost": 7,
-        "gf": 24,
-        "ga": 25,
-        "pts": 26,
-        "gd": -1,
-        "rank": 12
-      },
-      {
-        "team": "Sabadell",
-        "played": 19,
-        "won": 5,
-        "drawn": 10,
-        "lost": 4,
-        "gf": 17,
-        "ga": 17,
-        "pts": 25,
-        "gd": 0,
-        "rank": 13
-      },
-      {
-        "team": "Tenerife",
-        "played": 19,
-        "won": 5,
-        "drawn": 9,
-        "lost": 5,
-        "gf": 21,
-        "ga": 24,
-        "pts": 24,
-        "gd": -3,
-        "rank": 14
-      },
-      {
-        "team": "Eldense",
-        "played": 19,
-        "won": 7,
-        "drawn": 3,
-        "lost": 9,
-        "gf": 23,
-        "ga": 27,
-        "pts": 24,
-        "gd": -4,
-        "rank": 15
-      },
-      {
-        "team": "Andorra",
-        "played": 19,
-        "won": 7,
-        "drawn": 2,
-        "lost": 10,
-        "gf": 25,
-        "ga": 32,
-        "pts": 23,
-        "gd": -7,
-        "rank": 16
-      },
-      {
-        "team": "Leganes",
-        "played": 19,
-        "won": 5,
-        "drawn": 5,
-        "lost": 9,
-        "gf": 20,
-        "ga": 33,
-        "pts": 20,
-        "gd": -13,
-        "rank": 17
-      },
-      {
-        "team": "Albacete",
-        "played": 19,
-        "won": 5,
-        "drawn": 4,
-        "lost": 10,
-        "gf": 22,
-        "ga": 29,
-        "pts": 19,
-        "gd": -7,
-        "rank": 18
-      },
-      {
-        "team": "Sociedad B",
-        "played": 19,
-        "won": 4,
-        "drawn": 5,
-        "lost": 10,
-        "gf": 23,
-        "ga": 34,
-        "pts": 17,
-        "gd": -11,
-        "rank": 19
-      },
-      {
-        "team": "Celta B",
-        "played": 19,
-        "won": 3,
-        "drawn": 7,
-        "lost": 9,
-        "gf": 24,
-        "ga": 34,
-        "pts": 16,
-        "gd": -10,
-        "rank": 20
-      },
-      {
-        "team": "Cadiz",
-        "played": 19,
-        "won": 3,
-        "drawn": 6,
-        "lost": 10,
-        "gf": 26,
-        "ga": 29,
-        "pts": 15,
-        "gd": -3,
-        "rank": 21
-      },
-      {
-        "team": "Ceuta",
-        "played": 19,
-        "won": 1,
-        "drawn": 4,
-        "lost": 14,
-        "gf": 16,
-        "ga": 43,
-        "pts": 7,
-        "gd": -27,
-        "rank": 22
-      }
-    ],
-    "Ligue 2": [
-      {
-        "team": "St Etienne",
-        "played": 15,
-        "won": 10,
-        "drawn": 3,
-        "lost": 2,
-        "gf": 29,
-        "ga": 14,
-        "pts": 33,
-        "gd": 15,
-        "rank": 1
-      },
-      {
-        "team": "Nancy",
-        "played": 15,
-        "won": 9,
-        "drawn": 3,
-        "lost": 3,
-        "gf": 19,
-        "ga": 10,
-        "pts": 30,
-        "gd": 9,
-        "rank": 2
-      },
-      {
-        "team": "Reims",
-        "played": 15,
-        "won": 7,
-        "drawn": 6,
-        "lost": 2,
-        "gf": 27,
-        "ga": 17,
-        "pts": 27,
-        "gd": 10,
-        "rank": 3
-      },
-      {
-        "team": "Montpellier",
-        "played": 15,
-        "won": 7,
-        "drawn": 5,
-        "lost": 3,
-        "gf": 19,
-        "ga": 11,
-        "pts": 26,
-        "gd": 8,
-        "rank": 4
-      },
-      {
-        "team": "Dunkerque",
-        "played": 15,
-        "won": 7,
-        "drawn": 3,
-        "lost": 5,
-        "gf": 27,
-        "ga": 23,
-        "pts": 24,
-        "gd": 4,
-        "rank": 5
-      },
-      {
-        "team": "Metz",
-        "played": 15,
-        "won": 6,
-        "drawn": 5,
-        "lost": 4,
-        "gf": 26,
-        "ga": 22,
-        "pts": 23,
-        "gd": 4,
-        "rank": 6
-      },
-      {
-        "team": "Red Star",
-        "played": 15,
-        "won": 7,
-        "drawn": 2,
-        "lost": 6,
-        "gf": 19,
-        "ga": 21,
-        "pts": 23,
-        "gd": -2,
-        "rank": 7
-      },
-      {
-        "team": "Dijon",
-        "played": 15,
-        "won": 6,
-        "drawn": 4,
-        "lost": 5,
-        "gf": 22,
-        "ga": 20,
-        "pts": 22,
-        "gd": 2,
-        "rank": 8
-      },
-      {
-        "team": "Pau FC",
-        "played": 15,
-        "won": 6,
-        "drawn": 3,
-        "lost": 6,
-        "gf": 23,
-        "ga": 22,
-        "pts": 21,
-        "gd": 1,
-        "rank": 9
-      },
-      {
-        "team": "Annecy",
-        "played": 15,
-        "won": 6,
-        "drawn": 3,
-        "lost": 6,
-        "gf": 23,
-        "ga": 25,
-        "pts": 21,
-        "gd": -2,
-        "rank": 10
-      },
-      {
-        "team": "Boulogne",
-        "played": 15,
-        "won": 4,
-        "drawn": 7,
-        "lost": 4,
-        "gf": 18,
-        "ga": 15,
-        "pts": 19,
-        "gd": 3,
-        "rank": 11
-      },
-      {
-        "team": "Nantes",
-        "played": 15,
-        "won": 4,
-        "drawn": 5,
-        "lost": 6,
-        "gf": 18,
-        "ga": 21,
-        "pts": 17,
-        "gd": -3,
-        "rank": 12
-      },
-      {
-        "team": "Guingamp",
-        "played": 15,
-        "won": 5,
-        "drawn": 2,
-        "lost": 8,
-        "gf": 19,
-        "ga": 23,
-        "pts": 17,
-        "gd": -4,
-        "rank": 13
-      },
-      {
-        "team": "Rodez",
-        "played": 15,
-        "won": 5,
-        "drawn": 1,
-        "lost": 9,
-        "gf": 22,
-        "ga": 28,
-        "pts": 16,
-        "gd": -6,
-        "rank": 14
-      },
-      {
-        "team": "Sochaux",
-        "played": 15,
-        "won": 2,
-        "drawn": 7,
-        "lost": 6,
-        "gf": 10,
-        "ga": 18,
-        "pts": 13,
-        "gd": -8,
-        "rank": 15
-      },
-      {
-        "team": "Laval",
-        "played": 15,
-        "won": 3,
-        "drawn": 4,
-        "lost": 8,
-        "gf": 20,
-        "ga": 30,
-        "pts": 13,
-        "gd": -10,
-        "rank": 16
-      },
-      {
-        "team": "Clermont",
-        "played": 15,
-        "won": 1,
-        "drawn": 9,
-        "lost": 5,
-        "gf": 14,
-        "ga": 23,
-        "pts": 12,
-        "gd": -9,
-        "rank": 17
-      },
-      {
-        "team": "Grenoble",
-        "played": 15,
-        "won": 3,
-        "drawn": 2,
-        "lost": 10,
-        "gf": 14,
-        "ga": 26,
-        "pts": 11,
-        "gd": -12,
-        "rank": 18
       }
     ],
     "League One": [
@@ -1069,7 +1069,236 @@
   },
   "predictions": [
     {
-      "id": "2027-01-02-sd-eibar-real-sociedad-b-1",
+      "id": "2027-01-02-afc-telford-united-marine-fc-1",
+      "match_date": "2027-01-02",
+      "kickoff_time": "15:00",
+      "league": "National League North",
+      "home_team": "AFC Telford United",
+      "away_team": "Marine FC",
+      "home_rank": null,
+      "away_rank": null,
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
+      "sources": [
+        "Statarea",
+        "Odds Model"
+      ],
+      "confidence": "Μεσαία",
+      "short_analysis": "Επιλογή από 2 πηγή/ές (Statarea, Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "h2h": null,
+      "form": null,
+      "stats": {
+        "avg_total_corners": null,
+        "avg_total_cards": null,
+        "home_avg_corners": null,
+        "away_avg_corners": null,
+        "home_avg_cards": null,
+        "away_avg_cards": null
+      },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌫️",
+        "desc": "Ομίχλη",
+        "temp_c": 2,
+        "rain_pct": 4,
+        "wind_kmh": 10
+      },
+      "news": [],
+      "all_odds": {
+        "betsson": {},
+        "market_avg": {}
+      },
+      "bookmakers": {
+        "betsson": {
+          "odds": null,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": null,
+          "url": null
+        },
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=AFC+Telford+United"
+        },
+        "pamestoixima": {
+          "odds": null,
+          "url": "https://www.pamestoixima.gr/sports/football"
+        }
+      }
+    },
+    {
+      "id": "2027-01-02-dijon-nantes-2",
+      "match_date": "2027-01-02",
+      "kickoff_time": "18:00",
+      "league": "Ligue 2",
+      "home_team": "Dijon",
+      "away_team": "Nantes",
+      "home_rank": 8,
+      "away_rank": 12,
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "2",
+      "sources": [
+        "Statarea",
+        "Odds Model"
+      ],
+      "confidence": "Μεσαία",
+      "short_analysis": "Επιλογή από 2 πηγή/ές (Statarea, Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "h2h": {
+        "total": 8,
+        "home_wins": 2,
+        "draws": 3,
+        "away_wins": 3,
+        "over25_count": 3,
+        "gg_count": 4,
+        "ht_over05_count": 6,
+        "ht_total": 8,
+        "same_month_home": null,
+        "suggestions": {
+          "double_chance": "X2",
+          "double_chance_hits": "6/8",
+          "ht_over05": "ΝΑΙ",
+          "over25": "ΟΧΙ"
+        },
+        "last_matches": [
+          {
+            "date": "2013-03-18",
+            "home": "Dijon",
+            "away": "Nantes",
+            "score": "3-1"
+          },
+          {
+            "date": "2012-10-22",
+            "home": "Nantes",
+            "away": "Dijon",
+            "score": "2-0"
+          },
+          {
+            "date": "2011-04-15",
+            "home": "Nantes",
+            "away": "Dijon",
+            "score": "1-1"
+          },
+          {
+            "date": "2010-10-29",
+            "home": "Dijon",
+            "away": "Nantes",
+            "score": "0-0"
+          },
+          {
+            "date": "2010-03-19",
+            "home": "Nantes",
+            "away": "Dijon",
+            "score": "0-1"
+          },
+          {
+            "date": "2009-10-23",
+            "home": "Dijon",
+            "away": "Nantes",
+            "score": "1-2"
+          },
+          {
+            "date": "2008-03-21",
+            "home": "Nantes",
+            "away": "Dijon",
+            "score": "2-1"
+          },
+          {
+            "date": "2007-10-08",
+            "home": "Dijon",
+            "away": "Nantes",
+            "score": "0-0"
+          }
+        ]
+      },
+      "form": {
+        "home": {
+          "last5": [
+            "W",
+            "D",
+            "L",
+            "W",
+            "W"
+          ],
+          "avg_gf": 1.0,
+          "avg_ga": 0.4,
+          "over25_pct": 20,
+          "gg_pct": 20,
+          "avg_corners": 4.2,
+          "avg_cards": 1.0
+        },
+        "away": {
+          "last5": [
+            "D",
+            "D",
+            "W",
+            "W",
+            "D"
+          ],
+          "avg_gf": 1.4,
+          "avg_ga": 0.8,
+          "over25_pct": 20,
+          "gg_pct": 60,
+          "avg_corners": 5.1,
+          "avg_cards": 2.6
+        }
+      },
+      "stats": {
+        "avg_total_corners": 9.3,
+        "avg_total_cards": 3.6,
+        "home_avg_corners": 4.2,
+        "away_avg_corners": 5.1,
+        "home_avg_cards": 1.0,
+        "away_avg_cards": 2.6
+      },
+      "xg": null,
+      "injuries": null,
+      "weather": {
+        "icon": "🌧️",
+        "desc": "Βροχή",
+        "temp_c": 6,
+        "rain_pct": 23,
+        "wind_kmh": 18
+      },
+      "news": [],
+      "all_odds": {
+        "betsson": {
+          "1": 2.75,
+          "2": 2.42,
+          "X": 3.15,
+          "Over 2.5": 1.88,
+          "Under 2.5": 1.82
+        },
+        "market_avg": {
+          "1": 2.74,
+          "X": 3.25,
+          "2": 2.45,
+          "Over 2.5": 1.87,
+          "Under 2.5": 1.85
+        }
+      },
+      "bookmakers": {
+        "betsson": {
+          "odds": 2.42,
+          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
+        },
+        "market_avg": {
+          "odds": 2.45,
+          "url": null
+        },
+        "stoiximan": {
+          "odds": null,
+          "url": "https://www.stoiximan.gr/search/?q=Dijon"
+        },
+        "pamestoixima": {
+          "odds": null,
+          "url": "https://www.pamestoixima.gr/sports/football"
+        }
+      }
+    },
+    {
+      "id": "2027-01-02-sd-eibar-real-sociedad-b-gg",
       "match_date": "2027-01-02",
       "kickoff_time": "13:00",
       "league": "La Liga 2",
@@ -1077,13 +1306,13 @@
       "away_team": "Real Sociedad B",
       "home_rank": 4,
       "away_rank": 19,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": {
         "total": 8,
         "home_wins": 4,
@@ -1219,11 +1448,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.62,
+          "odds": null,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.62,
+          "odds": null,
           "url": null
         },
         "stoiximan": {
@@ -2716,65 +2945,6 @@
       }
     },
     {
-      "id": "2027-01-02-afc-telford-united-marine-fc-1",
-      "match_date": "2027-01-02",
-      "kickoff_time": "15:00",
-      "league": "National League North",
-      "home_team": "AFC Telford United",
-      "away_team": "Marine FC",
-      "home_rank": null,
-      "away_rank": null,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
-      "sources": [
-        "Odds Model"
-      ],
-      "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
-      "h2h": null,
-      "form": null,
-      "stats": {
-        "avg_total_corners": null,
-        "avg_total_cards": null,
-        "home_avg_corners": null,
-        "away_avg_corners": null,
-        "home_avg_cards": null,
-        "away_avg_cards": null
-      },
-      "xg": null,
-      "injuries": null,
-      "weather": {
-        "icon": "🌫️",
-        "desc": "Ομίχλη",
-        "temp_c": 2,
-        "rain_pct": 4,
-        "wind_kmh": 10
-      },
-      "news": [],
-      "all_odds": {
-        "betsson": {},
-        "market_avg": {}
-      },
-      "bookmakers": {
-        "betsson": {
-          "odds": null,
-          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
-        },
-        "market_avg": {
-          "odds": null,
-          "url": null
-        },
-        "stoiximan": {
-          "odds": null,
-          "url": "https://www.stoiximan.gr/search/?q=AFC+Telford+United"
-        },
-        "pamestoixima": {
-          "odds": null,
-          "url": "https://www.pamestoixima.gr/sports/football"
-        }
-      }
-    },
-    {
       "id": "2027-01-02-bedford-town-football-club-brackley-town-fc-1",
       "match_date": "2027-01-02",
       "kickoff_time": "15:00",
@@ -2845,7 +3015,7 @@
       }
     },
     {
-      "id": "2027-01-02-buxton-fc-darlington-fc-1",
+      "id": "2027-01-02-buxton-fc-darlington-fc-gg",
       "match_date": "2027-01-02",
       "kickoff_time": "15:00",
       "league": "National League North",
@@ -2853,13 +3023,13 @@
       "away_team": "Darlington FC",
       "home_rank": null,
       "away_rank": null,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": null,
       "form": null,
       "stats": {
@@ -2904,7 +3074,7 @@
       }
     },
     {
-      "id": "2027-01-02-hednesford-town-macclesfield-fc-1",
+      "id": "2027-01-02-hednesford-town-macclesfield-fc-gg",
       "match_date": "2027-01-02",
       "kickoff_time": "15:00",
       "league": "National League North",
@@ -2912,13 +3082,13 @@
       "away_team": "Macclesfield FC",
       "home_rank": null,
       "away_rank": null,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": null,
       "form": null,
       "stats": {
@@ -2969,7 +3139,7 @@
       }
     },
     {
-      "id": "2027-01-02-merthyr-town-harborough-town-fc-1",
+      "id": "2027-01-02-merthyr-town-harborough-town-fc-gg",
       "match_date": "2027-01-02",
       "kickoff_time": "15:00",
       "league": "National League North",
@@ -2977,13 +3147,13 @@
       "away_team": "Harborough Town FC",
       "home_rank": null,
       "away_rank": null,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": null,
       "form": null,
       "stats": {
@@ -3028,7 +3198,7 @@
       }
     },
     {
-      "id": "2027-01-02-morecambe-fc-hebburn-town-1",
+      "id": "2027-01-02-morecambe-fc-hebburn-town-gg",
       "match_date": "2027-01-02",
       "kickoff_time": "15:00",
       "league": "National League North",
@@ -3036,13 +3206,13 @@
       "away_team": "Hebburn Town",
       "home_rank": null,
       "away_rank": null,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": null,
       "form": null,
       "stats": {
@@ -3146,7 +3316,7 @@
       }
     },
     {
-      "id": "2027-01-02-scarborough-athletic-chester-fc-1",
+      "id": "2027-01-02-scarborough-athletic-chester-fc-gg",
       "match_date": "2027-01-02",
       "kickoff_time": "15:00",
       "league": "National League North",
@@ -3154,13 +3324,13 @@
       "away_team": "Chester FC",
       "home_rank": null,
       "away_rank": null,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": null,
       "form": null,
       "stats": {
@@ -3205,7 +3375,7 @@
       }
     },
     {
-      "id": "2027-01-02-south-shields-radcliffe-fc-1",
+      "id": "2027-01-02-south-shields-radcliffe-fc-gg",
       "match_date": "2027-01-02",
       "kickoff_time": "15:00",
       "league": "National League North",
@@ -3213,13 +3383,13 @@
       "away_team": "Radcliffe FC",
       "home_rank": null,
       "away_rank": null,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": null,
       "form": null,
       "stats": {
@@ -3264,7 +3434,7 @@
       }
     },
     {
-      "id": "2027-01-02-southport-fc-chorley-fc-1",
+      "id": "2027-01-02-southport-fc-chorley-fc-2",
       "match_date": "2027-01-02",
       "kickoff_time": "15:00",
       "league": "National League North",
@@ -3273,12 +3443,12 @@
       "home_rank": null,
       "away_rank": null,
       "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "pick": "2",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": null,
       "form": null,
       "stats": {
@@ -3323,7 +3493,7 @@
       }
     },
     {
-      "id": "2027-01-02-spalding-united-hereford-fc-1",
+      "id": "2027-01-02-spalding-united-hereford-fc-2",
       "match_date": "2027-01-02",
       "kickoff_time": "15:00",
       "league": "National League North",
@@ -3332,12 +3502,12 @@
       "home_rank": null,
       "away_rank": null,
       "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "pick": "2",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": null,
       "form": null,
       "stats": {
@@ -3382,7 +3552,7 @@
       }
     },
     {
-      "id": "2027-01-02-spennymoor-town-fc-worksop-town-1",
+      "id": "2027-01-02-spennymoor-town-fc-worksop-town-gg",
       "match_date": "2027-01-02",
       "kickoff_time": "15:00",
       "league": "National League North",
@@ -3390,13 +3560,13 @@
       "away_team": "Worksop Town",
       "home_rank": null,
       "away_rank": null,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": null,
       "form": null,
       "stats": {
@@ -5329,7 +5499,7 @@
       }
     },
     {
-      "id": "2027-01-02-girona-fc-sabadell-fc-1",
+      "id": "2027-01-02-girona-fc-sabadell-fc-gg",
       "match_date": "2027-01-02",
       "kickoff_time": "15:15",
       "league": "La Liga 2",
@@ -5337,13 +5507,13 @@
       "away_team": "Sabadell FC",
       "home_rank": 7,
       "away_rank": 13,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": {
         "total": 10,
         "home_wins": 2,
@@ -5500,11 +5670,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.85,
+          "odds": null,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.83,
+          "odds": null,
           "url": null
         },
         "stoiximan": {
@@ -5518,7 +5688,7 @@
       }
     },
     {
-      "id": "2027-01-02-real-valladolid-cf-burgos-cf-1",
+      "id": "2027-01-02-real-valladolid-cf-burgos-cf-gg",
       "match_date": "2027-01-02",
       "kickoff_time": "17:30",
       "league": "La Liga 2",
@@ -5526,13 +5696,13 @@
       "away_team": "Burgos CF",
       "home_rank": 9,
       "away_rank": 3,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": {
         "total": 6,
         "home_wins": 3,
@@ -5665,11 +5835,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.8,
+          "odds": null,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.81,
+          "odds": null,
           "url": null
         },
         "stoiximan": {
@@ -5683,7 +5853,7 @@
       }
     },
     {
-      "id": "2027-01-02-usl-dunkerque-boulogne-over-25",
+      "id": "2027-01-02-usl-dunkerque-boulogne-1",
       "match_date": "2027-01-02",
       "kickoff_time": "18:00",
       "league": "Ligue 2",
@@ -5691,13 +5861,13 @@
       "away_team": "Boulogne",
       "home_rank": 5,
       "away_rank": 11,
-      "market": "Over/Under 2.5",
-      "pick": "Over 2.5",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 2,
         "home_wins": 1,
@@ -5797,11 +5967,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.82,
+          "odds": 2.4,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.81,
+          "odds": 2.42,
           "url": null
         },
         "stoiximan": {
@@ -5815,7 +5985,7 @@
       }
     },
     {
-      "id": "2027-01-02-clermont-pau-fc-2",
+      "id": "2027-01-02-clermont-pau-fc-gg",
       "match_date": "2027-01-02",
       "kickoff_time": "18:00",
       "league": "Ligue 2",
@@ -5823,13 +5993,13 @@
       "away_team": "Pau FC",
       "home_rank": 17,
       "away_rank": 9,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "2",
+      "market": "Goal/Goal",
+      "pick": "GG",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Goal/Goal.",
       "h2h": {
         "total": 6,
         "home_wins": 1,
@@ -5953,11 +6123,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 2.45,
+          "odds": null,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 2.45,
+          "odds": null,
           "url": null
         },
         "stoiximan": {
@@ -5971,175 +6141,7 @@
       }
     },
     {
-      "id": "2027-01-02-dijon-nantes-2",
-      "match_date": "2027-01-02",
-      "kickoff_time": "18:00",
-      "league": "Ligue 2",
-      "home_team": "Dijon",
-      "away_team": "Nantes",
-      "home_rank": 8,
-      "away_rank": 12,
-      "market": "Τελικό Αποτέλεσμα",
-      "pick": "2",
-      "sources": [
-        "Odds Model"
-      ],
-      "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
-      "h2h": {
-        "total": 8,
-        "home_wins": 2,
-        "draws": 3,
-        "away_wins": 3,
-        "over25_count": 3,
-        "gg_count": 4,
-        "ht_over05_count": 6,
-        "ht_total": 8,
-        "same_month_home": null,
-        "suggestions": {
-          "double_chance": "X2",
-          "double_chance_hits": "6/8",
-          "ht_over05": "ΝΑΙ",
-          "over25": "ΟΧΙ"
-        },
-        "last_matches": [
-          {
-            "date": "2013-03-18",
-            "home": "Dijon",
-            "away": "Nantes",
-            "score": "3-1"
-          },
-          {
-            "date": "2012-10-22",
-            "home": "Nantes",
-            "away": "Dijon",
-            "score": "2-0"
-          },
-          {
-            "date": "2011-04-15",
-            "home": "Nantes",
-            "away": "Dijon",
-            "score": "1-1"
-          },
-          {
-            "date": "2010-10-29",
-            "home": "Dijon",
-            "away": "Nantes",
-            "score": "0-0"
-          },
-          {
-            "date": "2010-03-19",
-            "home": "Nantes",
-            "away": "Dijon",
-            "score": "0-1"
-          },
-          {
-            "date": "2009-10-23",
-            "home": "Dijon",
-            "away": "Nantes",
-            "score": "1-2"
-          },
-          {
-            "date": "2008-03-21",
-            "home": "Nantes",
-            "away": "Dijon",
-            "score": "2-1"
-          },
-          {
-            "date": "2007-10-08",
-            "home": "Dijon",
-            "away": "Nantes",
-            "score": "0-0"
-          }
-        ]
-      },
-      "form": {
-        "home": {
-          "last5": [
-            "W",
-            "D",
-            "L",
-            "W",
-            "W"
-          ],
-          "avg_gf": 1.0,
-          "avg_ga": 0.4,
-          "over25_pct": 20,
-          "gg_pct": 20,
-          "avg_corners": 4.2,
-          "avg_cards": 1.0
-        },
-        "away": {
-          "last5": [
-            "D",
-            "D",
-            "W",
-            "W",
-            "D"
-          ],
-          "avg_gf": 1.4,
-          "avg_ga": 0.8,
-          "over25_pct": 20,
-          "gg_pct": 60,
-          "avg_corners": 5.1,
-          "avg_cards": 2.6
-        }
-      },
-      "stats": {
-        "avg_total_corners": 9.3,
-        "avg_total_cards": 3.6,
-        "home_avg_corners": 4.2,
-        "away_avg_corners": 5.1,
-        "home_avg_cards": 1.0,
-        "away_avg_cards": 2.6
-      },
-      "xg": null,
-      "injuries": null,
-      "weather": {
-        "icon": "🌧️",
-        "desc": "Βροχή",
-        "temp_c": 6,
-        "rain_pct": 23,
-        "wind_kmh": 18
-      },
-      "news": [],
-      "all_odds": {
-        "betsson": {
-          "1": 2.75,
-          "2": 2.42,
-          "X": 3.15,
-          "Over 2.5": 1.88,
-          "Under 2.5": 1.82
-        },
-        "market_avg": {
-          "1": 2.74,
-          "X": 3.25,
-          "2": 2.45,
-          "Over 2.5": 1.87,
-          "Under 2.5": 1.85
-        }
-      },
-      "bookmakers": {
-        "betsson": {
-          "odds": 2.42,
-          "url": "https://www.betsson.gr/el/stoixima/podosfairo"
-        },
-        "market_avg": {
-          "odds": 2.45,
-          "url": null
-        },
-        "stoiximan": {
-          "odds": null,
-          "url": "https://www.stoiximan.gr/search/?q=Dijon"
-        },
-        "pamestoixima": {
-          "odds": null,
-          "url": "https://www.pamestoixima.gr/sports/football"
-        }
-      }
-    },
-    {
-      "id": "2027-01-02-grenoble-sochaux-1",
+      "id": "2027-01-02-grenoble-sochaux-2",
       "match_date": "2027-01-02",
       "kickoff_time": "18:00",
       "league": "Ligue 2",
@@ -6148,12 +6150,12 @@
       "home_rank": 18,
       "away_rank": 15,
       "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "pick": "2",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 9,
         "home_wins": 3,
@@ -6295,11 +6297,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 2.4,
+          "odds": 2.95,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 2.42,
+          "odds": 2.96,
           "url": null
         },
         "stoiximan": {
@@ -6313,7 +6315,7 @@
       }
     },
     {
-      "id": "2027-01-02-montpellier-guingamp-over-25",
+      "id": "2027-01-02-montpellier-guingamp-1",
       "match_date": "2027-01-02",
       "kickoff_time": "18:00",
       "league": "Ligue 2",
@@ -6321,13 +6323,13 @@
       "away_team": "Guingamp",
       "home_rank": 4,
       "away_rank": 13,
-      "market": "Over/Under 2.5",
-      "pick": "Over 2.5",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "1",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 6,
         "home_wins": 3,
@@ -6460,11 +6462,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.8,
+          "odds": 1.95,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.76,
+          "odds": 1.96,
           "url": null
         },
         "stoiximan": {
@@ -6478,7 +6480,7 @@
       }
     },
     {
-      "id": "2027-01-02-rodez-af-red-star-over-25",
+      "id": "2027-01-02-rodez-af-red-star-2",
       "match_date": "2027-01-02",
       "kickoff_time": "18:00",
       "league": "Ligue 2",
@@ -6486,13 +6488,13 @@
       "away_team": "Red Star",
       "home_rank": 14,
       "away_rank": 7,
-      "market": "Over/Under 2.5",
-      "pick": "Over 2.5",
+      "market": "Τελικό Αποτέλεσμα",
+      "pick": "2",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Over/Under 2.5.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 4,
         "home_wins": 0,
@@ -6613,11 +6615,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 1.6,
+          "odds": 2.52,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 1.57,
+          "odds": 2.54,
           "url": null
         },
         "stoiximan": {
@@ -6631,7 +6633,7 @@
       }
     },
     {
-      "id": "2027-01-02-granada-cf-almer-a-1",
+      "id": "2027-01-02-granada-cf-almer-a-2",
       "match_date": "2027-01-02",
       "kickoff_time": "20:00",
       "league": "La Liga 2",
@@ -6640,12 +6642,12 @@
       "home_rank": 6,
       "away_rank": 2,
       "market": "Τελικό Αποτέλεσμα",
-      "pick": "1",
+      "pick": "2",
       "sources": [
-        "Odds Model"
+        "Statarea"
       ],
       "confidence": "Value",
-      "short_analysis": "Επιλογή από 1 πηγή/ές (Odds Model) για την αγορά Τελικό Αποτέλεσμα.",
+      "short_analysis": "Επιλογή από 1 πηγή/ές (Statarea) για την αγορά Τελικό Αποτέλεσμα.",
       "h2h": {
         "total": 8,
         "home_wins": 3,
@@ -6781,11 +6783,11 @@
       },
       "bookmakers": {
         "betsson": {
-          "odds": 2.52,
+          "odds": 2.72,
           "url": "https://www.betsson.gr/el/stoixima/podosfairo"
         },
         "market_avg": {
-          "odds": 2.53,
+          "odds": 2.75,
           "url": null
         },
         "stoiximan": {
