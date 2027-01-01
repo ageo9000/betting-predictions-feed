@@ -3,6 +3,7 @@ import io
 import json
 import os
 import re
+import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote_plus
@@ -388,6 +389,9 @@ def fetch_upcoming_games_from_oddspapi():
 
     now_utc = datetime.now(timezone.utc)
     cutoff_utc = now_utc + timedelta(days=7)
+    odds_cutoff_utc = now_utc + timedelta(hours=48)
+    from_str = now_utc.strftime("%Y-%m-%d")
+    to_str = cutoff_utc.strftime("%Y-%m-%d")
 
     try:
         t_url = f"https://api.oddspapi.io/v4/tournaments?sportId=10&apiKey={api_key}"
@@ -397,7 +401,7 @@ def fetch_upcoming_games_from_oddspapi():
             return games
 
         tournaments = tr.json() if isinstance(tr.json(), list) else tr.json().get("data", [])
-        matched_tournaments = []
+        t_id_to_name = {}
         for t in tournaments:
             t_name = normalize_text(str(t.get("tournamentName") or t.get("name") or ""))
             t_id = t.get("tournamentId") or t.get("id")
@@ -405,40 +409,45 @@ def fetch_upcoming_games_from_oddspapi():
                 continue
             for display_name, patterns in ODDSPAPI_TARGET_LEAGUES.items():
                 if any(p in t_name for p in patterns):
-                    matched_tournaments.append((display_name, t_id))
+                    t_id_to_name[str(t_id)] = display_name
                     break
 
-        print(f"[INFO] OddsPapi matched tournaments: {len(matched_tournaments)}")
-        if not matched_tournaments:
+        print(f"[INFO] OddsPapi matched tournaments: {len(t_id_to_name)}")
+        if not t_id_to_name:
             return games
 
-        t_ids_str = ",".join(str(tid) for _, tid in matched_tournaments)
-        t_id_to_name = {str(tid): dname for dname, tid in matched_tournaments}
-
-        f_url = f"https://api.oddspapi.io/v4/fixtures?sportId=10&tournamentId={t_ids_str}&apiKey={api_key}"
+        # 1 ενιαία κλήση με sportId + from/to (επιτρέπεται έως 10 ημέρες)
+        time.sleep(0.6)
+        f_url = (
+            f"https://api.oddspapi.io/v4/fixtures"
+            f"?sportId=10&from={from_str}&to={to_str}&statusId=0&hasOdds=true&apiKey={api_key}"
+        )
         fr = requests.get(f_url, timeout=25)
         print(f"[DEBUG] OddsPapi fixtures -> Status: {fr.status_code}")
         if fr.status_code != 200:
+            print(f"[WARN] OddsPapi fixtures body: {fr.text[:200]}")
             return games
 
         fixtures = fr.json() if isinstance(fr.json(), list) else fr.json().get("data", [])
-        for fx in fixtures:
-            start_raw = fx.get("startTime") or fx.get("commenceTime") or ""
+        matched_fixtures = [fx for fx in fixtures if str(fx.get("tournamentId")) in t_id_to_name]
+        print(f"[INFO] OddsPapi matched fixtures in target leagues: {len(matched_fixtures)}")
+
+        odds_calls = 0
+        MAX_ODDS_CALLS = 12
+
+        for fx in matched_fixtures:
+            start_raw = fx.get("startTime") or ""
             if not start_raw:
                 continue
             try:
-                commence_dt = (
-                    datetime.fromtimestamp(int(start_raw), tz=timezone.utc)
-                    if str(start_raw).isdigit()
-                    else datetime.fromisoformat(str(start_raw).replace("Z", "+00:00"))
-                )
+                commence_dt = datetime.fromisoformat(str(start_raw).replace("Z", "+00:00"))
             except Exception:
                 continue
             if commence_dt < now_utc or commence_dt > cutoff_utc:
                 continue
 
-            home_team = (fx.get("participant1Name") or fx.get("homeTeam") or "").strip()
-            away_team = (fx.get("participant2Name") or fx.get("awayTeam") or "").strip()
+            home_team = (fx.get("participant1Name") or "").strip()
+            away_team = (fx.get("participant2Name") or "").strip()
             if not (home_team and away_team):
                 continue
 
@@ -446,35 +455,45 @@ def fetch_upcoming_games_from_oddspapi():
             all_prices = {"1": [], "X": [], "2": [], "Over 2.5": [], "Under 2.5": []}
             betsson_odds = {}
 
-            bk_odds = fx.get("bookmakerOdds") or {}
-            if isinstance(bk_odds, dict):
-                for bk_name, bk_data in bk_odds.items():
-                    is_betsson = "betsson" in bk_name.lower()
-                    markets = bk_data.get("markets", {}) if isinstance(bk_data, dict) else {}
-                    for m_data in (markets.values() if isinstance(markets, dict) else []):
-                        outcomes = m_data.get("outcomes", {}) if isinstance(m_data, dict) else {}
-                        for out in (outcomes.values() if isinstance(outcomes, dict) else []):
-                            players = out.get("players", {}) if isinstance(out, dict) else {}
-                            for p_val in (players.values() if isinstance(players, dict) else [out]):
-                                price = p_val.get("price") if isinstance(p_val, dict) else None
-                                label = str(p_val.get("playerName") or out.get("outcomeName") or "").lower()
-                                if not isinstance(price, (int, float)) or price <= 1.0:
-                                    continue
-                                pick_code = None
-                                if label in ("1", "home", home_team.lower()):
-                                    pick_code = "1"
-                                elif label in ("2", "away", away_team.lower()):
-                                    pick_code = "2"
-                                elif label in ("x", "draw"):
-                                    pick_code = "X"
-                                elif "over 2.5" in label:
-                                    pick_code = "Over 2.5"
-                                elif "under 2.5" in label:
-                                    pick_code = "Under 2.5"
-                                if pick_code:
-                                    all_prices[pick_code].append(float(price))
-                                    if is_betsson:
-                                        betsson_odds[pick_code] = round(float(price), 2)
+            # Τραβάμε αποδόσεις μόνο για αγώνες εντός 48h (για οικονομία στο quota)
+            fixture_id = fx.get("fixtureId")
+            if fixture_id and commence_dt <= odds_cutoff_utc and odds_calls < MAX_ODDS_CALLS:
+                time.sleep(0.35)
+                o_url = f"https://api.oddspapi.io/v4/odds?fixtureId={fixture_id}&oddsFormat=decimal&apiKey={api_key}"
+                try:
+                    or_resp = requests.get(o_url, timeout=15)
+                    odds_calls += 1
+                    if or_resp.status_code == 200:
+                        bk_odds = or_resp.json().get("bookmakerOdds") or {}
+                        for bk_name, bk_data in bk_odds.items():
+                            is_betsson = "betsson" in bk_name.lower()
+                            markets = bk_data.get("markets", {}) if isinstance(bk_data, dict) else {}
+                            for m_data in (markets.values() if isinstance(markets, dict) else []):
+                                outcomes = m_data.get("outcomes", {}) if isinstance(m_data, dict) else {}
+                                for out in (outcomes.values() if isinstance(outcomes, dict) else []):
+                                    players = out.get("players", {}) if isinstance(out, dict) else {}
+                                    for p_val in (players.values() if isinstance(players, dict) else [out]):
+                                        price = p_val.get("price") if isinstance(p_val, dict) else None
+                                        label = str(p_val.get("playerName") or out.get("outcomeName") or "").lower()
+                                        if not isinstance(price, (int, float)) or price <= 1.0:
+                                            continue
+                                        pick_code = None
+                                        if label in ("1", "home", home_team.lower()):
+                                            pick_code = "1"
+                                        elif label in ("2", "away", away_team.lower()):
+                                            pick_code = "2"
+                                        elif label in ("x", "draw"):
+                                            pick_code = "X"
+                                        elif "over 2.5" in label:
+                                            pick_code = "Over 2.5"
+                                        elif "under 2.5" in label:
+                                            pick_code = "Under 2.5"
+                                        if pick_code:
+                                            all_prices[pick_code].append(float(price))
+                                            if is_betsson:
+                                                betsson_odds[pick_code] = round(float(price), 2)
+                except Exception as oe:
+                    print(f"[WARN] OddsPapi odds error for {fixture_id}: {oe}")
 
             market_avg = {k: round(sum(v) / len(v), 2) for k, v in all_prices.items() if v}
             games.append({
