@@ -53,6 +53,15 @@ FOOTBALL_DATA_LEAGUES = {
     "Brasileirão": ("new", "BRA"),
 }
 
+# --- SoccerStats (Αποτελέσματα τρέχουσας σεζόν για 6η-7η Κατηγορία Αγγλίας) ---
+SOCCERSTATS_NON_LEAGUE = {
+    "National League North": ["england6"],
+    "National League South": ["england7"],
+    "Isthmian Premier": ["england8"],
+    "Northern Premier": ["england9"],
+    "Southern League Premier": ["england10", "england11"],
+}
+
 SPORTSGAMBLER_INJURY_URLS = {
     "Championship": "https://www.sportsgambler.com/injuries/football/england-championship/",
     "2. Bundesliga": "https://www.sportsgambler.com/injuries/football/germany-2-bundesliga/",
@@ -380,7 +389,7 @@ def fetch_upcoming_games_from_odds_api():
 
 
 def fetch_upcoming_games_from_oddspapi():
-    """Τραβάει 6η-7η κατηγορία Αγγλίας από OddsPapi v4 (αν υπάρχει ODDSPAPI_KEY)."""
+    """Τραβάει 6η-7η κατηγορία Αγγλίας από OddsPapi v4 (ακόμα και χωρίς ανοιχτές αποδόσεις)."""
     api_key = (os.environ.get("ODDSPAPI_KEY") or "").strip()
     games = []
     if not api_key:
@@ -416,11 +425,11 @@ def fetch_upcoming_games_from_oddspapi():
         if not t_id_to_name:
             return games
 
-        # 1 ενιαία κλήση με sportId + from/to (επιτρέπεται έως 10 ημέρες)
+        # Χωρίς hasOdds=true ώστε να φέρνει ΟΛΟΥΣ τους επερχόμενους αγώνες
         time.sleep(0.6)
         f_url = (
             f"https://api.oddspapi.io/v4/fixtures"
-            f"?sportId=10&from={from_str}&to={to_str}&statusId=0&hasOdds=true&apiKey={api_key}"
+            f"?sportId=10&from={from_str}&to={to_str}&statusId=0&apiKey={api_key}"
         )
         fr = requests.get(f_url, timeout=25)
         print(f"[DEBUG] OddsPapi fixtures -> Status: {fr.status_code}")
@@ -455,9 +464,10 @@ def fetch_upcoming_games_from_oddspapi():
             all_prices = {"1": [], "X": [], "2": [], "Over 2.5": [], "Under 2.5": []}
             betsson_odds = {}
 
-            # Τραβάμε αποδόσεις μόνο για αγώνες εντός 48h (για οικονομία στο quota)
+            # Τραβάμε αποδόσεις ΜΟΝΟ αν έχει ανοίξει αποδόσεις (hasOdds) και είναι εντός 48h
             fixture_id = fx.get("fixtureId")
-            if fixture_id and commence_dt <= odds_cutoff_utc and odds_calls < MAX_ODDS_CALLS:
+            has_odds = fx.get("hasOdds", True)
+            if fixture_id and has_odds and commence_dt <= odds_cutoff_utc and odds_calls < MAX_ODDS_CALLS:
                 time.sleep(0.35)
                 o_url = f"https://api.oddspapi.io/v4/odds?fixtureId={fixture_id}&oddsFormat=decimal&apiKey={api_key}"
                 try:
@@ -673,7 +683,81 @@ def fetch_weather_cache(games):
     return weather_cache
 
 
-# --- 4. ΙΣΤΟΡΙΚΟ 20ΕΤΙΑΣ (FOOTBALL-DATA.CO.UK ΜΕ CSV CACHE) ---
+# --- 4. ΙΣΤΟΡΙΚΟ 20ΕΤΙΑΣ (FOOTBALL-DATA.CO.UK + SOCCERSTATS NON-LEAGUE) ---
+def fetch_soccerstats_league_matches(league_codes):
+    """Τραβάει αποτελέσματα τρέχουσας σεζόν από soccerstats.com για Non-League Αγγλίας."""
+    matches = []
+    now = datetime.now(timezone.utc)
+    season_start_year = now.year if now.month >= 7 else now.year - 1
+
+    for code in league_codes:
+        url = f"https://www.soccerstats.com/results.asp?league={code}&pmtype=bydate"
+        try:
+            resp = cffi_requests.get(url, impersonate="chrome124", timeout=20)
+            print(f"[DEBUG] SoccerStats {code} -> Status: {resp.status_code}")
+            if resp.status_code != 200:
+                continue
+            soup = BeautifulSoup(resp.text, "lxml")
+            for tr in soup.select("tr"):
+                tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
+                if len(tds) < 4:
+                    continue
+                score_idx = next(
+                    (i for i, cell in enumerate(tds) if re.fullmatch(r"\d+\s*-\s*\d+", cell)),
+                    None,
+                )
+                if score_idx is None or score_idx < 1 or score_idx + 1 >= len(tds):
+                    continue
+
+                home = tds[score_idx - 1].strip()
+                away = tds[score_idx + 1].strip()
+                if not home or not away or len(home) < 2 or len(away) < 2:
+                    continue
+
+                hg_str, ag_str = re.split(r"\s*-\s*", tds[score_idx])
+                hg, ag = int(hg_str), int(ag_str)
+
+                hthg = htag = None
+                row_text = " ".join(tds)
+                ht_m = re.search(r"\((\d+)\s*-\s*(\d+)\)", row_text)
+                if ht_m:
+                    hthg, htag = int(ht_m.group(1)), int(ht_m.group(2))
+
+                dt = now
+                date_m = re.search(r"(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)", row_text, re.I)
+                if date_m:
+                    day_num = int(date_m.group(1))
+                    mon_str = date_m.group(2).title()
+                    try:
+                        tmp_dt = datetime.strptime(f"{day_num} {mon_str} {season_start_year}", "%d %b %Y")
+                        if tmp_dt.month < 7:
+                            tmp_dt = tmp_dt.replace(year=season_start_year + 1)
+                        dt = tmp_dt
+                    except ValueError:
+                        pass
+
+                matches.append({
+                    "dt": dt,
+                    "date": dt.strftime("%Y-%m-%d"),
+                    "home": home,
+                    "away": away,
+                    "hg": hg,
+                    "ag": ag,
+                    "hthg": hthg,
+                    "htag": htag,
+                    "hc": None,
+                    "ac": None,
+                    "hy": None,
+                    "ay": None,
+                    "is_current": True,
+                })
+        except Exception as e:
+            print(f"[WARN] SoccerStats error for {code}: {e}")
+
+    matches.sort(key=lambda m: m["dt"], reverse=True)
+    return matches
+
+
 def load_league_history(leagues_needed):
     history_by_league = {}
     seasons = get_recent_seasons(20)
@@ -684,7 +768,14 @@ def load_league_history(leagues_needed):
     for league in leagues_needed:
         cfg = FOOTBALL_DATA_LEAGUES.get(league)
         if not cfg:
+            ss_codes = SOCCERSTATS_NON_LEAGUE.get(league)
+            if ss_codes:
+                ss_matches = fetch_soccerstats_league_matches(ss_codes)
+                if ss_matches:
+                    history_by_league[league] = ss_matches
+                    print(f"[INFO] SoccerStats history loaded for {league}: {len(ss_matches)} matches")
             continue
+
         kind, code = cfg
         matches = []
 
