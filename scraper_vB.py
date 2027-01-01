@@ -1012,11 +1012,22 @@ def fetch_blocks(url: str, selectors: str = "tr, li, article, a, div"):
 
 
 def match_sites_against_games(games, history_by_league, standings_by_league, injuries_by_league, rss_articles, weather_cache):
+    now_utc = datetime.now(timezone.utc)
+    tomorrow_utc = now_utc + timedelta(days=1)
+    statarea_tomorrow_url = f"https://www.statarea.com/predictions/date/{tomorrow_utc.strftime('%Y-%m-%d')}/competition"
+    zulubet_tomorrow_url = f"https://www.zulubet.com/tips-{tomorrow_utc.strftime('%d-%m-%Y')}.html"
+
     site_blocks = {
         "FreeSuperTips": fetch_blocks("https://www.freesupertips.com/free-football-betting-tips/"),
-        "Statarea": fetch_blocks("https://www.statarea.com/predictions"),
+        "Statarea": (
+            fetch_blocks("https://www.statarea.com/predictions")
+            + fetch_blocks(statarea_tomorrow_url)
+        ),
         "Vitibet": fetch_blocks("https://www.vitibet.com/index.php?clanek=quicktips&sekce=fotbal&lang=en"),
-        "Zulubet": fetch_blocks("https://www.zulubet.com/"),
+        "Zulubet": (
+            fetch_blocks("https://www.zulubet.com/")
+            + fetch_blocks(zulubet_tomorrow_url)
+        ),
         "BetClan": (
             fetch_blocks("https://www.betclan.com/todays-football-predictions/")
             + fetch_blocks("https://www.betclan.com/tomorrows-football-predictions/")
